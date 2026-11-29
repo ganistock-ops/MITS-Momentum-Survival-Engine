@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Stock Deep Dive",
+  "type": "object",
+  "required": [
+    "meta",
+    "symbol",
+    "companyName",
+    "sector",
+    "cmp",
+    "profiles",
+    "scoreBreakdown",
+    "movingAverages",
+    "volumeAnalysis",
+    "survivalMetrics",
+    "riskMetrics",
+    "relativeStrengthSeries",
+    "rankHistory",
+    "sectorComparison"
+  ]
+}

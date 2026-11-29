@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "CHOLAHLDNG",
+  "companyName": "Cholamandalam Financial Holdings Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 1368.5,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "CHOLAHLDNG",
+      "companyName": "Cholamandalam Financial Holdings Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 1368.5,
+      "rank": 370,
+      "previousRank": 357,
+      "rankChange": -13,
+      "momentumScore": 33.9,
+      "scoreChange": -1.6,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 87.1,
+      "returns": {
+        "1M": 8.52,
+        "3M": -11.63,
+        "6M": -17.18,
+        "9M": -22.11,
+        "12M": -28.86
+      }
+    },
+    "positional": {
+      "symbol": "CHOLAHLDNG",
+      "companyName": "Cholamandalam Financial Holdings Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 1368.5,
+      "rank": 412,
+      "previousRank": 443,
+      "rankChange": 31,
+      "momentumScore": 29.6,
+      "scoreChange": 3.4,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 79.2,
+      "returns": {
+        "1M": 8.52,
+        "3M": -11.63,
+        "6M": -17.18,
+        "9M": -22.11,
+        "12M": -28.86
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 22.2,
+      "subMetrics": {
+        "1M": 8.52,
+        "3M": -11.63,
+        "6M": -17.18,
+        "9M": -22.11,
+        "12M": -28.86
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 16.9,
+      "subMetrics": {
+        "rsNifty500": 79.18529385963159,
+        "rsSector": 75.79488820856041
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 23.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24.6,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 30.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 73.7,
+      "subMetrics": {
+        "relVolume20D": 1.09,
+        "upDownVolumeRatio": 1.87,
+        "deliveryPct": 3.03
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 35.6,
+      "subMetrics": {
+        "atrPct": 4.02,
+        "histVolPct": 29.25,
+        "avgDailyTurnoverCr": 25.83
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1394.15,
+    "dma50": 1399.19,
+    "dma100": 1481.29,
+    "dma200": 1536.97,
+    "distFrom20EmaPct": -1.84,
+    "distFrom50DmaPct": -2.19,
+    "distFrom100DmaPct": -7.61,
+    "distFrom200DmaPct": -10.96,
+    "daysAbove50DmaPct": 24.6,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.09,
+    "avg20DVolumeLakhs": 1.83,
+    "volumeExpansionPct": 5.77,
+    "upDownVolumeRatio": 1.87,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 3.03
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -35.36,
+    "downsideCapture": 130.17,
+    "recoveryDays": 22,
+    "relativeDrawdownPct": -20.54,
+    "dist52WHighPct": -30.85,
+    "volAdjPerf": -0.74,
+    "resilienceScore": 30.2
+  },
+  "riskMetrics": {
+    "atrPct": 4.02,
+    "historicalVolPct": 29.25,
+    "maxDrawdownPct": -35.36,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 25.83,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      94.6,
+      101.1,
+      94.4,
+      91.8,
+      93.9,
+      90.0,
+      92.6,
+      90.0,
+      83.8,
+      84.8,
+      80.2
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 400
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 465
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 401
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 372
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 441
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 387
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 436
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 417
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 424
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 413
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 400
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 412
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -18.5
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "ABCAPITAL",
+  "companyName": "Aditya Birla Capital Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 410.3,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "ABCAPITAL",
+      "companyName": "Aditya Birla Capital Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 410.3,
+      "rank": 146,
+      "previousRank": 131,
+      "rankChange": -15,
+      "momentumScore": 63.7,
+      "scoreChange": -1.2,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 98.5,
+      "returns": {
+        "1M": 16.05,
+        "3M": -0.13,
+        "6M": 13.01,
+        "9M": 17.38,
+        "12M": 23.18
+      }
+    },
+    "positional": {
+      "symbol": "ABCAPITAL",
+      "companyName": "Aditya Birla Capital Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 410.3,
+      "rank": 73,
+      "previousRank": 165,
+      "rankChange": 92,
+      "momentumScore": 71.5,
+      "scoreChange": 12.2,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 108.0,
+      "returns": {
+        "1M": 16.05,
+        "3M": -0.13,
+        "6M": 13.01,
+        "9M": 17.38,
+        "12M": 23.18
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 73.6,
+      "subMetrics": {
+        "1M": 16.05,
+        "3M": -0.13,
+        "6M": 13.01,
+        "9M": 17.38,
+        "12M": 23.18
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 72.9,
+      "subMetrics": {
+        "rsNifty500": 108.04974273421823,
+        "rsSector": 103.4234738841933
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 77.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 65.9,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 66.8,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 68.8,
+      "subMetrics": {
+        "relVolume20D": 1.68,
+        "upDownVolumeRatio": 1.27,
+        "deliveryPct": 2.86
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 64.9,
+      "subMetrics": {
+        "atrPct": 2.74,
+        "histVolPct": 31.96,
+        "avgDailyTurnoverCr": 143.41
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 403.51,
+    "dma50": 387.42,
+    "dma100": 395.78,
+    "dma200": 371.0,
+    "distFrom20EmaPct": 1.68,
+    "distFrom50DmaPct": 5.91,
+    "distFrom100DmaPct": 3.67,
+    "distFrom200DmaPct": 10.59,
+    "daysAbove50DmaPct": 65.9,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.68,
+    "avg20DVolumeLakhs": 36.11,
+    "volumeExpansionPct": 14.12,
+    "upDownVolumeRatio": 1.27,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.86
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -19.72,
+    "downsideCapture": 145.17,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -4.9,
+    "dist52WHighPct": -4.74,
+    "volAdjPerf": 0.82,
+    "resilienceScore": 66.8
+  },
+  "riskMetrics": {
+    "atrPct": 2.74,
+    "historicalVolPct": 31.96,
+    "maxDrawdownPct": -19.72,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 143.41,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      99.7,
+      107.3,
+      108.3,
+      108.5,
+      106.5,
+      107.6,
+      113.0,
+      107.4,
+      102.0,
+      107.3,
+      107.8
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 136
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 203
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 96
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 99
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 149
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 86
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 71
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 94
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 142
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 147
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 94
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 73
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 23.4
+  }
+}

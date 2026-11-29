@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "HUDCO",
+  "companyName": "Housing & Urban Development Corporation Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 155.64,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "HUDCO",
+      "companyName": "Housing & Urban Development Corporation Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 155.64,
+      "rank": 421,
+      "previousRank": 374,
+      "rankChange": -47,
+      "momentumScore": 27.4,
+      "scoreChange": -6.5,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 82.4,
+      "returns": {
+        "1M": 8.59,
+        "3M": -16.42,
+        "6M": -24.68,
+        "9M": -21.01,
+        "12M": -36.19
+      }
+    },
+    "positional": {
+      "symbol": "HUDCO",
+      "companyName": "Housing & Urban Development Corporation Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 155.64,
+      "rank": 453,
+      "previousRank": 475,
+      "rankChange": 22,
+      "momentumScore": 23.7,
+      "scoreChange": 3.0,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 72.0,
+      "returns": {
+        "1M": 8.59,
+        "3M": -16.42,
+        "6M": -24.68,
+        "9M": -21.01,
+        "12M": -36.19
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 15.4,
+      "subMetrics": {
+        "1M": 8.59,
+        "3M": -16.42,
+        "6M": -24.68,
+        "9M": -21.01,
+        "12M": -36.19
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 7.3,
+      "subMetrics": {
+        "rsNifty500": 72.01044205188352,
+        "rsSector": 68.92723559057234
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 22.7,
+      "subMetrics": {
+        "daysAbove50DmaPct": 21.4,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 21.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 61.9,
+      "subMetrics": {
+        "relVolume20D": 0.36,
+        "upDownVolumeRatio": 2.09,
+        "deliveryPct": 2.61
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 41.5,
+      "subMetrics": {
+        "atrPct": 3.65,
+        "histVolPct": 27.56,
+        "avgDailyTurnoverCr": 61.75
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 159.23,
+    "dma50": 160.96,
+    "dma100": 177.2,
+    "dma200": 187.18,
+    "distFrom20EmaPct": -2.25,
+    "distFrom50DmaPct": -3.31,
+    "distFrom100DmaPct": -12.17,
+    "distFrom200DmaPct": -16.85,
+    "daysAbove50DmaPct": 21.4,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.36,
+    "avg20DVolumeLakhs": 38.3,
+    "volumeExpansionPct": 38.2,
+    "upDownVolumeRatio": 2.09,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.61
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -40.28,
+    "downsideCapture": 164.72,
+    "recoveryDays": 18,
+    "relativeDrawdownPct": -25.46,
+    "dist52WHighPct": -36.3,
+    "volAdjPerf": -1.13,
+    "resilienceScore": 21.4
+  },
+  "riskMetrics": {
+    "atrPct": 3.65,
+    "historicalVolPct": 27.56,
+    "maxDrawdownPct": -40.28,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 61.75,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      101.4,
+      99.3,
+      97.1,
+      92.6,
+      89.3,
+      85.5,
+      85.3,
+      80.8,
+      75.9,
+      79.9,
+      72.4
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 317
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 322
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 328
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 363
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 416
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 418
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 429
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 444
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 427
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 470
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 411
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 453
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -24.4
+  }
+}

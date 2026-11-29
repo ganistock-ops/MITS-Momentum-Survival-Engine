@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "BLS",
+  "companyName": "BLS International Services Ltd.",
+  "sector": "Nifty Consumer Durables",
+  "cmp": 216.85,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "BLS",
+      "companyName": "BLS International Services Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 216.85,
+      "rank": 407,
+      "previousRank": 402,
+      "rankChange": -5,
+      "momentumScore": 29.3,
+      "scoreChange": -0.9,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 87.9,
+      "returns": {
+        "1M": 0.26,
+        "3M": -10.88,
+        "6M": -18.28,
+        "9M": -22.19,
+        "12M": -33.05
+      }
+    },
+    "positional": {
+      "symbol": "BLS",
+      "companyName": "BLS International Services Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 216.85,
+      "rank": 470,
+      "previousRank": 433,
+      "rankChange": -37,
+      "momentumScore": 21.4,
+      "scoreChange": -6.5,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 78.1,
+      "returns": {
+        "1M": 0.26,
+        "3M": -10.88,
+        "6M": -18.28,
+        "9M": -22.19,
+        "12M": -33.05
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 18.1,
+      "subMetrics": {
+        "1M": 0.26,
+        "3M": -10.88,
+        "6M": -18.28,
+        "9M": -22.19,
+        "12M": -33.05
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 15.3,
+      "subMetrics": {
+        "rsNifty500": 78.13200536605515,
+        "rsSector": 75.41224918601313
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 14.6,
+      "subMetrics": {
+        "daysAbove50DmaPct": 16.7,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 22.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 32.3,
+      "subMetrics": {
+        "relVolume20D": 0.32,
+        "upDownVolumeRatio": 1.32,
+        "deliveryPct": 2.84
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 40.7,
+      "subMetrics": {
+        "atrPct": 2.72,
+        "histVolPct": 33.44,
+        "avgDailyTurnoverCr": 17.97
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 221.38,
+    "dma50": 221.48,
+    "dma100": 233.54,
+    "dma200": 251.24,
+    "distFrom20EmaPct": -2.05,
+    "distFrom50DmaPct": -2.09,
+    "distFrom100DmaPct": -7.15,
+    "distFrom200DmaPct": -13.69,
+    "daysAbove50DmaPct": 16.7,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.32,
+    "avg20DVolumeLakhs": 8.1,
+    "volumeExpansionPct": -17.45,
+    "upDownVolumeRatio": 1.32,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.84
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -37.42,
+    "downsideCapture": 158.29,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -22.61,
+    "dist52WHighPct": -36.3,
+    "volAdjPerf": -0.73,
+    "resilienceScore": 22.2
+  },
+  "riskMetrics": {
+    "atrPct": 2.72,
+    "historicalVolPct": 33.44,
+    "maxDrawdownPct": -37.42,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 17.97,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      100.6,
+      94.5,
+      88.8,
+      88.5,
+      100.3,
+      87.8,
+      86.0,
+      87.5,
+      84.3,
+      81.7,
+      78.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      102.5,
+      110.0,
+      110.4,
+      110.9,
+      110.7,
+      107.2,
+      107.0,
+      102.4,
+      105.0,
+      103.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 394
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 448
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 484
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 495
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 493
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 388
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 480
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 484
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 469
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 446
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 459
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 470
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Consumer Durables",
+    "sectorRank": 12,
+    "sectorScore": 49.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -27.9
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "SUNPHARMA",
+  "companyName": "Sun Pharmaceutical Industries",
+  "sector": "Healthcare & Pharma",
+  "cmp": 1892.6,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "SUNPHARMA",
+      "companyName": "Sun Pharmaceutical Industries",
+      "sector": "Healthcare & Pharma",
+      "cmp": 1892.6,
+      "rank": 6,
+      "previousRank": 9,
+      "rankChange": 3,
+      "momentumScore": 86.1,
+      "scoreChange": 1.9,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Steady Uptrend",
+      "relativeStrength": 117.4,
+      "returns": {
+        "1M": 8.4,
+        "3M": 17.8,
+        "6M": 29.6,
+        "9M": 39.4,
+        "12M": 49.8
+      }
+    },
+    "positional": {
+      "symbol": "SUNPHARMA",
+      "companyName": "Sun Pharmaceutical Industries",
+      "sector": "Healthcare & Pharma",
+      "cmp": 1892.6,
+      "rank": 2,
+      "previousRank": 3,
+      "rankChange": 1,
+      "momentumScore": 91.5,
+      "scoreChange": 1.4,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 124.7,
+      "returns": {
+        "1M": 8.4,
+        "3M": 17.8,
+        "6M": 29.6,
+        "9M": 39.4,
+        "12M": 49.8
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 79.2,
+      "subMetrics": {
+        "1M": 8.4,
+        "3M": 17.8,
+        "6M": 29.6,
+        "9M": 39.4,
+        "12M": 49.8
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 85.5,
+      "subMetrics": {
+        "vsNifty500": 17.4,
+        "vsSector": 7.7,
+        "vsUniversePct": 98.5
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 85.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 94.8,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 86.9,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 84.6,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1816.9,
+    "dma50": 1722.27,
+    "dma100": 1608.71,
+    "dma200": 1476.23,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.2,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 56.3,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -6.9,
+    "downsideCapture": 41.5,
+    "recoveryDays": 14,
+    "relativeDrawdownPct": 7.3,
+    "dist52WHighPct": -1.4,
+    "volAdjPerf": 2.41,
+    "resilienceScore": 94.8
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -6.9,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 406.0,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.2,
+      107.5,
+      106.6,
+      108.9,
+      111.2,
+      110.2,
+      112.5,
+      114.8,
+      113.9,
+      116.2,
+      118.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.9,
+      101.8,
+      102.6,
+      103.5,
+      104.4,
+      105.3,
+      106.2,
+      107.1,
+      107.9,
+      108.8,
+      109.7
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 27
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 25
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 23
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 21
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 19
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 17
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 16
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 14
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 12
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 10
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 9
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 6
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Healthcare & Pharma",
+    "sectorRank": 3,
+    "sectorScore": 76.8,
+    "sectorTrend": "Sustaining Uptrend",
+    "stockVsSectorDelta": 9.3
+  }
+}

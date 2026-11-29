@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "STARHEALTH",
+  "companyName": "Star Health and Allied Insurance Company Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 570.45,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "STARHEALTH",
+      "companyName": "Star Health and Allied Insurance Company Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 570.45,
+      "rank": 199,
+      "previousRank": 207,
+      "rankChange": 8,
+      "momentumScore": 57.3,
+      "scoreChange": 0.7,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 96.5,
+      "returns": {
+        "1M": 4.33,
+        "3M": -2.13,
+        "6M": 8.85,
+        "9M": 20.45,
+        "12M": 10.65
+      }
+    },
+    "positional": {
+      "symbol": "STARHEALTH",
+      "companyName": "Star Health and Allied Insurance Company Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 570.45,
+      "rank": 130,
+      "previousRank": 86,
+      "rankChange": -44,
+      "momentumScore": 64.7,
+      "scoreChange": -4.7,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 104.1,
+      "returns": {
+        "1M": 4.33,
+        "3M": -2.13,
+        "6M": 8.85,
+        "9M": 20.45,
+        "12M": 10.65
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 64.4,
+      "subMetrics": {
+        "1M": 4.33,
+        "3M": -2.13,
+        "6M": 8.85,
+        "9M": 20.45,
+        "12M": 10.65
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 65.0,
+      "subMetrics": {
+        "rsNifty500": 104.07190780649958,
+        "rsSector": 99.61595434410044
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 73.1,
+      "subMetrics": {
+        "daysAbove50DmaPct": 57.1,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 77.0,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 31.3,
+      "subMetrics": {
+        "relVolume20D": 0.56,
+        "upDownVolumeRatio": 1.06,
+        "deliveryPct": 3.08
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 56.5,
+      "subMetrics": {
+        "atrPct": 3.17,
+        "histVolPct": 26.08,
+        "avgDailyTurnoverCr": 21.11
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 557.47,
+    "dma50": 548.61,
+    "dma100": 565.5,
+    "dma200": 532.78,
+    "distFrom20EmaPct": 2.33,
+    "distFrom50DmaPct": 3.98,
+    "distFrom100DmaPct": 0.88,
+    "distFrom200DmaPct": 7.07,
+    "daysAbove50DmaPct": 57.1,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.56,
+    "avg20DVolumeLakhs": 3.83,
+    "volumeExpansionPct": -42.32,
+    "upDownVolumeRatio": 1.06,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 3.08
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -16.27,
+    "downsideCapture": 44.37,
+    "recoveryDays": 56,
+    "relativeDrawdownPct": -1.45,
+    "dist52WHighPct": -8.71,
+    "volAdjPerf": 0.6,
+    "resilienceScore": 77.0
+  },
+  "riskMetrics": {
+    "atrPct": 3.17,
+    "historicalVolPct": 26.08,
+    "maxDrawdownPct": -16.27,
+    "abnormalGapsCount": 1,
+    "avgDailyTurnoverCr": 21.11,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      100.6,
+      112.1,
+      113.6,
+      112.1,
+      108.5,
+      106.1,
+      104.8,
+      108.6,
+      108.4,
+      101.8,
+      104.3
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 82
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 111
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 51
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 25
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 49
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 50
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 102
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 111
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 137
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 80
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 158
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 130
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 16.6
+  }
+}

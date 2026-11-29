@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "GRSE",
+  "companyName": "Garden Reach Shipbuilders & Engineers Ltd.",
+  "sector": "Nifty Infrastructure",
+  "cmp": 2144.0,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "GRSE",
+      "companyName": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 2144.0,
+      "rank": 379,
+      "previousRank": 462,
+      "rankChange": 83,
+      "momentumScore": 32.6,
+      "scoreChange": 12.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 81.1,
+      "returns": {
+        "1M": 11.04,
+        "3M": -17.78,
+        "6M": -19.47,
+        "9M": -14.42,
+        "12M": -24.97
+      }
+    },
+    "positional": {
+      "symbol": "GRSE",
+      "companyName": "Garden Reach Shipbuilders & Engineers Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 2144.0,
+      "rank": 392,
+      "previousRank": 467,
+      "rankChange": 75,
+      "momentumScore": 32.1,
+      "scoreChange": 9.2,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 77.0,
+      "returns": {
+        "1M": 11.04,
+        "3M": -17.78,
+        "6M": -19.47,
+        "9M": -14.42,
+        "12M": -24.97
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 23.4,
+      "subMetrics": {
+        "1M": 11.04,
+        "3M": -17.78,
+        "6M": -19.47,
+        "9M": -14.42,
+        "12M": -24.97
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 16.9,
+      "subMetrics": {
+        "rsNifty500": 76.98813714165608,
+        "rsSector": 79.55777838222431
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 35.4,
+      "subMetrics": {
+        "daysAbove50DmaPct": 13.5,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 21.6,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 81.7,
+      "subMetrics": {
+        "relVolume20D": 1.24,
+        "upDownVolumeRatio": 3.12,
+        "deliveryPct": 1.01
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 44.7,
+      "subMetrics": {
+        "atrPct": 3.15,
+        "histVolPct": 30.42,
+        "avgDailyTurnoverCr": 162.91
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 2093.4,
+    "dma50": 2132.05,
+    "dma100": 2360.76,
+    "dma200": 2473.48,
+    "distFrom20EmaPct": 2.42,
+    "distFrom50DmaPct": 0.56,
+    "distFrom100DmaPct": -9.18,
+    "distFrom200DmaPct": -13.32,
+    "daysAbove50DmaPct": 13.5,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.24,
+    "avg20DVolumeLakhs": 7.72,
+    "volumeExpansionPct": 46.47,
+    "upDownVolumeRatio": 3.12,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 1.01
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -39.85,
+    "downsideCapture": 165.85,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -25.03,
+    "dist52WHighPct": -35.79,
+    "volAdjPerf": -0.42,
+    "resilienceScore": 21.6
+  },
+  "riskMetrics": {
+    "atrPct": 3.15,
+    "historicalVolPct": 30.42,
+    "maxDrawdownPct": -39.85,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 162.91,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      101.5,
+      102.7,
+      96.6,
+      96.0,
+      95.6,
+      93.1,
+      91.5,
+      83.4,
+      75.2,
+      80.8,
+      77.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      98.8,
+      98.8,
+      97.1,
+      97.0,
+      96.6,
+      95.9,
+      96.0,
+      95.8,
+      96.5,
+      97.1,
+      96.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 236
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 281
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 187
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 290
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 304
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 273
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 314
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 385
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 422
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 464
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 433
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 392
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Infrastructure",
+    "sectorRank": 15,
+    "sectorScore": 45.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -13.0
+  }
+}

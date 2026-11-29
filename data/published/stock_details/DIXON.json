@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "DIXON",
+  "companyName": "Dixon Technologies (India) Ltd.",
+  "sector": "Nifty Consumer Durables",
+  "cmp": 13138.0,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "DIXON",
+      "companyName": "Dixon Technologies (India) Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 13138.0,
+      "rank": 261,
+      "previousRank": 245,
+      "rankChange": -16,
+      "momentumScore": 47.6,
+      "scoreChange": -2.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 86.4,
+      "returns": {
+        "1M": 16.96,
+        "3M": -12.35,
+        "6M": 12.55,
+        "9M": 14.07,
+        "12M": -16.3
+      }
+    },
+    "positional": {
+      "symbol": "DIXON",
+      "companyName": "Dixon Technologies (India) Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 13138.0,
+      "rank": 234,
+      "previousRank": 262,
+      "rankChange": 28,
+      "momentumScore": 52.0,
+      "scoreChange": 3.7,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 107.6,
+      "returns": {
+        "1M": 16.96,
+        "3M": -12.35,
+        "6M": 12.55,
+        "9M": 14.07,
+        "12M": -16.3
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 56.0,
+      "subMetrics": {
+        "1M": 16.96,
+        "3M": -12.35,
+        "6M": 12.55,
+        "9M": 14.07,
+        "12M": -16.3
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 72.5,
+      "subMetrics": {
+        "rsNifty500": 107.60573510247067,
+        "rsSector": 103.86000553004043
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 57.1,
+      "subMetrics": {
+        "daysAbove50DmaPct": 65.1,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 25.0,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 50.7,
+      "subMetrics": {
+        "relVolume20D": 1.03,
+        "upDownVolumeRatio": 1.13,
+        "deliveryPct": 1.51
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 47.8,
+      "subMetrics": {
+        "atrPct": 3.21,
+        "histVolPct": 35.57,
+        "avgDailyTurnoverCr": 502.79
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 12761.41,
+    "dma50": 12647.1,
+    "dma100": 13370.36,
+    "dma200": 12246.58,
+    "distFrom20EmaPct": 2.95,
+    "distFrom50DmaPct": 3.88,
+    "distFrom100DmaPct": -1.74,
+    "distFrom200DmaPct": 7.28,
+    "daysAbove50DmaPct": 65.1,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.03,
+    "avg20DVolumeLakhs": 4.0,
+    "volumeExpansionPct": 21.01,
+    "upDownVolumeRatio": 1.13,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 1.51
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -37.75,
+    "downsideCapture": 165.11,
+    "recoveryDays": 163,
+    "relativeDrawdownPct": -22.94,
+    "dist52WHighPct": -16.72,
+    "volAdjPerf": -0.2,
+    "resilienceScore": 25.0
+  },
+  "riskMetrics": {
+    "atrPct": 3.21,
+    "historicalVolPct": 35.57,
+    "maxDrawdownPct": -37.75,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 502.79,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      99.8,
+      101.3,
+      122.0,
+      117.0,
+      116.3,
+      122.7,
+      111.2,
+      114.5,
+      102.0,
+      104.5,
+      107.2
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      102.5,
+      110.0,
+      110.4,
+      110.9,
+      110.7,
+      107.2,
+      107.0,
+      102.4,
+      105.0,
+      103.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 396
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 341
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 340
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 186
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 152
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 195
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 135
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 194
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 218
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 257
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 231
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 234
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Consumer Durables",
+    "sectorRank": 12,
+    "sectorScore": 49.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 2.7
+  }
+}

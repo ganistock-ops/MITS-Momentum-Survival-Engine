@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "TATAMOTORS",
+  "companyName": "Tata Motors Ltd",
+  "sector": "Automobiles & Ancillaries",
+  "cmp": 786.25,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "TATAMOTORS",
+      "companyName": "Tata Motors Ltd",
+      "sector": "Automobiles & Ancillaries",
+      "cmp": 786.25,
+      "rank": 214,
+      "previousRank": 88,
+      "rankChange": -126,
+      "momentumScore": 48.2,
+      "scoreChange": -12.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Downtrend",
+      "relativeStrength": 87.4,
+      "returns": {
+        "1M": -8.2,
+        "3M": -11.4,
+        "6M": -6.8,
+        "9M": 2.4,
+        "12M": 9.1
+      }
+    },
+    "positional": {
+      "rank": 223,
+      "previousRank": 99,
+      "rankChange": -126,
+      "momentumScore": 46.4,
+      "scoreChange": -12.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Downtrend",
+      "relativeStrength": 87.4,
+      "returns": {
+        "1M": -8.2,
+        "3M": -11.4,
+        "6M": -6.8,
+        "9M": 2.4,
+        "12M": 9.1
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 51.4,
+      "subMetrics": {
+        "1M": -8.2,
+        "3M": -11.4,
+        "6M": -6.8,
+        "9M": 2.4,
+        "12M": 9.1
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 46.6,
+      "subMetrics": {
+        "vsNifty500": -12.6,
+        "vsSector": -10.0,
+        "vsUniversePct": 46.5
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 48.4,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24,
+        "maAlignment": "Bearish / Broken",
+        "structure": "Lower High / Lower Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 46.7,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 50.0,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 0.72,
+        "deliveryPct": 36.8
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 45.7,
+      "subMetrics": {
+        "atrPct": 3.48,
+        "annualizedVolPct": 38.9,
+        "turnoverConsistency": "Moderate"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 809.84,
+    "dma50": 833.43,
+    "dma100": 849.15,
+    "dma200": 817.7,
+    "distFrom20EmaPct": -2.91,
+    "distFrom50DmaPct": -5.66,
+    "distFrom100DmaPct": -7.41,
+    "distFrom200DmaPct": -3.85,
+    "daysAbove50DmaPct": 24,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 58.4,
+    "volumeExpansionPct": -19.2,
+    "upDownVolumeRatio": 0.72,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 36.8
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.4,
+    "downsideCapture": 118.2,
+    "recoveryDays": null,
+    "relativeDrawdownPct": -8.2,
+    "dist52WHighPct": -21.5,
+    "volAdjPerf": 0.64,
+    "resilienceScore": 46.7
+  },
+  "riskMetrics": {
+    "atrPct": 3.48,
+    "historicalVolPct": 38.9,
+    "maxDrawdownPct": -22.4,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 420.5,
+    "turnoverConsistency": "Elevated Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      106.9,
+      106.1,
+      105.4,
+      101.3,
+      100.5,
+      99.7,
+      95.7,
+      94.9,
+      94.1,
+      90.0,
+      89.3,
+      88.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.8,
+      99.5,
+      99.3,
+      99.1,
+      98.8,
+      98.6,
+      98.3,
+      98.1,
+      97.9,
+      97.6,
+      97.4
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 23
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 40
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 58
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 75
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 92
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 110
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 127
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 145
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 162
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 179
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 88
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 214
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Automobiles & Ancillaries",
+    "sectorRank": 7,
+    "sectorScore": 62.3,
+    "sectorTrend": "Mixed / Neutral",
+    "stockVsSectorDelta": -14.1
+  }
+}

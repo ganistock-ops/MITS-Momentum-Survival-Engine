@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "DIXON",
+  "companyName": "Dixon Technologies (India) Ltd",
+  "sector": "Consumer Discretionary",
+  "cmp": 15840.0,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "DIXON",
+      "companyName": "Dixon Technologies (India) Ltd",
+      "sector": "Consumer Discretionary",
+      "cmp": 15840.0,
+      "rank": 3,
+      "previousRank": 8,
+      "rankChange": 5,
+      "momentumScore": 89.6,
+      "scoreChange": 3.4,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Breakout Aligned",
+      "relativeStrength": 122.8,
+      "returns": {
+        "1M": 14.2,
+        "3M": 29.4,
+        "6M": 48.1,
+        "9M": 62.5,
+        "12M": 84.3
+      }
+    },
+    "positional": {
+      "symbol": "DIXON",
+      "companyName": "Dixon Technologies (India) Ltd",
+      "sector": "Consumer Discretionary",
+      "cmp": 15840.0,
+      "rank": 7,
+      "previousRank": 10,
+      "rankChange": 3,
+      "momentumScore": 85.2,
+      "scoreChange": 2.2,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 119.8,
+      "returns": {
+        "1M": 14.2,
+        "3M": 29.4,
+        "6M": 48.1,
+        "9M": 62.5,
+        "12M": 84.3
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 100.0,
+      "subMetrics": {
+        "1M": 14.2,
+        "3M": 29.4,
+        "6M": 48.1,
+        "9M": 62.5,
+        "12M": 84.3
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 88.0,
+      "subMetrics": {
+        "vsNifty500": 22.8,
+        "vsSector": 19.7,
+        "vsUniversePct": 99
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 89.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 75.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 89.4,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 87.1,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 15206.4,
+    "dma50": 14414.4,
+    "dma100": 13464.0,
+    "dma200": 12355.2,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 33.2,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -15.6,
+    "downsideCapture": 86.2,
+    "recoveryDays": 38,
+    "relativeDrawdownPct": -1.4,
+    "dist52WHighPct": -4.1,
+    "volAdjPerf": 1.72,
+    "resilienceScore": 75.4
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -15.6,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 246.5,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.7,
+      108.5,
+      108.0,
+      110.8,
+      113.6,
+      113.2,
+      116.0,
+      118.8,
+      118.3,
+      121.1,
+      123.9
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.3,
+      100.6,
+      100.8,
+      101.1,
+      101.4,
+      101.7,
+      102.0,
+      102.3,
+      102.5,
+      102.8,
+      103.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 26
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 24
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 22
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 20
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 18
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 16
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 13
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 11
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 9
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 7
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 8
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 3
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Consumer Discretionary",
+    "sectorRank": 5,
+    "sectorScore": 69.5,
+    "sectorTrend": "Selective Leadership",
+    "stockVsSectorDelta": 20.1
+  }
+}

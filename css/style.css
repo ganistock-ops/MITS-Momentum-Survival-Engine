@@ -1,0 +1,151 @@
+/* ==========================================================================
+   MITS 360° – MOMENTUM SURVIVAL ENGINE
+   Design System Tokens & Scoped Base Typography (Prefix: .mits-ms-)
+   WordPress / Elementor Safe: Zero global tag selectors outside .mits-ms-root
+   ========================================================================== */
+
+.mits-ms-root {
+  --mits-bg-canvas: #080d17;
+  --mits-bg-sidebar: #0b111e;
+  --mits-bg-surface: #0f1728;
+  --mits-bg-surface-2: #141f35;
+  --mits-bg-elevated: #192640;
+  --mits-bg-hover: #1c2b47;
+
+  --mits-border-subtle: rgba(148, 163, 184, 0.11);
+  --mits-border-default: rgba(148, 163, 184, 0.18);
+  --mits-border-strong: rgba(148, 163, 184, 0.30);
+
+  --mits-text-primary: #eef2f8;
+  --mits-text-secondary: #9fb0c8;
+  --mits-text-muted: #6e809b;
+  --mits-text-faint: #4b5b75;
+
+  /* Institutional Semantic Palette (Restrained, High-Contrast) */
+  --mits-green: #10b981;
+  --mits-green-soft: rgba(16, 185, 129, 0.13);
+  --mits-green-border: rgba(16, 185, 129, 0.32);
+  --mits-emerald: #34d399;
+
+  --mits-teal: #14b8a6;
+  --mits-teal-soft: rgba(20, 184, 166, 0.13);
+  --mits-teal-border: rgba(20, 184, 166, 0.32);
+
+  --mits-blue: #3b82f6;
+  --mits-blue-soft: rgba(59, 130, 246, 0.14);
+  --mits-blue-border: rgba(59, 130, 246, 0.32);
+
+  --mits-amber: #f59e0b;
+  --mits-amber-soft: rgba(245, 158, 11, 0.13);
+  --mits-amber-border: rgba(245, 158, 11, 0.34);
+
+  --mits-red: #ef4444;
+  --mits-red-soft: rgba(239, 68, 68, 0.13);
+  --mits-red-border: rgba(239, 68, 68, 0.34);
+
+  --mits-slate-badge: rgba(148, 163, 184, 0.14);
+
+  --mits-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --mits-font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  --mits-radius-sm: 6px;
+  --mits-radius-md: 10px;
+  --mits-radius-lg: 14px;
+  --mits-shadow-sm: 0 1px 2px rgba(2, 6, 16, 0.35);
+  --mits-shadow-md: 0 8px 24px rgba(2, 6, 16, 0.45);
+  --mits-transition: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--mits-font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--mits-text-primary);
+  background-color: var(--mits-bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: clip;
+}
+
+.mits-ms-root *,
+.mits-ms-root *::before,
+.mits-ms-root *::after {
+  box-sizing: border-box;
+}
+
+.mits-ms-root h1,
+.mits-ms-root h2,
+.mits-ms-root h3,
+.mits-ms-root h4,
+.mits-ms-root p,
+.mits-ms-root ul,
+.mits-ms-root ol {
+  margin: 0;
+  padding: 0;
+}
+
+.mits-ms-root ul,
+.mits-ms-root ol {
+  list-style: none;
+}
+
+.mits-ms-root button,
+.mits-ms-root input,
+.mits-ms-root select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.mits-ms-root a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Tabular Numerals for Financial Precision */
+.mits-ms-num {
+  font-family: var(--mits-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.mits-ms-pos { color: var(--mits-emerald); }
+.mits-ms-neg { color: #f87171; }
+.mits-ms-warn { color: #fbbf24; }
+.mits-ms-muted { color: var(--mits-text-muted); }
+.mits-ms-sec { color: var(--mits-text-secondary); }
+
+/* Custom Scrollbars inside Scoped Root */
+.mits-ms-root ::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+.mits-ms-root ::-webkit-scrollbar-track {
+  background: var(--mits-bg-canvas);
+}
+.mits-ms-root ::-webkit-scrollbar-thumb {
+  background: #23324d;
+  border-radius: 4px;
+}
+.mits-ms-root ::-webkit-scrollbar-thumb:hover {
+  background: #33486e;
+}
+
+/* Focus Accessibility */
+.mits-ms-root :focus-visible {
+  outline: 2px solid var(--mits-blue);
+  outline-offset: 2px;
+}
+
+.mits-ms-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "PERSISTENT",
+  "companyName": "Persistent Systems Ltd",
+  "sector": "Information Technology",
+  "cmp": 6125.75,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "PERSISTENT",
+      "companyName": "Persistent Systems Ltd",
+      "sector": "Information Technology",
+      "cmp": 6125.75,
+      "rank": 4,
+      "previousRank": 29,
+      "rankChange": 25,
+      "momentumScore": 88.2,
+      "scoreChange": 9.6,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 121.0,
+      "returns": {
+        "1M": 15.6,
+        "3M": 26.8,
+        "6M": 37.9,
+        "9M": 45.2,
+        "12M": 58.6
+      }
+    },
+    "positional": {
+      "symbol": "PERSISTENT",
+      "companyName": "Persistent Systems Ltd",
+      "sector": "Information Technology",
+      "cmp": 6125.75,
+      "rank": 8,
+      "previousRank": 19,
+      "rankChange": 11,
+      "momentumScore": 84.5,
+      "scoreChange": 4.8,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 117.1,
+      "returns": {
+        "1M": 15.6,
+        "3M": 26.8,
+        "6M": 37.9,
+        "9M": 45.2,
+        "12M": 58.6
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 93.6,
+      "subMetrics": {
+        "1M": 15.6,
+        "3M": 26.8,
+        "6M": 37.9,
+        "9M": 45.2,
+        "12M": 58.6
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 86.6,
+      "subMetrics": {
+        "vsNifty500": 21.0,
+        "vsSector": 8.1,
+        "vsUniversePct": 99
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 87.4,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 87.6,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 86.0,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 85.7,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 5880.72,
+    "dma50": 5574.43,
+    "dma100": 5206.89,
+    "dma200": 4778.09,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.2,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 50.0,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -10.5,
+    "downsideCapture": 61.0,
+    "recoveryDays": 22,
+    "relativeDrawdownPct": 3.7,
+    "dist52WHighPct": -1.8,
+    "volAdjPerf": 2.09,
+    "resilienceScore": 87.6
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -10.5,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 362.5,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.5,
+      108.2,
+      107.5,
+      110.2,
+      112.8,
+      112.2,
+      114.8,
+      117.5,
+      116.8,
+      119.5,
+      122.1
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      101.2,
+      102.3,
+      103.5,
+      104.7,
+      105.9,
+      107.0,
+      108.2,
+      109.4,
+      110.6,
+      111.7,
+      112.9
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 47
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 43
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 39
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 35
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 31
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 27
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 24
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 20
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 16
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 12
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 29
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 4
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Information Technology",
+    "sectorRank": 2,
+    "sectorScore": 79.2,
+    "sectorTrend": "Accelerating",
+    "stockVsSectorDelta": 9.0
+  }
+}

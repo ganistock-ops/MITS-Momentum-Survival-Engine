@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "FORCEMOT",
+  "companyName": "Force Motors Ltd.",
+  "sector": "Nifty Auto",
+  "cmp": 20179.0,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "FORCEMOT",
+      "companyName": "Force Motors Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 20179.0,
+      "rank": 93,
+      "previousRank": 97,
+      "rankChange": 4,
+      "momentumScore": 70.5,
+      "scoreChange": 1.8,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 114.1,
+      "returns": {
+        "1M": 16.14,
+        "3M": 15.77,
+        "6M": 1.74,
+        "9M": -20.04,
+        "12M": 15.71
+      }
+    },
+    "positional": {
+      "symbol": "FORCEMOT",
+      "companyName": "Force Motors Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 20179.0,
+      "rank": 232,
+      "previousRank": 333,
+      "rankChange": 101,
+      "momentumScore": 52.2,
+      "scoreChange": 11.4,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 97.3,
+      "returns": {
+        "1M": 16.14,
+        "3M": 15.77,
+        "6M": 1.74,
+        "9M": -20.04,
+        "12M": 15.71
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 61.5,
+      "subMetrics": {
+        "1M": 16.14,
+        "3M": 15.77,
+        "6M": 1.74,
+        "9M": -20.04,
+        "12M": 15.71
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 55.3,
+      "subMetrics": {
+        "rsNifty500": 97.2746944120342,
+        "rsSector": 95.54101291259126
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 56.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 27.0,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 36.8,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 54.6,
+      "subMetrics": {
+        "relVolume20D": 0.59,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 1.47
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 46.3,
+      "subMetrics": {
+        "atrPct": 3.5,
+        "histVolPct": 34.52,
+        "avgDailyTurnoverCr": 172.31
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 19380.9,
+    "dma50": 17969.5,
+    "dma100": 17958.02,
+    "dma200": 19353.94,
+    "distFrom20EmaPct": 4.12,
+    "distFrom50DmaPct": 12.3,
+    "distFrom100DmaPct": 12.37,
+    "distFrom200DmaPct": 4.26,
+    "daysAbove50DmaPct": 27.0,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.59,
+    "avg20DVolumeLakhs": 0.9,
+    "volumeExpansionPct": 19.19,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 1.47
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -36.37,
+    "downsideCapture": 149.78,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -21.56,
+    "dist52WHighPct": -23.71,
+    "volAdjPerf": 0.53,
+    "resilienceScore": 36.8
+  },
+  "riskMetrics": {
+    "atrPct": 3.5,
+    "historicalVolPct": 34.52,
+    "maxDrawdownPct": -36.37,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 172.31,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      91.5,
+      93.4,
+      92.1,
+      88.2,
+      91.3,
+      87.6,
+      88.5,
+      89.1,
+      88.5,
+      92.4,
+      97.4
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.5,
+      98.4,
+      98.5,
+      104.7,
+      105.9,
+      103.0,
+      101.5,
+      98.4,
+      99.2,
+      101.3,
+      100.7
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 265
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 339
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 384
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 446
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 467
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 420
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 457
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 435
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 435
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 415
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 286
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 232
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Auto",
+    "sectorRank": 6,
+    "sectorScore": 55.7,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": -3.5
+  }
+}

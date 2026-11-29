@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Momentum Survival & Resilience",
+  "type": "object",
+  "required": ["meta", "benchmark", "records"],
+  "properties": {
+    "meta": { "type": "object" },
+    "benchmark": {
+      "type": "object",
+      "required": ["name", "maxDrawdownPct", "downsideCapture", "recoveryDays", "dist52WHighPct", "volAdjReturn", "resilienceScore"]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "symbol",
+          "companyName",
+          "sector",
+          "profile",
+          "resilienceObservationStatus",
+          "maxDrawdownPct",
+          "downsideCapture",
+          "recoveryDays",
+          "relativeDrawdownPct",
+          "dist52WHighPct",
+          "volAdjPerf",
+          "resilienceScore"
+        ]
+      }
+    }
+  }
+}

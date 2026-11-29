@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "KIMS",
+  "companyName": "Krishna Institute of Medical Sciences Ltd.",
+  "sector": "Nifty Healthcare",
+  "cmp": 785.5,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "KIMS",
+      "companyName": "Krishna Institute of Medical Sciences Ltd.",
+      "sector": "Nifty Healthcare",
+      "cmp": 785.5,
+      "rank": 189,
+      "previousRank": 232,
+      "rankChange": 43,
+      "momentumScore": 58.6,
+      "scoreChange": 6.1,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 100.2,
+      "returns": {
+        "1M": 12.59,
+        "3M": 1.68,
+        "6M": 2.31,
+        "9M": 12.14,
+        "12M": 17.55
+      }
+    },
+    "positional": {
+      "symbol": "KIMS",
+      "companyName": "Krishna Institute of Medical Sciences Ltd.",
+      "sector": "Nifty Healthcare",
+      "cmp": 785.5,
+      "rank": 153,
+      "previousRank": 175,
+      "rankChange": 22,
+      "momentumScore": 61.7,
+      "scoreChange": 3.6,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 97.8,
+      "returns": {
+        "1M": 12.59,
+        "3M": 1.68,
+        "6M": 2.31,
+        "9M": 12.14,
+        "12M": 17.55
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 66.7,
+      "subMetrics": {
+        "1M": 12.59,
+        "3M": 1.68,
+        "6M": 2.31,
+        "9M": 12.14,
+        "12M": 17.55
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 52.7,
+      "subMetrics": {
+        "rsNifty500": 97.81715132547278,
+        "rsSector": 90.21699337540151
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 72.7,
+      "subMetrics": {
+        "daysAbove50DmaPct": 56.3,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 73.7,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 20.4,
+      "subMetrics": {
+        "relVolume20D": 0.18,
+        "upDownVolumeRatio": 0.89,
+        "deliveryPct": 3.08
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 64.7,
+      "subMetrics": {
+        "atrPct": 2.68,
+        "histVolPct": 25.21,
+        "avgDailyTurnoverCr": 33.67
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 754.94,
+    "dma50": 735.92,
+    "dma100": 763.58,
+    "dma200": 738.25,
+    "distFrom20EmaPct": 4.05,
+    "distFrom50DmaPct": 6.74,
+    "distFrom100DmaPct": 2.87,
+    "distFrom200DmaPct": 6.4,
+    "daysAbove50DmaPct": 56.3,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.18,
+    "avg20DVolumeLakhs": 4.49,
+    "volumeExpansionPct": -8.8,
+    "upDownVolumeRatio": 0.89,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 3.08
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -21.81,
+    "downsideCapture": 81.78,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -6.99,
+    "dist52WHighPct": -8.45,
+    "volAdjPerf": 0.69,
+    "resilienceScore": 73.7
+  },
+  "riskMetrics": {
+    "atrPct": 2.68,
+    "historicalVolPct": 25.21,
+    "maxDrawdownPct": -21.81,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 33.67,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      101.7,
+      103.7,
+      101.2,
+      100.4,
+      99.4,
+      95.0,
+      103.8,
+      91.4,
+      90.9,
+      89.7,
+      96.0
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.8,
+      102.8,
+      104.0,
+      104.6,
+      102.1,
+      104.9,
+      106.5,
+      106.2,
+      105.2,
+      108.2,
+      108.6
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 129
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 58
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 86
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 75
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 83
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 84
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 243
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 75
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 197
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 203
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 221
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 153
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Healthcare",
+    "sectorRank": 4,
+    "sectorScore": 58.9,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 2.8
+  }
+}

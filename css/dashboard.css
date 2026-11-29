@@ -1,0 +1,365 @@
+/* ==========================================================================
+   MITS 360° – MOMENTUM SURVIVAL ENGINE
+   Dashboard Shell, Layout Grids, Sidebar & Page Structures
+   ========================================================================== */
+
+.mits-ms-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--mits-bg-canvas);
+}
+
+/* Sidebar Navigation */
+.mits-ms-sidebar {
+  width: 256px;
+  flex-shrink: 0;
+  background: var(--mits-bg-sidebar);
+  border-right: 1px solid var(--mits-border-subtle);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 40;
+  transition: transform var(--mits-transition), width var(--mits-transition);
+}
+
+.mits-ms-sidebar-brand {
+  padding: 18px 18px 16px;
+  border-bottom: 1px solid var(--mits-border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mits-ms-brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #0f1728;
+  border: 1px solid var(--mits-border-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mits-ms-brand-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--mits-text-primary);
+  line-height: 1.2;
+}
+
+.mits-ms-brand-sub {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  color: var(--mits-green);
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+.mits-ms-nav-group {
+  padding: 14px 12px 6px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.mits-ms-nav-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mits-text-faint);
+  padding: 0 10px 8px;
+}
+
+.mits-ms-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.mits-ms-nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--mits-radius-sm);
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--mits-text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--mits-transition), color var(--mits-transition), border-color var(--mits-transition);
+}
+
+.mits-ms-nav-item:hover {
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--mits-text-primary);
+}
+
+.mits-ms-nav-item.is-active {
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.28);
+  color: var(--mits-text-primary);
+  font-weight: 600;
+}
+
+.mits-ms-nav-item.is-active .mits-ms-nav-icon {
+  color: var(--mits-emerald);
+}
+
+.mits-ms-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.mits-ms-nav-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--mits-text-muted);
+}
+
+.mits-ms-nav-count {
+  font-size: 11px;
+  font-family: var(--mits-font-mono);
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.1);
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-sidebar-footer {
+  padding: 14px 16px;
+  border-top: 1px solid var(--mits-border-subtle);
+  background: rgba(8, 13, 23, 0.55);
+}
+
+.mits-ms-eod-meta-box {
+  font-size: 11px;
+  color: var(--mits-text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mits-ms-eod-meta-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Main Workspace Column */
+.mits-ms-workspace {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Global Institutional Header */
+.mits-ms-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(11, 17, 30, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--mits-border-subtle);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mits-ms-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.mits-ms-mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-border-default);
+  background: var(--mits-bg-surface);
+  color: var(--mits-text-primary);
+  cursor: pointer;
+}
+
+.mits-ms-header-title-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.mits-ms-header-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mits-text-muted);
+}
+
+.mits-ms-header-page-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--mits-text-primary);
+  line-height: 1.25;
+}
+
+.mits-ms-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Status / Demo Disclosure Strip */
+.mits-ms-notice-bar {
+  padding: 8px 24px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--mits-border-subtle);
+}
+
+.mits-ms-notice-bar.is-demo {
+  background: rgba(245, 158, 11, 0.08);
+  border-bottom-color: rgba(245, 158, 11, 0.22);
+  color: #fcd34d;
+}
+
+.mits-ms-notice-bar.is-error {
+  background: rgba(239, 68, 68, 0.1);
+  border-bottom-color: rgba(239, 68, 68, 0.28);
+  color: #fca5a5;
+}
+
+.mits-ms-notice-bar.is-live {
+  background: rgba(16, 185, 129, 0.08);
+  border-bottom-color: rgba(16, 185, 129, 0.22);
+  color: #6ee7b7;
+}
+
+/* Main Content Area */
+.mits-ms-content {
+  padding: 20px 24px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1580px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Page View Transition */
+.mits-ms-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: mitsMsFadeIn 180ms ease-out;
+}
+
+@keyframes mitsMsFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Grid Systems */
+.mits-ms-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mits-ms-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mits-ms-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.mits-ms-grid-asym {
+  display: grid;
+  grid-template-columns: 1.2fr 1.8fr;
+  gap: 18px;
+}
+
+.mits-ms-grid-asym-rev {
+  display: grid;
+  grid-template-columns: 1.65fr 1.35fr;
+  gap: 18px;
+}
+
+/* Sector Heatmap Tiles */
+.mits-ms-heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mits-ms-heatmap-tile {
+  border-radius: var(--mits-radius-sm);
+  padding: 12px;
+  border: 1px solid var(--mits-border-default);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  transition: transform var(--mits-transition), border-color var(--mits-transition);
+}
+
+.mits-ms-heatmap-tile:hover {
+  transform: translateY(-1px);
+  border-color: var(--mits-border-strong);
+}
+
+/* Stock Deep Dive Header */
+.mits-ms-deepdive-hero {
+  background: var(--mits-bg-surface);
+  border: 1px solid var(--mits-border-default);
+  border-radius: var(--mits-radius-md);
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Backtest Lab Structural Layout */
+.mits-ms-backtest-layout {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.mits-ms-sidebar-backdrop {
+  display: none;
+}

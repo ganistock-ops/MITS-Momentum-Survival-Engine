@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Momentum Weakening",
+  "type": "object",
+  "required": ["meta", "records"],
+  "properties": {
+    "meta": { "type": "object" },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "symbol",
+          "companyName",
+          "sector",
+          "profile",
+          "currentRank",
+          "previousRank",
+          "rankDeterioration",
+          "momentumScore",
+          "rsDecline",
+          "trendWeakening",
+          "volumeDeterioration",
+          "exhaustionSignal",
+          "breakdownAlert",
+          "lifecycleStage"
+        ]
+      }
+    }
+  }
+}

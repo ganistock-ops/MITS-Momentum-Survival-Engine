@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "SRF",
+  "companyName": "SRF Limited",
+  "sector": "Specialty Chemicals",
+  "cmp": 2465.8,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "SRF",
+      "companyName": "SRF Limited",
+      "sector": "Specialty Chemicals",
+      "cmp": 2465.8,
+      "rank": 28,
+      "previousRank": 92,
+      "rankChange": 64,
+      "momentumScore": 72.1,
+      "scoreChange": 14.5,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Base Breakout",
+      "relativeStrength": 105.9,
+      "returns": {
+        "1M": 10.2,
+        "3M": 13.4,
+        "6M": 14.8,
+        "9M": 12.1,
+        "12M": 15.4
+      }
+    },
+    "positional": {
+      "rank": 37,
+      "previousRank": 103,
+      "rankChange": 64,
+      "momentumScore": 70.3,
+      "scoreChange": 14.5,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Base Breakout",
+      "relativeStrength": 105.9,
+      "returns": {
+        "1M": 10.2,
+        "3M": 13.4,
+        "6M": 14.8,
+        "9M": 12.1,
+        "12M": 15.4
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 72.4,
+      "subMetrics": {
+        "1M": 10.2,
+        "3M": 13.4,
+        "6M": 14.8,
+        "9M": 12.1,
+        "12M": 15.4
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 72.5,
+      "subMetrics": {
+        "vsNifty500": 5.9,
+        "vsSector": 11.7,
+        "vsUniversePct": 93.0
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 73.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 70.6,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 71.9,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 71.6,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 2367.17,
+    "dma50": 2243.88,
+    "dma100": 2095.93,
+    "dma200": 1923.32,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 54.2,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -9.8,
+    "downsideCapture": 56.4,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": 4.4,
+    "dist52WHighPct": -2.8,
+    "volAdjPerf": 2.12,
+    "resilienceScore": 70.6
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -9.8,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 391.5,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      104.2,
+      105.4,
+      103.4,
+      104.7,
+      106.0,
+      103.9,
+      105.2,
+      106.5,
+      104.5,
+      105.7,
+      107.0
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.5,
+      98.9,
+      98.4,
+      97.9,
+      97.4,
+      96.8,
+      96.3,
+      95.8,
+      95.3,
+      94.7,
+      94.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 110
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 103
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 95
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 88
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 80
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 73
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 65
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 58
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 50
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 43
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 92
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 28
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Specialty Chemicals",
+    "sectorRank": 8,
+    "sectorScore": 57.8,
+    "sectorTrend": "Base Building",
+    "stockVsSectorDelta": 14.3
+  }
+}

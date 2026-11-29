@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "HDFCLIFE",
+  "companyName": "HDFC Life Insurance Company Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 588.45,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "HDFCLIFE",
+      "companyName": "HDFC Life Insurance Company Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 588.45,
+      "rank": 140,
+      "previousRank": 144,
+      "rankChange": 4,
+      "momentumScore": 64.6,
+      "scoreChange": 1.4,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 106.1,
+      "returns": {
+        "1M": 14.57,
+        "3M": 7.64,
+        "6M": -4.91,
+        "9M": -19.35,
+        "12M": -22.76
+      }
+    },
+    "positional": {
+      "symbol": "HDFCLIFE",
+      "companyName": "HDFC Life Insurance Company Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 588.45,
+      "rank": 289,
+      "previousRank": 339,
+      "rankChange": 50,
+      "momentumScore": 45.5,
+      "scoreChange": 5.3,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 90.9,
+      "returns": {
+        "1M": 14.57,
+        "3M": 7.64,
+        "6M": -4.91,
+        "9M": -19.35,
+        "12M": -22.76
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 45.1,
+      "subMetrics": {
+        "1M": 14.57,
+        "3M": 7.64,
+        "6M": -4.91,
+        "9M": -19.35,
+        "12M": -22.76
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 41.5,
+      "subMetrics": {
+        "rsNifty500": 90.91024658197541,
+        "rsSector": 87.01782415441988
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 56.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 26.2,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 35.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 49.0,
+      "subMetrics": {
+        "relVolume20D": 0.59,
+        "upDownVolumeRatio": 1.57,
+        "deliveryPct": 2.29
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 49.3,
+      "subMetrics": {
+        "atrPct": 3.12,
+        "histVolPct": 27.74,
+        "avgDailyTurnoverCr": 194.3
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 573.54,
+    "dma50": 550.72,
+    "dma100": 549.23,
+    "dma200": 586.94,
+    "distFrom20EmaPct": 2.6,
+    "distFrom50DmaPct": 6.85,
+    "distFrom100DmaPct": 7.14,
+    "distFrom200DmaPct": 0.26,
+    "daysAbove50DmaPct": 26.2,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.59,
+    "avg20DVolumeLakhs": 33.73,
+    "volumeExpansionPct": -7.95,
+    "upDownVolumeRatio": 1.57,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.29
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -34.79,
+    "downsideCapture": 117.29,
+    "recoveryDays": 21,
+    "relativeDrawdownPct": -19.97,
+    "dist52WHighPct": -25.37,
+    "volAdjPerf": -0.87,
+    "resilienceScore": 35.4
+  },
+  "riskMetrics": {
+    "atrPct": 3.12,
+    "historicalVolPct": 27.74,
+    "maxDrawdownPct": -34.79,
+    "abnormalGapsCount": 1,
+    "avgDailyTurnoverCr": 194.3,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      92.6,
+      94.3,
+      92.0,
+      88.1,
+      86.8,
+      86.5,
+      90.9,
+      92.3,
+      92.1,
+      90.4,
+      92.6
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 374
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 443
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 460
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 458
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 474
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 470
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 456
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 379
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 417
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 370
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 283
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 289
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -2.6
+  }
+}

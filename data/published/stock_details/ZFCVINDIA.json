@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "ZFCVINDIA",
+  "companyName": "ZF Commercial Vehicle Control Systems India Ltd.",
+  "sector": "Nifty Auto",
+  "cmp": 2187.1,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "ZFCVINDIA",
+      "companyName": "ZF Commercial Vehicle Control Systems India Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 2187.1,
+      "rank": 357,
+      "previousRank": 370,
+      "rankChange": 13,
+      "momentumScore": 35.3,
+      "scoreChange": 1.2,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 82.8,
+      "returns": {
+        "1M": 2.49,
+        "3M": -15.98,
+        "6M": -11.83,
+        "9M": -15.65,
+        "12M": 3.89
+      }
+    },
+    "positional": {
+      "symbol": "ZFCVINDIA",
+      "companyName": "ZF Commercial Vehicle Control Systems India Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 2187.1,
+      "rank": 319,
+      "previousRank": 376,
+      "rankChange": 57,
+      "momentumScore": 41.7,
+      "scoreChange": 6.4,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 84.3,
+      "returns": {
+        "1M": 2.49,
+        "3M": -15.98,
+        "6M": -11.83,
+        "9M": -15.65,
+        "12M": 3.89
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 32.7,
+      "subMetrics": {
+        "1M": 2.49,
+        "3M": -15.98,
+        "6M": -11.83,
+        "9M": -15.65,
+        "12M": 3.89
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 28.5,
+      "subMetrics": {
+        "rsNifty500": 84.29248591997008,
+        "rsSector": 82.79018026622516
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 25.9,
+      "subMetrics": {
+        "daysAbove50DmaPct": 42.1,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 65.5,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 64.6,
+      "subMetrics": {
+        "relVolume20D": 1.2,
+        "upDownVolumeRatio": 1.51,
+        "deliveryPct": 3.73
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 47.5,
+      "subMetrics": {
+        "atrPct": 3.79,
+        "histVolPct": 29.45,
+        "avgDailyTurnoverCr": 14.66
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 2203.08,
+    "dma50": 2227.69,
+    "dma100": 2359.08,
+    "dma200": 2404.59,
+    "distFrom20EmaPct": -0.73,
+    "distFrom50DmaPct": -1.82,
+    "distFrom100DmaPct": -7.29,
+    "distFrom200DmaPct": -9.04,
+    "daysAbove50DmaPct": 42.1,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.2,
+    "avg20DVolumeLakhs": 0.66,
+    "volumeExpansionPct": -20.63,
+    "upDownVolumeRatio": 1.51,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 3.73
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.48,
+    "downsideCapture": 20.7,
+    "recoveryDays": 32,
+    "relativeDrawdownPct": -7.66,
+    "dist52WHighPct": -28.15,
+    "volAdjPerf": 0.19,
+    "resilienceScore": 65.5
+  },
+  "riskMetrics": {
+    "atrPct": 3.79,
+    "historicalVolPct": 29.45,
+    "maxDrawdownPct": -22.48,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 14.66,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      100.6,
+      103.4,
+      93.0,
+      95.5,
+      103.2,
+      102.7,
+      96.9,
+      91.3,
+      92.3,
+      91.3,
+      84.6
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.5,
+      98.4,
+      98.5,
+      104.7,
+      105.9,
+      103.0,
+      101.5,
+      98.4,
+      99.2,
+      101.3,
+      100.7
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 220
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 269
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 231
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 412
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 362
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 334
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 349
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 363
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 401
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 375
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 352
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 319
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Auto",
+    "sectorRank": 6,
+    "sectorScore": 55.7,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": -14.0
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "JIOFIN",
+  "companyName": "Jio Financial Services Ltd.",
+  "sector": "Nifty Financial Services",
+  "cmp": 222.6,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "JIOFIN",
+      "companyName": "Jio Financial Services Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 222.6,
+      "rank": 295,
+      "previousRank": 296,
+      "rankChange": 1,
+      "momentumScore": 44.0,
+      "scoreChange": 0.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Mixed Trend",
+      "relativeStrength": 90.3,
+      "returns": {
+        "1M": 7.41,
+        "3M": -8.45,
+        "6M": -7.51,
+        "9M": -15.71,
+        "12M": -27.24
+      }
+    },
+    "positional": {
+      "symbol": "JIOFIN",
+      "companyName": "Jio Financial Services Ltd.",
+      "sector": "Nifty Financial Services",
+      "cmp": 222.6,
+      "rank": 321,
+      "previousRank": 381,
+      "rankChange": 60,
+      "momentumScore": 41.2,
+      "scoreChange": 6.6,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Mixed Trend",
+      "relativeStrength": 88.4,
+      "returns": {
+        "1M": 7.41,
+        "3M": -8.45,
+        "6M": -7.51,
+        "9M": -15.71,
+        "12M": -27.24
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 32.5,
+      "subMetrics": {
+        "1M": 7.41,
+        "3M": -8.45,
+        "6M": -7.51,
+        "9M": -15.71,
+        "12M": -27.24
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 36.4,
+      "subMetrics": {
+        "rsNifty500": 88.42841729703038,
+        "rsSector": 84.64225712629727
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 42.6,
+      "subMetrics": {
+        "daysAbove50DmaPct": 35.7,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 30.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 58.9,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 1.6,
+        "deliveryPct": 2.42
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 69.8,
+      "subMetrics": {
+        "atrPct": 2.41,
+        "histVolPct": 26.39,
+        "avgDailyTurnoverCr": 310.15
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 223.08,
+    "dma50": 220.1,
+    "dma100": 231.51,
+    "dma200": 237.46,
+    "distFrom20EmaPct": -0.22,
+    "distFrom50DmaPct": 1.14,
+    "distFrom100DmaPct": -3.85,
+    "distFrom200DmaPct": -6.26,
+    "daysAbove50DmaPct": 35.7,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 138.43,
+    "volumeExpansionPct": 3.52,
+    "upDownVolumeRatio": 1.6,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.42
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -33.68,
+    "downsideCapture": 169.26,
+    "recoveryDays": 18,
+    "relativeDrawdownPct": -18.86,
+    "dist52WHighPct": -28.15,
+    "volAdjPerf": -0.93,
+    "resilienceScore": 30.4
+  },
+  "riskMetrics": {
+    "atrPct": 2.41,
+    "historicalVolPct": 26.39,
+    "maxDrawdownPct": -33.68,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 310.15,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      98.7,
+      97.2,
+      95.9,
+      103.4,
+      100.2,
+      96.5,
+      95.2,
+      92.8,
+      90.5,
+      92.3,
+      87.9
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      102.4,
+      103.0,
+      101.9,
+      101.1,
+      99.2,
+      99.1,
+      99.6,
+      100.2,
+      101.6,
+      103.6,
+      105.5
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 436
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 440
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 443
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 421
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 423
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 293
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 374
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 393
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 425
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 344
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 317
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 321
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Financial Services",
+    "sectorRank": 13,
+    "sectorScore": 48.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -6.9
+  }
+}

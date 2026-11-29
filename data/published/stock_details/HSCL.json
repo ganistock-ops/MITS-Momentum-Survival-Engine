@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "HSCL",
+  "companyName": "Himadri Speciality Chemical Ltd.",
+  "sector": "Nifty Commodities",
+  "cmp": 549.25,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "HSCL",
+      "companyName": "Himadri Speciality Chemical Ltd.",
+      "sector": "Nifty Commodities",
+      "cmp": 549.25,
+      "rank": 433,
+      "previousRank": 470,
+      "rankChange": 37,
+      "momentumScore": 26.1,
+      "scoreChange": 6.8,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 82.1,
+      "returns": {
+        "1M": 1.43,
+        "3M": -16.75,
+        "6M": -9.42,
+        "9M": 16.6,
+        "12M": 21.91
+      }
+    },
+    "positional": {
+      "symbol": "HSCL",
+      "companyName": "Himadri Speciality Chemical Ltd.",
+      "sector": "Nifty Commodities",
+      "cmp": 549.25,
+      "rank": 323,
+      "previousRank": 282,
+      "rankChange": -41,
+      "momentumScore": 41.2,
+      "scoreChange": -4.6,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 86.6,
+      "returns": {
+        "1M": 1.43,
+        "3M": -16.75,
+        "6M": -9.42,
+        "9M": 16.6,
+        "12M": 21.91
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 46.7,
+      "subMetrics": {
+        "1M": 1.43,
+        "3M": -16.75,
+        "6M": -9.42,
+        "9M": 16.6,
+        "12M": 21.91
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 44.5,
+      "subMetrics": {
+        "rsNifty500": 86.59633307198425,
+        "rsSector": 99.90023822160465
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 29.1,
+      "subMetrics": {
+        "daysAbove50DmaPct": 46.8,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 39.7,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 50.2,
+      "subMetrics": {
+        "relVolume20D": 0.99,
+        "upDownVolumeRatio": 1.46,
+        "deliveryPct": 2.0
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 41.6,
+      "subMetrics": {
+        "atrPct": 2.75,
+        "histVolPct": 44.87,
+        "avgDailyTurnoverCr": 67.67
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 559.29,
+    "dma50": 601.74,
+    "dma100": 658.7,
+    "dma200": 601.74,
+    "distFrom20EmaPct": -1.8,
+    "distFrom50DmaPct": -8.72,
+    "distFrom100DmaPct": -16.62,
+    "distFrom200DmaPct": -8.72,
+    "daysAbove50DmaPct": 46.8,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.99,
+    "avg20DVolumeLakhs": 12.32,
+    "volumeExpansionPct": -49.42,
+    "upDownVolumeRatio": 1.46,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.0
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -38.57,
+    "downsideCapture": 102.01,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -23.75,
+    "dist52WHighPct": -32.98,
+    "volAdjPerf": 0.7,
+    "resilienceScore": 39.7
+  },
+  "riskMetrics": {
+    "atrPct": 2.75,
+    "historicalVolPct": 44.87,
+    "maxDrawdownPct": -38.57,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 67.67,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      113.9,
+      111.7,
+      117.6,
+      121.0,
+      126.4,
+      107.4,
+      111.8,
+      113.9,
+      86.9,
+      92.1,
+      86.7
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      95.8,
+      93.1,
+      92.4,
+      91.9,
+      91.3,
+      91.9,
+      91.6,
+      91.0,
+      89.7,
+      90.0,
+      86.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 21
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 5
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 25
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 55
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 13
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 17
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 111
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 119
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 87
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 230
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 340
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 323
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Commodities",
+    "sectorRank": 14,
+    "sectorScore": 47.2,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -6.0
+  }
+}

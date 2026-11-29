@@ -1,0 +1,97 @@
+/* ==========================================================================
+   MITS 360° – MOMENTUM SURVIVAL ENGINE
+   Responsive Breakpoints (Desktop / Tablet / Mobile)
+   ========================================================================== */
+
+@media (max-width: 1320px) {
+  .mits-ms-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .mits-ms-heatmap-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1080px) {
+  .mits-ms-grid-asym,
+  .mits-ms-grid-asym-rev,
+  .mits-ms-backtest-layout {
+    grid-template-columns: 1fr;
+  }
+  .mits-ms-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .mits-ms-mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .mits-ms-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    z-index: 80;
+    box-shadow: var(--mits-shadow-md);
+  }
+
+  .mits-ms-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .mits-ms-sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 8, 16, 0.65);
+    z-index: 75;
+  }
+
+  .mits-ms-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .mits-ms-lifecycle-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .mits-ms-header {
+    padding: 12px 14px;
+  }
+  .mits-ms-content {
+    padding: 14px;
+  }
+  .mits-ms-notice-bar {
+    padding: 8px 14px;
+  }
+  .mits-ms-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mits-ms-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .mits-ms-heatmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mits-ms-search-wrap {
+    width: 100%;
+    order: 10;
+  }
+}
+
+@media (max-width: 480px) {
+  .mits-ms-kpi-grid,
+  .mits-ms-heatmap-grid,
+  .mits-ms-lifecycle-strip {
+    grid-template-columns: 1fr;
+  }
+  .mits-ms-header-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

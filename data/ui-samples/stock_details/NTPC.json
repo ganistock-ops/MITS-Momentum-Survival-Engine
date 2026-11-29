@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "NTPC",
+  "companyName": "NTPC Limited",
+  "sector": "Power & Utilities",
+  "cmp": 376.1,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "rank": 154,
+      "previousRank": 66,
+      "rankChange": -84,
+      "momentumScore": 55.0,
+      "scoreChange": -8.2,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Watch",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Flat 50 DMA",
+      "relativeStrength": 95.1,
+      "returns": {
+        "1M": -3.2,
+        "3M": 1.4,
+        "6M": 8.9,
+        "9M": 15.6,
+        "12M": 22.4
+      }
+    },
+    "positional": {
+      "symbol": "NTPC",
+      "companyName": "NTPC Limited",
+      "sector": "Power & Utilities",
+      "cmp": 376.1,
+      "rank": 142,
+      "previousRank": 58,
+      "rankChange": -84,
+      "momentumScore": 57.4,
+      "scoreChange": -8.2,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Watch",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Flat 50 DMA",
+      "relativeStrength": 95.1,
+      "returns": {
+        "1M": -3.2,
+        "3M": 1.4,
+        "6M": 8.9,
+        "9M": 15.6,
+        "12M": 22.4
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 58.1,
+      "subMetrics": {
+        "1M": -3.2,
+        "3M": 1.4,
+        "6M": 8.9,
+        "9M": 15.6,
+        "12M": 22.4
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 57.8,
+      "subMetrics": {
+        "vsNifty500": -4.9,
+        "vsSector": -5.7,
+        "vsUniversePct": 64.5
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 57.6,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24,
+        "maAlignment": "Bearish / Broken",
+        "structure": "Lower High / Lower Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 55.9,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 58.2,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 0.72,
+        "deliveryPct": 36.8
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 56.9,
+      "subMetrics": {
+        "atrPct": 3.48,
+        "annualizedVolPct": 38.9,
+        "turnoverConsistency": "Moderate"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 387.38,
+    "dma50": 398.67,
+    "dma100": 406.19,
+    "dma200": 391.14,
+    "distFrom20EmaPct": -2.91,
+    "distFrom50DmaPct": -5.66,
+    "distFrom100DmaPct": -7.41,
+    "distFrom200DmaPct": -3.85,
+    "daysAbove50DmaPct": 24,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 45.8,
+    "volumeExpansionPct": -19.2,
+    "upDownVolumeRatio": 0.72,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 36.8
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.4,
+    "downsideCapture": 118.2,
+    "recoveryDays": null,
+    "relativeDrawdownPct": -8.2,
+    "dist52WHighPct": -21.5,
+    "volAdjPerf": 0.64,
+    "resilienceScore": 55.9
+  },
+  "riskMetrics": {
+    "atrPct": 3.48,
+    "historicalVolPct": 38.9,
+    "maxDrawdownPct": -22.4,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 333.5,
+    "turnoverConsistency": "Elevated Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      106.9,
+      106.8,
+      106.8,
+      103.4,
+      103.3,
+      103.2,
+      99.9,
+      99.8,
+      99.7,
+      96.3,
+      96.3,
+      96.2
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      100.1,
+      100.2,
+      100.3,
+      100.4,
+      100.4,
+      100.5,
+      100.6,
+      100.7,
+      100.7,
+      100.8
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 1
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 14
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 27
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 39
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 52
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 65
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 78
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 91
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 104
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 116
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 58
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 142
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Power & Utilities",
+    "sectorRank": 6,
+    "sectorScore": 66.1,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": -8.7
+  }
+}

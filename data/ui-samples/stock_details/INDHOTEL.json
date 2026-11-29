@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "INDHOTEL",
+  "companyName": "Indian Hotels Company Ltd",
+  "sector": "Consumer Discretionary",
+  "cmp": 814.5,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "INDHOTEL",
+      "companyName": "Indian Hotels Company Ltd",
+      "sector": "Consumer Discretionary",
+      "cmp": 814.5,
+      "rank": 16,
+      "previousRank": 48,
+      "rankChange": 32,
+      "momentumScore": 78.9,
+      "scoreChange": 8.7,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Breakout Aligned",
+      "relativeStrength": 111.4,
+      "returns": {
+        "1M": 11.4,
+        "3M": 18.9,
+        "6M": 24.5,
+        "9M": 31.2,
+        "12M": 43.1
+      }
+    },
+    "positional": {
+      "symbol": "INDHOTEL",
+      "companyName": "Indian Hotels Company Ltd",
+      "sector": "Consumer Discretionary",
+      "cmp": 814.5,
+      "rank": 18,
+      "previousRank": 26,
+      "rankChange": 8,
+      "momentumScore": 77.9,
+      "scoreChange": 3.6,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Above 50 & 200 DMA",
+      "relativeStrength": 110.2,
+      "returns": {
+        "1M": 11.4,
+        "3M": 18.9,
+        "6M": 24.5,
+        "9M": 31.2,
+        "12M": 43.1
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 80.1,
+      "subMetrics": {
+        "1M": 11.4,
+        "3M": 18.9,
+        "6M": 24.5,
+        "9M": 31.2,
+        "12M": 43.1
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 79.3,
+      "subMetrics": {
+        "vsNifty500": 11.4,
+        "vsSector": 8.3,
+        "vsUniversePct": 96.0
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 78.1,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 77.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 80.7,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 78.4,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 781.92,
+    "dma50": 741.2,
+    "dma100": 692.32,
+    "dma200": 635.31,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 37.4,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -9.8,
+    "downsideCapture": 56.4,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": 4.4,
+    "dist52WHighPct": -2.8,
+    "volAdjPerf": 2.12,
+    "resilienceScore": 77.4
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -9.8,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 275.5,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      104.7,
+      106.4,
+      104.9,
+      106.7,
+      108.5,
+      106.9,
+      108.7,
+      110.5,
+      109.0,
+      110.7,
+      112.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.3,
+      100.6,
+      100.8,
+      101.1,
+      101.4,
+      101.7,
+      102.0,
+      102.3,
+      102.5,
+      102.8,
+      103.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 66
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 61
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 57
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 52
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 48
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 43
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 39
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 34
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 30
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 25
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 48
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 16
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Consumer Discretionary",
+    "sectorRank": 5,
+    "sectorScore": 69.5,
+    "sectorTrend": "Selective Leadership",
+    "stockVsSectorDelta": 9.4
+  }
+}

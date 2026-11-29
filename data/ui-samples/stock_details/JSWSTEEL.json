@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "JSWSTEEL",
+  "companyName": "JSW Steel Ltd",
+  "sector": "Metals & Mining",
+  "cmp": 948.15,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "rank": 250,
+      "previousRank": 143,
+      "rankChange": -103,
+      "momentumScore": 44.1,
+      "scoreChange": -11.3,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 100 & 200 DMA",
+      "relativeStrength": 86.8,
+      "returns": {
+        "1M": -5.4,
+        "3M": -9.1,
+        "6M": -4.2,
+        "9M": 3.1,
+        "12M": 6.8
+      }
+    },
+    "positional": {
+      "symbol": "JSWSTEEL",
+      "companyName": "JSW Steel Ltd",
+      "sector": "Metals & Mining",
+      "cmp": 948.15,
+      "rank": 238,
+      "previousRank": 135,
+      "rankChange": -103,
+      "momentumScore": 46.5,
+      "scoreChange": -11.3,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 100 & 200 DMA",
+      "relativeStrength": 86.8,
+      "returns": {
+        "1M": -5.4,
+        "3M": -9.1,
+        "6M": -4.2,
+        "9M": 3.1,
+        "12M": 6.8
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 50.2,
+      "subMetrics": {
+        "1M": -5.4,
+        "3M": -9.1,
+        "6M": -4.2,
+        "9M": 3.1,
+        "12M": 6.8
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 45.9,
+      "subMetrics": {
+        "vsNifty500": -13.2,
+        "vsSector": -2.8,
+        "vsUniversePct": 40.5
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 46.7,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24,
+        "maAlignment": "Bearish / Broken",
+        "structure": "Lower High / Lower Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 45.0,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 44.3,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 0.72,
+        "deliveryPct": 36.8
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 45.0,
+      "subMetrics": {
+        "atrPct": 3.48,
+        "annualizedVolPct": 38.9,
+        "turnoverConsistency": "Moderate"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 976.59,
+    "dma50": 1005.04,
+    "dma100": 1024.0,
+    "dma200": 986.08,
+    "distFrom20EmaPct": -2.91,
+    "distFrom50DmaPct": -5.66,
+    "distFrom100DmaPct": -7.41,
+    "distFrom200DmaPct": -3.85,
+    "daysAbove50DmaPct": 24,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 39.5,
+    "volumeExpansionPct": -19.2,
+    "upDownVolumeRatio": 0.72,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 36.8
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.4,
+    "downsideCapture": 118.2,
+    "recoveryDays": null,
+    "relativeDrawdownPct": -8.2,
+    "dist52WHighPct": -21.5,
+    "volAdjPerf": 0.64,
+    "resilienceScore": 45.0
+  },
+  "riskMetrics": {
+    "atrPct": 3.48,
+    "historicalVolPct": 38.9,
+    "maxDrawdownPct": -22.4,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 290.0,
+    "turnoverConsistency": "Elevated Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      106.9,
+      106.1,
+      105.2,
+      101.1,
+      100.3,
+      99.5,
+      95.3,
+      94.5,
+      93.7,
+      89.6,
+      88.7,
+      87.9
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.1,
+      98.1,
+      97.2,
+      96.2,
+      95.3,
+      94.3,
+      93.4,
+      92.4,
+      91.5,
+      90.5,
+      89.6
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 70
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 85
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 101
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 116
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 131
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 146
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 162
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 177
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 192
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 207
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 135
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 238
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Metals & Mining",
+    "sectorRank": 9,
+    "sectorScore": 51.4,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -4.9
+  }
+}

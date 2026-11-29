@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "CDSL",
+  "companyName": "Central Depository Services Ltd",
+  "sector": "Financial Services",
+  "cmp": 1748.9,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "CDSL",
+      "companyName": "Central Depository Services Ltd",
+      "sector": "Financial Services",
+      "cmp": 1748.9,
+      "rank": 7,
+      "previousRank": 41,
+      "rankChange": 34,
+      "momentumScore": 85.4,
+      "scoreChange": 11.2,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Breakout Aligned",
+      "relativeStrength": 118.9,
+      "returns": {
+        "1M": 16.4,
+        "3M": 25.1,
+        "6M": 33.4,
+        "9M": 42.1,
+        "12M": 56.0
+      }
+    },
+    "positional": {
+      "symbol": "CDSL",
+      "companyName": "Central Depository Services Ltd",
+      "sector": "Financial Services",
+      "cmp": 1748.9,
+      "rank": 15,
+      "previousRank": 29,
+      "rankChange": 14,
+      "momentumScore": 79.8,
+      "scoreChange": 5.2,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 112.4,
+      "returns": {
+        "1M": 16.4,
+        "3M": 25.1,
+        "6M": 33.4,
+        "9M": 42.1,
+        "12M": 56.0
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 92.8,
+      "subMetrics": {
+        "1M": 16.4,
+        "3M": 25.1,
+        "6M": 33.4,
+        "9M": 42.1,
+        "12M": 56.0
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 83.8,
+      "subMetrics": {
+        "vsNifty500": 18.9,
+        "vsSector": 13.7,
+        "vsUniversePct": 98.2
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 84.6,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 81.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 86.2,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 82.9,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1678.94,
+    "dma50": 1591.5,
+    "dma100": 1486.57,
+    "dma200": 1364.14,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 24.8,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -13.2,
+    "downsideCapture": 74.5,
+    "recoveryDays": 31,
+    "relativeDrawdownPct": 1.0,
+    "dist52WHighPct": -0.8,
+    "volAdjPerf": 1.88,
+    "resilienceScore": 81.2
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -13.2,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 188.5,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.4,
+      107.8,
+      107.0,
+      109.4,
+      111.9,
+      111.0,
+      113.5,
+      115.9,
+      115.1,
+      117.5,
+      120.0
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.5,
+      100.9,
+      101.4,
+      101.9,
+      102.4,
+      102.8,
+      103.3,
+      103.8,
+      104.3,
+      104.7,
+      105.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 59
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 54
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 50
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 45
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 40
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 35
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 31
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 26
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 21
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 16
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 41
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 7
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Financial Services",
+    "sectorRank": 4,
+    "sectorScore": 72.4,
+    "sectorTrend": "Emerging Breadth",
+    "stockVsSectorDelta": 13.0
+  }
+}

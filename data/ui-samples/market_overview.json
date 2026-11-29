@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "dataSource": "UI Development Demo Fixtures (NSE EOD Format)",
+    "universe": "NSE 500 + NIFTY Midcap 150 (Unique Equities)",
+    "totalUniqueSymbols": 542,
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA — Illustrative UI development fixtures only. Not actual NSE market data."
+  },
+  "profiles": {
+    "swing": {
+      "profileName": "Swing Momentum",
+      "horizon": "2–8 Weeks",
+      "rebalanceCadence": "Weekly (Friday EOD)",
+      "emphasis": "1M & 3M Price Momentum, Short-Term Trend Persistence, Volume Expansion",
+      "kpis": {
+        "totalStocksTracked": 542,
+        "eliteMomentumStocks": 46,
+        "strongMomentumStocks": 94,
+        "emergingMomentumStocks": 112,
+        "weakeningStocks": 138,
+        "weakStocks": 152,
+        "marketMomentumHealth": 68.4,
+        "healthLabel": "Constructive Breadth"
+      },
+      "scoreDistribution": [
+        { "band": "85–100", "label": "Elite Momentum", "count": 46, "pct": 8.5, "tone": "elite" },
+        { "band": "75–84", "label": "Strong Momentum", "count": 94, "pct": 17.3, "tone": "strong" },
+        { "band": "65–74", "label": "Emerging Momentum", "count": 112, "pct": 20.7, "tone": "emerging" },
+        { "band": "50–64", "label": "Weakening / Watch", "count": 138, "pct": 25.5, "tone": "watch" },
+        { "band": "< 50", "label": "Weak Momentum", "count": 152, "pct": 28.0, "tone": "weak" }
+      ],
+      "lifecycleDistribution": [
+        { "stage": "EMERGING", "count": 98, "pct": 18.1, "description": "Early leadership ignition above 20 EMA & 50 DMA with improving RS." },
+        { "stage": "ACCELERATING", "count": 84, "pct": 15.5, "description": "Rapid rank ascent accompanied by volume confirmation." },
+        { "stage": "SUSTAINING", "count": 116, "pct": 21.4, "description": "Established multi-week leaders holding trend & relative resilience." },
+        { "stage": "EXHAUSTION", "count": 128, "pct": 23.6, "description": "Extended price vs MAs or narrowing breadth; early RS stall." },
+        { "stage": "BREAKDOWN", "count": 116, "pct": 21.4, "description": "Structural loss of 50 DMA / relative strength deterioration." }
+      ],
+      "eodSummary": {
+        "advancesInTop100": 64,
+        "declinesInTop100": 36,
+        "pctAbove50Dma": 58.3,
+        "pctAbove200Dma": 63.1,
+        "medianUniverseScore": 59.2,
+        "newEntrantsTop50": 7
+      }
+    },
+    "positional": {
+      "profileName": "Positional Momentum",
+      "horizon": "3–12 Months",
+      "rebalanceCadence": "Monthly (Month-End EOD)",
+      "emphasis": "3M/6M/9M/12M Momentum, 50/100/200 DMA Structure, Drawdown Survival",
+      "kpis": {
+        "totalStocksTracked": 542,
+        "eliteMomentumStocks": 38,
+        "strongMomentumStocks": 88,
+        "emergingMomentumStocks": 104,
+        "weakeningStocks": 146,
+        "weakStocks": 166,
+        "marketMomentumHealth": 65.8,
+        "healthLabel": "Selective Institutional Leadership"
+      },
+      "scoreDistribution": [
+        { "band": "85–100", "label": "Elite Momentum", "count": 38, "pct": 7.0, "tone": "elite" },
+        { "band": "75–84", "label": "Strong Momentum", "count": 88, "pct": 16.2, "tone": "strong" },
+        { "band": "65–74", "label": "Emerging Momentum", "count": 104, "pct": 19.2, "tone": "emerging" },
+        { "band": "50–64", "label": "Weakening / Watch", "count": 146, "pct": 26.9, "tone": "watch" },
+        { "band": "< 50", "label": "Weak Momentum", "count": 166, "pct": 30.7, "tone": "weak" }
+      ],
+      "lifecycleDistribution": [
+        { "stage": "EMERGING", "count": 82, "pct": 15.1, "description": "Early primary trend emergence above 100 & 200 DMA." },
+        { "stage": "ACCELERATING", "count": 76, "pct": 14.0, "description": "Multi-quarter relative strength expansion across universe." },
+        { "stage": "SUSTAINING", "count": 134, "pct": 24.7, "description": "Durable institutional compounders maintaining low relative drawdown." },
+        { "stage": "EXHAUSTION", "count": 122, "pct": 22.5, "description": "Decelerating 3M slope vs 12M baseline; monitor downside capture." },
+        { "stage": "BREAKDOWN", "count": 128, "pct": 23.7, "description": "Long-term structural trend failure below 200 DMA." }
+      ],
+      "eodSummary": {
+        "advancesInTop100": 59,
+        "declinesInTop100": 41,
+        "pctAbove50Dma": 58.3,
+        "pctAbove200Dma": 63.1,
+        "medianUniverseScore": 57.6,
+        "newEntrantsTop50": 4
+      }
+    }
+  }
+}

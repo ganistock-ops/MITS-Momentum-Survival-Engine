@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Momentum Rankings",
+  "type": "object",
+  "required": ["meta", "profile", "records"],
+  "properties": {
+    "meta": { "type": "object" },
+    "profile": { "type": "string", "enum": ["swing", "positional", "combined"] },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "symbol",
+          "companyName",
+          "sector",
+          "cmp",
+          "rank",
+          "previousRank",
+          "rankChange",
+          "momentumScore",
+          "classification",
+          "eligibilityStatus",
+          "lifecycleStage",
+          "trendStatus",
+          "relativeStrength",
+          "returns"
+        ],
+        "properties": {
+          "symbol": { "type": "string" },
+          "companyName": { "type": "string" },
+          "sector": { "type": "string" },
+          "cmp": { "type": "number" },
+          "rank": { "type": "integer", "minimum": 1 },
+          "previousRank": { "type": ["integer", "null"] },
+          "rankChange": { "type": ["integer", "null"] },
+          "momentumScore": { "type": "number", "minimum": 0, "maximum": 100 },
+          "scoreChange": { "type": ["number", "null"] },
+          "classification": {
+            "type": "string",
+            "enum": ["Elite Momentum", "Strong Momentum", "Emerging Momentum", "Weakening / Watch", "Weak Momentum"]
+          },
+          "eligibilityStatus": { "type": "string", "enum": ["Eligible", "Watch", "Disqualified"] },
+          "lifecycleStage": {
+            "type": "string",
+            "enum": ["EMERGING", "ACCELERATING", "SUSTAINING", "EXHAUSTION", "BREAKDOWN"]
+          },
+          "trendStatus": { "type": "string" },
+          "relativeStrength": { "type": "number" },
+          "returns": {
+            "type": "object",
+            "properties": {
+              "1M": { "type": ["number", "null"] },
+              "3M": { "type": ["number", "null"] },
+              "6M": { "type": ["number", "null"] },
+              "9M": { "type": ["number", "null"] },
+              "12M": { "type": ["number", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "POWERGRID",
+  "companyName": "Power Grid Corp of India Ltd",
+  "sector": "Power & Utilities",
+  "cmp": 334.9,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "POWERGRID",
+      "companyName": "Power Grid Corp of India Ltd",
+      "sector": "Power & Utilities",
+      "cmp": 334.9,
+      "rank": 35,
+      "previousRank": 33,
+      "rankChange": -2,
+      "momentumScore": 68.7,
+      "scoreChange": -0.8,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Watch",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Consolidating",
+      "relativeStrength": 102.4,
+      "returns": {
+        "1M": 2.8,
+        "3M": 7.9,
+        "6M": 16.4,
+        "9M": 24.5,
+        "12M": 33.1
+      }
+    },
+    "positional": {
+      "symbol": "POWERGRID",
+      "companyName": "Power Grid Corp of India Ltd",
+      "sector": "Power & Utilities",
+      "cmp": 334.9,
+      "rank": 31,
+      "previousRank": 28,
+      "rankChange": -3,
+      "momentumScore": 71.5,
+      "scoreChange": -1.1,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Holding 200 DMA",
+      "relativeStrength": 104.3,
+      "returns": {
+        "1M": 2.8,
+        "3M": 7.9,
+        "6M": 16.4,
+        "9M": 24.5,
+        "12M": 33.1
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 68.9,
+      "subMetrics": {
+        "1M": 2.8,
+        "3M": 7.9,
+        "6M": 16.4,
+        "9M": 24.5,
+        "12M": 33.1
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 70.1,
+      "subMetrics": {
+        "vsNifty500": 2.4,
+        "vsSector": 1.6,
+        "vsUniversePct": 91.2
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 68.9,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 67.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 67.5,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 69.2,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 321.5,
+    "dma50": 304.76,
+    "dma100": 284.66,
+    "dma200": 261.22,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 52.1,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -9.8,
+    "downsideCapture": 56.4,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": 4.4,
+    "dist52WHighPct": -2.8,
+    "volAdjPerf": 2.12,
+    "resilienceScore": 67.2
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -9.8,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 377.0,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      103.9,
+      104.8,
+      102.5,
+      103.4,
+      104.4,
+      102.0,
+      103.0,
+      103.9,
+      101.6,
+      102.5,
+      103.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      100.1,
+      100.2,
+      100.3,
+      100.4,
+      100.4,
+      100.5,
+      100.6,
+      100.7,
+      100.7,
+      100.8
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 51
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 50
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 48
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 47
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 45
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 44
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 42
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 41
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 39
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 38
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 33
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 35
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Power & Utilities",
+    "sectorRank": 6,
+    "sectorScore": 66.1,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 2.6
+  }
+}

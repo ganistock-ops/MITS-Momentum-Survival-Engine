@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "ITC",
+  "companyName": "ITC Ltd.",
+  "sector": "Nifty FMCG",
+  "cmp": 304.7,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "ITC",
+      "companyName": "ITC Ltd.",
+      "sector": "Nifty FMCG",
+      "cmp": 304.7,
+      "rank": 83,
+      "previousRank": 93,
+      "rankChange": 10,
+      "momentumScore": 71.4,
+      "scoreChange": 2.3,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 110.7,
+      "returns": {
+        "1M": 17.19,
+        "3M": 12.27,
+        "6M": 1.01,
+        "9M": -8.35,
+        "12M": -24.92
+      }
+    },
+    "positional": {
+      "symbol": "ITC",
+      "companyName": "ITC Ltd.",
+      "sector": "Nifty FMCG",
+      "cmp": 304.7,
+      "rank": 230,
+      "previousRank": 342,
+      "rankChange": 112,
+      "momentumScore": 52.5,
+      "scoreChange": 12.8,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 96.6,
+      "returns": {
+        "1M": 17.19,
+        "3M": 12.27,
+        "6M": 1.01,
+        "9M": -8.35,
+        "12M": -24.92
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 54.1,
+      "subMetrics": {
+        "1M": 17.19,
+        "3M": 12.27,
+        "6M": 1.01,
+        "9M": -8.35,
+        "12M": -24.92
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 60.2,
+      "subMetrics": {
+        "rsNifty500": 96.5734574683897,
+        "rsSector": 103.09424255058602
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 53.9,
+      "subMetrics": {
+        "daysAbove50DmaPct": 19.8,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 34.5,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 46.5,
+      "subMetrics": {
+        "relVolume20D": 0.53,
+        "upDownVolumeRatio": 1.35,
+        "deliveryPct": 2.41
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 72.8,
+      "subMetrics": {
+        "atrPct": 2.25,
+        "histVolPct": 22.8,
+        "avgDailyTurnoverCr": 680.02
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 290.26,
+    "dma50": 272.84,
+    "dma100": 274.37,
+    "dma200": 288.5,
+    "distFrom20EmaPct": 4.97,
+    "distFrom50DmaPct": 11.68,
+    "distFrom100DmaPct": 11.05,
+    "distFrom200DmaPct": 5.62,
+    "daysAbove50DmaPct": 19.8,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.53,
+    "avg20DVolumeLakhs": 235.42,
+    "volumeExpansionPct": 19.24,
+    "upDownVolumeRatio": 1.35,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.41
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -37.48,
+    "downsideCapture": 81.25,
+    "recoveryDays": 33,
+    "relativeDrawdownPct": -22.66,
+    "dist52WHighPct": -25.59,
+    "volAdjPerf": -1.08,
+    "resilienceScore": 34.5
+  },
+  "riskMetrics": {
+    "atrPct": 2.25,
+    "historicalVolPct": 22.8,
+    "maxDrawdownPct": -37.48,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 680.02,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      99.2,
+      98.2,
+      94.6,
+      94.2,
+      91.2,
+      90.2,
+      90.3,
+      94.5,
+      94.7,
+      93.1,
+      100.1
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.0,
+      97.2,
+      95.4,
+      95.9,
+      93.5,
+      91.2,
+      91.2,
+      93.3,
+      91.2,
+      90.7,
+      94.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 363
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 438
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 454
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 457
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 409
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 435
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 451
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 396
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 337
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 374
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 287
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 230
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty FMCG",
+    "sectorRank": 8,
+    "sectorScore": 52.0,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 0.5
+  }
+}

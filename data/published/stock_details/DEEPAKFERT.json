@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "DEEPAKFERT",
+  "companyName": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+  "sector": "Nifty Commodities",
+  "cmp": 1446.9,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "DEEPAKFERT",
+      "companyName": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "sector": "Nifty Commodities",
+      "cmp": 1446.9,
+      "rank": 219,
+      "previousRank": 209,
+      "rankChange": -10,
+      "momentumScore": 54.3,
+      "scoreChange": -1.9,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 97.7,
+      "returns": {
+        "1M": 22.15,
+        "3M": -0.9,
+        "6M": -0.12,
+        "9M": 40.23,
+        "12M": 2.42
+      }
+    },
+    "positional": {
+      "symbol": "DEEPAKFERT",
+      "companyName": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
+      "sector": "Nifty Commodities",
+      "cmp": 1446.9,
+      "rank": 225,
+      "previousRank": 302,
+      "rankChange": 77,
+      "momentumScore": 53.5,
+      "scoreChange": 9.6,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 95.5,
+      "returns": {
+        "1M": 22.15,
+        "3M": -0.9,
+        "6M": -0.12,
+        "9M": 40.23,
+        "12M": 2.42
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 66.8,
+      "subMetrics": {
+        "1M": 22.15,
+        "3M": -0.9,
+        "6M": -0.12,
+        "9M": 40.23,
+        "12M": 2.42
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 63.4,
+      "subMetrics": {
+        "rsNifty500": 95.48798257108642,
+        "rsSector": 110.15792317929132
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 60.9,
+      "subMetrics": {
+        "daysAbove50DmaPct": 46.8,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 31.0,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 64.5,
+      "subMetrics": {
+        "relVolume20D": 0.28,
+        "upDownVolumeRatio": 2.91,
+        "deliveryPct": 2.19
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 26.3,
+      "subMetrics": {
+        "atrPct": 4.16,
+        "histVolPct": 39.76,
+        "avgDailyTurnoverCr": 81.73
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1343.86,
+    "dma50": 1303.21,
+    "dma100": 1403.4,
+    "dma200": 1309.26,
+    "distFrom20EmaPct": 7.67,
+    "distFrom50DmaPct": 11.03,
+    "distFrom100DmaPct": 3.1,
+    "distFrom200DmaPct": 10.51,
+    "daysAbove50DmaPct": 46.8,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.28,
+    "avg20DVolumeLakhs": 5.99,
+    "volumeExpansionPct": 52.07,
+    "upDownVolumeRatio": 2.91,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.19
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -39.81,
+    "downsideCapture": 166.73,
+    "recoveryDays": 39,
+    "relativeDrawdownPct": -25.0,
+    "dist52WHighPct": -13.93,
+    "volAdjPerf": 0.22,
+    "resilienceScore": 31.0
+  },
+  "riskMetrics": {
+    "atrPct": 4.16,
+    "historicalVolPct": 39.76,
+    "maxDrawdownPct": -39.81,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 81.73,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      109.1,
+      107.4,
+      109.3,
+      105.0,
+      101.1,
+      96.7,
+      93.3,
+      99.0,
+      84.1,
+      79.2,
+      95.8
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      95.8,
+      93.1,
+      92.4,
+      91.9,
+      91.3,
+      91.9,
+      91.6,
+      91.0,
+      89.7,
+      90.0,
+      86.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 244
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 202
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 180
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 211
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 98
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 208
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 200
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 249
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 242
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 329
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 421
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 225
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Commodities",
+    "sectorRank": 14,
+    "sectorScore": 47.2,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 6.3
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Market Overview",
+  "type": "object",
+  "required": ["meta", "profiles"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["eodDate", "lastUpdatedUtc", "dataStatus", "dataSource", "universe", "isDemoData"],
+      "properties": {
+        "eodDate": { "type": "string", "format": "date" },
+        "lastUpdatedUtc": { "type": "string" },
+        "dataStatus": { "type": "string", "enum": ["VALID_EOD", "STALE_EOD", "DEMO_FIXTURE", "UNAVAILABLE"] },
+        "dataSource": { "type": "string" },
+        "universe": { "type": "string" },
+        "totalUniqueSymbols": { "type": "integer" },
+        "isDemoData": { "type": "boolean" },
+        "dataNotice": { "type": "string" }
+      }
+    },
+    "profiles": {
+      "type": "object",
+      "required": ["swing", "positional"],
+      "properties": {
+        "swing": { "$ref": "#/$defs/profileOverview" },
+        "positional": { "$ref": "#/$defs/profileOverview" }
+      }
+    }
+  },
+  "$defs": {
+    "profileOverview": {
+      "type": "object",
+      "required": ["kpis", "scoreDistribution", "lifecycleDistribution", "eodSummary"],
+      "properties": {
+        "kpis": {
+          "type": "object",
+          "required": [
+            "totalStocksTracked",
+            "eliteMomentumStocks",
+            "strongMomentumStocks",
+            "emergingMomentumStocks",
+            "weakeningStocks",
+            "marketMomentumHealth"
+          ]
+        },
+        "scoreDistribution": { "type": "array" },
+        "lifecycleDistribution": { "type": "array" },
+        "eodSummary": { "type": "object" }
+      }
+    }
+  }
+}

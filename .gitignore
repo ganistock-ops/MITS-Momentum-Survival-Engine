@@ -1,0 +1,22 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Logs & Temporary Files (Raw NSE ZIPs in data/raw/nse/ ARE retained for audit)
+data/logs/*.log
+*.tmp
+
+# OS / IDE Artifacts
+.DS_Store
+Thumbs.db
+scratch/

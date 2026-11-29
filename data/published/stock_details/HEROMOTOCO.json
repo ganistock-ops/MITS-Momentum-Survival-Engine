@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "HEROMOTOCO",
+  "companyName": "Hero MotoCorp Ltd.",
+  "sector": "Nifty Auto",
+  "cmp": 5701.0,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "HEROMOTOCO",
+      "companyName": "Hero MotoCorp Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 5701.0,
+      "rank": 118,
+      "previousRank": 135,
+      "rankChange": 17,
+      "momentumScore": 67.1,
+      "scoreChange": 2.6,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 99.9,
+      "returns": {
+        "1M": 9.25,
+        "3M": 1.36,
+        "6M": 14.41,
+        "9M": 1.95,
+        "12M": -1.7
+      }
+    },
+    "positional": {
+      "symbol": "HEROMOTOCO",
+      "companyName": "Hero MotoCorp Ltd.",
+      "sector": "Nifty Auto",
+      "cmp": 5701.0,
+      "rank": 125,
+      "previousRank": 168,
+      "rankChange": 43,
+      "momentumScore": 65.2,
+      "scoreChange": 6.0,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 109.4,
+      "returns": {
+        "1M": 9.25,
+        "3M": 1.36,
+        "6M": 14.41,
+        "9M": 1.95,
+        "12M": -1.7
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 64.1,
+      "subMetrics": {
+        "1M": 9.25,
+        "3M": 1.36,
+        "6M": 14.41,
+        "9M": 1.95,
+        "12M": -1.7
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 76.2,
+      "subMetrics": {
+        "rsNifty500": 109.3827406101639,
+        "rsSector": 107.43326305178726
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 65.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 43.7,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 52.6,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 57.1,
+      "subMetrics": {
+        "relVolume20D": 0.95,
+        "upDownVolumeRatio": 1.26,
+        "deliveryPct": 2.63
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 77.4,
+      "subMetrics": {
+        "atrPct": 2.48,
+        "histVolPct": 26.4,
+        "avgDailyTurnoverCr": 376.65
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 5461.31,
+    "dma50": 5279.05,
+    "dma100": 5316.6,
+    "dma200": 5261.41,
+    "distFrom20EmaPct": 4.39,
+    "distFrom50DmaPct": 7.99,
+    "distFrom100DmaPct": 7.23,
+    "distFrom200DmaPct": 8.35,
+    "daysAbove50DmaPct": 43.7,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.95,
+    "avg20DVolumeLakhs": 6.91,
+    "volumeExpansionPct": 15.97,
+    "upDownVolumeRatio": 1.26,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.63
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -24.8,
+    "downsideCapture": 115.69,
+    "recoveryDays": 118,
+    "relativeDrawdownPct": -9.98,
+    "dist52WHighPct": -10.76,
+    "volAdjPerf": 0.03,
+    "resilienceScore": 52.6
+  },
+  "riskMetrics": {
+    "atrPct": 2.48,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -24.8,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 376.65,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      99.4,
+      94.4,
+      95.4,
+      103.9,
+      110.3,
+      103.3,
+      104.7,
+      103.4,
+      106.6,
+      103.9,
+      107.7
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.5,
+      98.4,
+      98.5,
+      104.7,
+      105.9,
+      103.0,
+      101.5,
+      98.4,
+      99.2,
+      101.3,
+      100.7
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 346
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 417
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 434
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 427
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 307
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 226
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 268
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 292
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 262
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 207
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 173
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 125
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Auto",
+    "sectorRank": 6,
+    "sectorScore": 55.7,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 9.5
+  }
+}

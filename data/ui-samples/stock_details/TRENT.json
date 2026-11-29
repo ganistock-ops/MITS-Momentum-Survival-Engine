@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "TRENT",
+  "companyName": "Trent Limited",
+  "sector": "Consumer Discretionary",
+  "cmp": 6945.3,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "TRENT",
+      "companyName": "Trent Limited",
+      "sector": "Consumer Discretionary",
+      "cmp": 6945.3,
+      "rank": 5,
+      "previousRank": 4,
+      "rankChange": -1,
+      "momentumScore": 86.9,
+      "scoreChange": -0.9,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 119.5,
+      "returns": {
+        "1M": 7.9,
+        "3M": 19.4,
+        "6M": 36.2,
+        "9M": 51.8,
+        "12M": 69.2
+      }
+    },
+    "positional": {
+      "symbol": "TRENT",
+      "companyName": "Trent Limited",
+      "sector": "Consumer Discretionary",
+      "cmp": 6945.3,
+      "rank": 4,
+      "previousRank": 5,
+      "rankChange": 1,
+      "momentumScore": 88.4,
+      "scoreChange": 1.1,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 121.2,
+      "returns": {
+        "1M": 7.9,
+        "3M": 19.4,
+        "6M": 36.2,
+        "9M": 51.8,
+        "12M": 69.2
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 86.0,
+      "subMetrics": {
+        "1M": 7.9,
+        "3M": 19.4,
+        "6M": 36.2,
+        "9M": 51.8,
+        "12M": 69.2
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 88.3,
+      "subMetrics": {
+        "vsNifty500": 19.5,
+        "vsSector": 16.4,
+        "vsUniversePct": 98.8
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 88.1,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 86.1,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 84.7,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 87.4,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 6667.49,
+    "dma50": 6320.22,
+    "dma100": 5903.51,
+    "dma200": 5417.33,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 60.5,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -11.4,
+    "downsideCapture": 64.8,
+    "recoveryDays": 27,
+    "relativeDrawdownPct": 2.8,
+    "dist52WHighPct": -2.9,
+    "volAdjPerf": 2.15,
+    "resilienceScore": 86.1
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -11.4,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 435.0,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.4,
+      107.9,
+      107.1,
+      109.6,
+      112.1,
+      111.4,
+      113.9,
+      116.4,
+      115.6,
+      118.1,
+      120.6
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.3,
+      100.6,
+      100.8,
+      101.1,
+      101.4,
+      101.7,
+      102.0,
+      102.3,
+      102.5,
+      102.8,
+      103.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 22
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 20
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 19
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 17
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 16
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 14
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 13
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 11
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 10
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 8
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 4
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 5
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Consumer Discretionary",
+    "sectorRank": 5,
+    "sectorScore": 69.5,
+    "sectorTrend": "Selective Leadership",
+    "stockVsSectorDelta": 17.4
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "BANDHANBNK",
+  "companyName": "Bandhan Bank Ltd.",
+  "sector": "Nifty Private Bank",
+  "cmp": 166.66,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "BANDHANBNK",
+      "companyName": "Bandhan Bank Ltd.",
+      "sector": "Nifty Private Bank",
+      "cmp": 166.66,
+      "rank": 328,
+      "previousRank": 247,
+      "rankChange": -81,
+      "momentumScore": 40.5,
+      "scoreChange": -9.0,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 94.7,
+      "returns": {
+        "1M": 9.71,
+        "3M": -3.94,
+        "6M": -16.84,
+        "9M": -2.96,
+        "12M": 8.81
+      }
+    },
+    "positional": {
+      "symbol": "BANDHANBNK",
+      "companyName": "Bandhan Bank Ltd.",
+      "sector": "Nifty Private Bank",
+      "cmp": 166.66,
+      "rank": 344,
+      "previousRank": 310,
+      "rankChange": -34,
+      "momentumScore": 38.5,
+      "scoreChange": -4.8,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 79.5,
+      "returns": {
+        "1M": 9.71,
+        "3M": -3.94,
+        "6M": -16.84,
+        "9M": -2.96,
+        "12M": 8.81
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 45.8,
+      "subMetrics": {
+        "1M": 9.71,
+        "3M": -3.94,
+        "6M": -16.84,
+        "9M": -2.96,
+        "12M": 8.81
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 16.1,
+      "subMetrics": {
+        "rsNifty500": 79.51010376085486,
+        "rsSector": 71.94876775129264
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 34.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 45.2,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 41.8,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 62.5,
+      "subMetrics": {
+        "relVolume20D": 1.35,
+        "upDownVolumeRatio": 1.38,
+        "deliveryPct": 2.91
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 45.0,
+      "subMetrics": {
+        "atrPct": 3.41,
+        "histVolPct": 45.53,
+        "avgDailyTurnoverCr": 173.67
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 168.73,
+    "dma50": 168.41,
+    "dma100": 174.26,
+    "dma200": 179.04,
+    "distFrom20EmaPct": -1.23,
+    "distFrom50DmaPct": -1.04,
+    "distFrom100DmaPct": -4.36,
+    "distFrom200DmaPct": -6.91,
+    "daysAbove50DmaPct": 45.2,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.35,
+    "avg20DVolumeLakhs": 103.29,
+    "volumeExpansionPct": -14.45,
+    "upDownVolumeRatio": 1.38,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.91
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -30.84,
+    "downsideCapture": 149.76,
+    "recoveryDays": 23,
+    "relativeDrawdownPct": -16.03,
+    "dist52WHighPct": -24.51,
+    "volAdjPerf": 0.42,
+    "resilienceScore": 41.8
+  },
+  "riskMetrics": {
+    "atrPct": 3.41,
+    "historicalVolPct": 45.53,
+    "maxDrawdownPct": -30.84,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 173.67,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      101.0,
+      99.1,
+      103.0,
+      82.8,
+      82.0,
+      77.6,
+      85.5,
+      82.5,
+      78.1,
+      79.8,
+      77.6
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      105.5,
+      104.7,
+      103.6,
+      101.1,
+      99.9,
+      102.5,
+      103.0,
+      105.2,
+      107.3,
+      108.3,
+      111.4
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 98
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 73
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 43
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 59
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 251
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 281
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 351
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 312
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 203
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 273
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 310
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 344
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Private Bank",
+    "sectorRank": 2,
+    "sectorScore": 62.5,
+    "sectorTrend": "Accelerating",
+    "stockVsSectorDelta": -24.0
+  }
+}

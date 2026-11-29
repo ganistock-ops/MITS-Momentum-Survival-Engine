@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "NAUKRI",
+  "companyName": "Info Edge (India) Ltd.",
+  "sector": "Nifty Consumer Durables",
+  "cmp": 1203.8,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "NAUKRI",
+      "companyName": "Info Edge (India) Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 1203.8,
+      "rank": 250,
+      "previousRank": 273,
+      "rankChange": 23,
+      "momentumScore": 50.0,
+      "scoreChange": 3.6,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Consolidating / Pullback",
+      "relativeStrength": 87.9,
+      "returns": {
+        "1M": -1.03,
+        "3M": -10.83,
+        "6M": 22.75,
+        "9M": 7.55,
+        "12M": -9.14
+      }
+    },
+    "positional": {
+      "symbol": "NAUKRI",
+      "companyName": "Info Edge (India) Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 1203.8,
+      "rank": 209,
+      "previousRank": 148,
+      "rankChange": -61,
+      "momentumScore": 54.9,
+      "scoreChange": -6.8,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Consolidating / Pullback",
+      "relativeStrength": 117.4,
+      "returns": {
+        "1M": -1.03,
+        "3M": -10.83,
+        "6M": 22.75,
+        "9M": 7.55,
+        "12M": -9.14
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 55.1,
+      "subMetrics": {
+        "1M": -1.03,
+        "3M": -10.83,
+        "6M": 22.75,
+        "9M": 7.55,
+        "12M": -9.14
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 83.8,
+      "subMetrics": {
+        "rsNifty500": 117.35640709617479,
+        "rsSector": 113.27125899365313
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 51.5,
+      "subMetrics": {
+        "daysAbove50DmaPct": 56.3,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 41.0,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 36.0,
+      "subMetrics": {
+        "relVolume20D": 0.65,
+        "upDownVolumeRatio": 1.11,
+        "deliveryPct": 2.22
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 50.1,
+      "subMetrics": {
+        "atrPct": 2.71,
+        "histVolPct": 33.58,
+        "avgDailyTurnoverCr": 156.04
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1195.32,
+    "dma50": 1215.3,
+    "dma100": 1240.3,
+    "dma200": 1125.38,
+    "distFrom20EmaPct": 0.71,
+    "distFrom50DmaPct": -0.95,
+    "distFrom100DmaPct": -2.94,
+    "distFrom200DmaPct": 6.97,
+    "daysAbove50DmaPct": 56.3,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.65,
+    "avg20DVolumeLakhs": 13.15,
+    "volumeExpansionPct": -5.06,
+    "upDownVolumeRatio": 1.11,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 2.22
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -33.68,
+    "downsideCapture": 92.63,
+    "recoveryDays": 132,
+    "relativeDrawdownPct": -18.86,
+    "dist52WHighPct": -14.19,
+    "volAdjPerf": -0.24,
+    "resilienceScore": 41.0
+  },
+  "riskMetrics": {
+    "atrPct": 2.71,
+    "historicalVolPct": 33.58,
+    "maxDrawdownPct": -33.68,
+    "abnormalGapsCount": 1,
+    "avgDailyTurnoverCr": 156.04,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      98.2,
+      97.1,
+      118.7,
+      119.4,
+      131.4,
+      132.1,
+      125.1,
+      127.7,
+      126.5,
+      116.3,
+      114.8
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      102.5,
+      110.0,
+      110.4,
+      110.9,
+      110.7,
+      107.2,
+      107.0,
+      102.4,
+      105.0,
+      103.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 476
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 399
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 436
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 334
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 248
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 141
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 133
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 158
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 188
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 144
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 203
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 209
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Consumer Durables",
+    "sectorRank": 12,
+    "sectorScore": 49.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 5.6
+  }
+}

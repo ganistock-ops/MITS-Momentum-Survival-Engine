@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "DLF",
+  "companyName": "DLF Ltd.",
+  "sector": "Nifty Realty",
+  "cmp": 805.45,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "DLF",
+      "companyName": "DLF Ltd.",
+      "sector": "Nifty Realty",
+      "cmp": 805.45,
+      "rank": 21,
+      "previousRank": 40,
+      "rankChange": 19,
+      "momentumScore": 80.9,
+      "scoreChange": 2.8,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 116.3,
+      "returns": {
+        "1M": 20.04,
+        "3M": 17.94,
+        "6M": 36.56,
+        "9M": 25.37,
+        "12M": 7.34
+      }
+    },
+    "positional": {
+      "symbol": "DLF",
+      "companyName": "DLF Ltd.",
+      "sector": "Nifty Realty",
+      "cmp": 805.45,
+      "rank": 65,
+      "previousRank": 137,
+      "rankChange": 72,
+      "momentumScore": 72.2,
+      "scoreChange": 8.7,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 130.6,
+      "returns": {
+        "1M": 20.04,
+        "3M": 17.94,
+        "6M": 36.56,
+        "9M": 25.37,
+        "12M": 7.34
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 83.9,
+      "subMetrics": {
+        "1M": 20.04,
+        "3M": 17.94,
+        "6M": 36.56,
+        "9M": 25.37,
+        "12M": 7.34
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 88.2,
+      "subMetrics": {
+        "rsNifty500": 130.56370733781472,
+        "rsSector": 111.36394731715716
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 88.0,
+      "subMetrics": {
+        "daysAbove50DmaPct": 82.5,
+        "hhHlConfirmed": true
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 40.9,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 52.9,
+      "subMetrics": {
+        "relVolume20D": 0.92,
+        "upDownVolumeRatio": 1.25,
+        "deliveryPct": 2.75
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 67.4,
+      "subMetrics": {
+        "atrPct": 2.35,
+        "histVolPct": 29.58,
+        "avgDailyTurnoverCr": 252.82
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 757.1,
+    "dma50": 697.59,
+    "dma100": 681.04,
+    "dma200": 636.95,
+    "distFrom20EmaPct": 6.39,
+    "distFrom50DmaPct": 15.46,
+    "distFrom100DmaPct": 18.27,
+    "distFrom200DmaPct": 26.45,
+    "daysAbove50DmaPct": 82.5,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.92,
+    "avg20DVolumeLakhs": 33.5,
+    "volumeExpansionPct": -0.59,
+    "upDownVolumeRatio": 1.25,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.75
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -32.21,
+    "downsideCapture": 167.2,
+    "recoveryDays": 149,
+    "relativeDrawdownPct": -17.39,
+    "dist52WHighPct": -1.22,
+    "volAdjPerf": 0.41,
+    "resilienceScore": 40.9
+  },
+  "riskMetrics": {
+    "atrPct": 2.35,
+    "historicalVolPct": 29.58,
+    "maxDrawdownPct": -32.21,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 252.82,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      100.5,
+      104.3,
+      107.9,
+      108.7,
+      110.1,
+      112.2,
+      109.1,
+      116.0,
+      118.6,
+      123.9,
+      130.1
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.7,
+      105.6,
+      114.2,
+      112.5,
+      112.9,
+      112.6,
+      108.2,
+      110.4,
+      107.2,
+      111.5,
+      117.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 403
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 403
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 335
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 263
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 225
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 314
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 228
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 254
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 165
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 138
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 91
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 65
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Realty",
+    "sectorRank": 5,
+    "sectorScore": 56.3,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 15.9
+  }
+}

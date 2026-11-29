@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "ZEEL",
+  "companyName": "Zee Entertainment Enterprises Ltd.",
+  "sector": "Nifty Media",
+  "cmp": 67.08,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "ZEEL",
+      "companyName": "Zee Entertainment Enterprises Ltd.",
+      "sector": "Nifty Media",
+      "cmp": 67.08,
+      "rank": 481,
+      "previousRank": 461,
+      "rankChange": -20,
+      "momentumScore": 16.7,
+      "scoreChange": -4.0,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 63.1,
+      "returns": {
+        "1M": 3.87,
+        "3M": -36.0,
+        "6M": -18.97,
+        "9M": -29.19,
+        "12M": -32.68
+      }
+    },
+    "positional": {
+      "symbol": "ZEEL",
+      "companyName": "Zee Entertainment Enterprises Ltd.",
+      "sector": "Nifty Media",
+      "cmp": 67.08,
+      "rank": 476,
+      "previousRank": 466,
+      "rankChange": -10,
+      "momentumScore": 20.5,
+      "scoreChange": -2.4,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 77.5,
+      "returns": {
+        "1M": 3.87,
+        "3M": -36.0,
+        "6M": -18.97,
+        "9M": -29.19,
+        "12M": -32.68
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 11.3,
+      "subMetrics": {
+        "1M": 3.87,
+        "3M": -36.0,
+        "6M": -18.97,
+        "9M": -29.19,
+        "12M": -32.68
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 12.2,
+      "subMetrics": {
+        "rsNifty500": 77.4740545336659,
+        "rsSector": 66.54563779975341
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 20.5,
+      "subMetrics": {
+        "daysAbove50DmaPct": 38.9,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 29.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 41.2,
+      "subMetrics": {
+        "relVolume20D": 0.28,
+        "upDownVolumeRatio": 1.57,
+        "deliveryPct": 1.51
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 17.8,
+      "subMetrics": {
+        "atrPct": 4.42,
+        "histVolPct": 56.77,
+        "avgDailyTurnoverCr": 171.42
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 69.44,
+    "dma50": 71.43,
+    "dma100": 85.61,
+    "dma200": 88.02,
+    "distFrom20EmaPct": -3.4,
+    "distFrom50DmaPct": -6.09,
+    "distFrom100DmaPct": -21.64,
+    "distFrom200DmaPct": -23.79,
+    "daysAbove50DmaPct": 38.9,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.28,
+    "avg20DVolumeLakhs": 247.95,
+    "volumeExpansionPct": 21.34,
+    "upDownVolumeRatio": 1.57,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 1.51
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -46.8,
+    "downsideCapture": 99.4,
+    "recoveryDays": 17,
+    "relativeDrawdownPct": -31.98,
+    "dist52WHighPct": -43.32,
+    "volAdjPerf": -0.51,
+    "resilienceScore": 29.2
+  },
+  "riskMetrics": {
+    "atrPct": 4.42,
+    "historicalVolPct": 56.77,
+    "maxDrawdownPct": -46.8,
+    "abnormalGapsCount": 1,
+    "avgDailyTurnoverCr": 171.42,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      125.1,
+      113.0,
+      114.4,
+      122.6,
+      111.8,
+      97.9,
+      86.4,
+      81.9,
+      76.7,
+      74.3,
+      70.3
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      106.7,
+      104.2,
+      106.1,
+      111.8,
+      109.7,
+      107.1,
+      110.2,
+      114.4,
+      118.2,
+      117.4,
+      113.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 402
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 129
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 120
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 206
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 144
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 317
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 312
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 420
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 416
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 453
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 440
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 476
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Media",
+    "sectorRank": 10,
+    "sectorScore": 50.9,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -30.4
+  }
+}

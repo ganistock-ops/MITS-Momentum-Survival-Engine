@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "IRCTC",
+  "companyName": "Indian Railway Catering And Tourism Corporation Ltd.",
+  "sector": "Nifty Consumer Durables",
+  "cmp": 458.65,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "IRCTC",
+      "companyName": "Indian Railway Catering And Tourism Corporation Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 458.65,
+      "rank": 269,
+      "previousRank": 325,
+      "rankChange": 56,
+      "momentumScore": 46.9,
+      "scoreChange": 6.8,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 93.7,
+      "returns": {
+        "1M": 2.1,
+        "3M": -4.95,
+        "6M": -14.62,
+        "9M": -26.43,
+        "12M": -34.83
+      }
+    },
+    "positional": {
+      "symbol": "IRCTC",
+      "companyName": "Indian Railway Catering And Tourism Corporation Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 458.65,
+      "rank": 385,
+      "previousRank": 394,
+      "rankChange": 9,
+      "momentumScore": 32.7,
+      "scoreChange": -0.1,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 81.6,
+      "returns": {
+        "1M": 2.1,
+        "3M": -4.95,
+        "6M": -14.62,
+        "9M": -26.43,
+        "12M": -34.83
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 22.6,
+      "subMetrics": {
+        "1M": 2.1,
+        "3M": -4.95,
+        "6M": -14.62,
+        "9M": -26.43,
+        "12M": -34.83
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 22.3,
+      "subMetrics": {
+        "rsNifty500": 81.62703670815935,
+        "rsSector": 78.78561933373746
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 27.4,
+      "subMetrics": {
+        "daysAbove50DmaPct": 8.7,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 27.9,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 69.7,
+      "subMetrics": {
+        "relVolume20D": 0.98,
+        "upDownVolumeRatio": 1.54,
+        "deliveryPct": 2.63
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 57.3,
+      "subMetrics": {
+        "atrPct": 2.47,
+        "histVolPct": 20.55,
+        "avgDailyTurnoverCr": 54.28
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 452.64,
+    "dma50": 455.5,
+    "dma100": 474.81,
+    "dma200": 511.25,
+    "distFrom20EmaPct": 1.33,
+    "distFrom50DmaPct": 0.69,
+    "distFrom100DmaPct": -3.4,
+    "distFrom200DmaPct": -10.29,
+    "daysAbove50DmaPct": 8.7,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.98,
+    "avg20DVolumeLakhs": 11.85,
+    "volumeExpansionPct": 30.97,
+    "upDownVolumeRatio": 1.54,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.63
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -38.17,
+    "downsideCapture": 120.59,
+    "recoveryDays": 18,
+    "relativeDrawdownPct": -23.35,
+    "dist52WHighPct": -35.63,
+    "volAdjPerf": -1.73,
+    "resilienceScore": 27.9
+  },
+  "riskMetrics": {
+    "atrPct": 2.47,
+    "historicalVolPct": 20.55,
+    "maxDrawdownPct": -38.17,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 54.28,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      101.3,
+      96.0,
+      94.5,
+      91.6,
+      93.1,
+      89.3,
+      91.6,
+      89.9,
+      90.4,
+      85.7,
+      84.1
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      102.5,
+      110.0,
+      110.4,
+      110.9,
+      110.7,
+      107.2,
+      107.0,
+      102.4,
+      105.0,
+      103.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 450
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 458
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 479
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 485
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 464
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 452
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 464
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 476
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 433
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 410
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 409
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 385
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Consumer Durables",
+    "sectorRank": 12,
+    "sectorScore": 49.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -16.6
+  }
+}

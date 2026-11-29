@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "KALYANKJIL",
+  "companyName": "Kalyan Jewellers India Ltd.",
+  "sector": "Nifty Consumer Durables",
+  "cmp": 659.5,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "KALYANKJIL",
+      "companyName": "Kalyan Jewellers India Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 659.5,
+      "rank": 53,
+      "previousRank": 47,
+      "rankChange": -6,
+      "momentumScore": 74.2,
+      "scoreChange": -2.7,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 106.1,
+      "returns": {
+        "1M": 31.9,
+        "3M": 7.66,
+        "6M": 85.54,
+        "9M": 57.62,
+        "12M": 34.41
+      }
+    },
+    "positional": {
+      "symbol": "KALYANKJIL",
+      "companyName": "Kalyan Jewellers India Ltd.",
+      "sector": "Nifty Consumer Durables",
+      "cmp": 659.5,
+      "rank": 81,
+      "previousRank": 172,
+      "rankChange": 91,
+      "momentumScore": 70.4,
+      "scoreChange": 11.6,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 177.4,
+      "returns": {
+        "1M": 31.9,
+        "3M": 7.66,
+        "6M": 85.54,
+        "9M": 57.62,
+        "12M": 34.41
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 91.7,
+      "subMetrics": {
+        "1M": 31.9,
+        "3M": 7.66,
+        "6M": 85.54,
+        "9M": 57.62,
+        "12M": 34.41
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 99.3,
+      "subMetrics": {
+        "rsNifty500": 177.38827607114268,
+        "rsSector": 171.21343315176333
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 71.2,
+      "subMetrics": {
+        "daysAbove50DmaPct": 54.0,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 48.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 50.3,
+      "subMetrics": {
+        "relVolume20D": 0.63,
+        "upDownVolumeRatio": 1.31,
+        "deliveryPct": 0.81
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 32.4,
+      "subMetrics": {
+        "atrPct": 5.78,
+        "histVolPct": 53.47,
+        "avgDailyTurnoverCr": 1082.54
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 626.18,
+    "dma50": 580.85,
+    "dma100": 577.85,
+    "dma200": 484.16,
+    "distFrom20EmaPct": 5.32,
+    "distFrom50DmaPct": 13.54,
+    "distFrom100DmaPct": 14.13,
+    "distFrom200DmaPct": 36.22,
+    "daysAbove50DmaPct": 54.0,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.63,
+    "avg20DVolumeLakhs": 165.44,
+    "volumeExpansionPct": 64.53,
+    "upDownVolumeRatio": 1.31,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 0.81
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -36.48,
+    "downsideCapture": 121.04,
+    "recoveryDays": 22,
+    "relativeDrawdownPct": -21.66,
+    "dist52WHighPct": -9.58,
+    "volAdjPerf": 0.8,
+    "resilienceScore": 48.4
+  },
+  "riskMetrics": {
+    "atrPct": 5.78,
+    "historicalVolPct": 53.47,
+    "maxDrawdownPct": -36.48,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 1082.54,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      98.8,
+      108.9,
+      152.3,
+      169.1,
+      167.6,
+      164.5,
+      164.9,
+      159.8,
+      154.7,
+      167.9,
+      178.3
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.1,
+      102.5,
+      110.0,
+      110.4,
+      110.9,
+      110.7,
+      107.2,
+      107.0,
+      102.4,
+      105.0,
+      103.3
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 481
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 471
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 450
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 227
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 116
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 92
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 147
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 127
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 122
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 146
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 90
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 81
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Consumer Durables",
+    "sectorRank": 12,
+    "sectorScore": 49.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 21.1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MITS 360 Sector Momentum",
+  "type": "object",
+  "required": ["meta", "sectors"],
+  "properties": {
+    "meta": { "type": "object" },
+    "sectors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sectorRank",
+          "sector",
+          "sectorMomentumScore",
+          "sectorRelativeStrength",
+          "sectorTrend",
+          "strongStocksCount",
+          "weakeningStocksCount",
+          "totalTracked",
+          "leadersContributionPct"
+        ]
+      }
+    }
+  }
+}

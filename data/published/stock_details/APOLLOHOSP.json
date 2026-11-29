@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "APOLLOHOSP",
+  "companyName": "Apollo Hospitals Enterprise Ltd.",
+  "sector": "Nifty Healthcare",
+  "cmp": 9128.0,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "APOLLOHOSP",
+      "companyName": "Apollo Hospitals Enterprise Ltd.",
+      "sector": "Nifty Healthcare",
+      "cmp": 9128.0,
+      "rank": 95,
+      "previousRank": 122,
+      "rankChange": 27,
+      "momentumScore": 70.1,
+      "scoreChange": 4.2,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 101.2,
+      "returns": {
+        "1M": 17.15,
+        "3M": 2.69,
+        "6M": 10.53,
+        "9M": 19.36,
+        "12M": 23.59
+      }
+    },
+    "positional": {
+      "symbol": "APOLLOHOSP",
+      "companyName": "Apollo Hospitals Enterprise Ltd.",
+      "sector": "Nifty Healthcare",
+      "cmp": 9128.0,
+      "rank": 61,
+      "previousRank": 140,
+      "rankChange": 79,
+      "momentumScore": 73.0,
+      "scoreChange": 9.9,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 105.7,
+      "returns": {
+        "1M": 17.15,
+        "3M": 2.69,
+        "6M": 10.53,
+        "9M": 19.36,
+        "12M": 23.59
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 74.5,
+      "subMetrics": {
+        "1M": 17.15,
+        "3M": 2.69,
+        "6M": 10.53,
+        "9M": 19.36,
+        "12M": 23.59
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 65.7,
+      "subMetrics": {
+        "rsNifty500": 105.67277322340496,
+        "rsSector": 97.46225230108085
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 78.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 69.0,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 87.7,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 31.8,
+      "subMetrics": {
+        "relVolume20D": 0.33,
+        "upDownVolumeRatio": 1.27,
+        "deliveryPct": 2.28
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 85.4,
+      "subMetrics": {
+        "atrPct": 2.07,
+        "histVolPct": 23.93,
+        "avgDailyTurnoverCr": 487.74
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 8762.55,
+    "dma50": 8420.2,
+    "dma100": 8628.81,
+    "dma200": 8249.99,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 8.41,
+    "distFrom100DmaPct": 5.79,
+    "distFrom200DmaPct": 10.64,
+    "daysAbove50DmaPct": 69.0,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.33,
+    "avg20DVolumeLakhs": 5.59,
+    "volumeExpansionPct": 4.66,
+    "upDownVolumeRatio": 1.27,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.28
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -16.2,
+    "downsideCapture": 43.81,
+    "recoveryDays": 21,
+    "relativeDrawdownPct": -1.38,
+    "dist52WHighPct": -3.0,
+    "volAdjPerf": 1.03,
+    "resilienceScore": 87.7
+  },
+  "riskMetrics": {
+    "atrPct": 2.07,
+    "historicalVolPct": 23.93,
+    "maxDrawdownPct": -16.2,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 487.74,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      104.4,
+      104.8,
+      106.2,
+      106.0,
+      104.0,
+      104.2,
+      108.7,
+      99.0,
+      100.2,
+      100.7,
+      105.8
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      100.8,
+      102.8,
+      104.0,
+      104.6,
+      102.1,
+      104.9,
+      106.5,
+      106.2,
+      105.2,
+      108.2,
+      108.6
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 66
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 42
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 57
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 36
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 24
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 88
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 69
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 70
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 153
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 155
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 89
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 61
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Healthcare",
+    "sectorRank": 4,
+    "sectorScore": 58.9,
+    "sectorTrend": "Consolidating",
+    "stockVsSectorDelta": 14.1
+  }
+}

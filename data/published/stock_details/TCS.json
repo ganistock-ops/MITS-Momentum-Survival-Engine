@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "TCS",
+  "companyName": "Tata Consultancy Services Ltd.",
+  "sector": "Nifty IT",
+  "cmp": 2572.5,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "TCS",
+      "companyName": "Tata Consultancy Services Ltd.",
+      "sector": "Nifty IT",
+      "cmp": 2572.5,
+      "rank": 94,
+      "previousRank": 180,
+      "rankChange": 86,
+      "momentumScore": 70.3,
+      "scoreChange": 11.0,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "ACCELERATING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 110.5,
+      "returns": {
+        "1M": 3.03,
+        "3M": 12.03,
+        "6M": 13.02,
+        "9M": -4.54,
+        "12M": -16.67
+      }
+    },
+    "positional": {
+      "symbol": "TCS",
+      "companyName": "Tata Consultancy Services Ltd.",
+      "sector": "Nifty IT",
+      "cmp": 2572.5,
+      "rank": 176,
+      "previousRank": 180,
+      "rankChange": 4,
+      "momentumScore": 58.8,
+      "scoreChange": 1.4,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 108.1,
+      "returns": {
+        "1M": 3.03,
+        "3M": 12.03,
+        "6M": 13.02,
+        "9M": -4.54,
+        "12M": -16.67
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 58.4,
+      "subMetrics": {
+        "1M": 3.03,
+        "3M": 12.03,
+        "6M": 13.02,
+        "9M": -4.54,
+        "12M": -16.67
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 70.5,
+      "subMetrics": {
+        "rsNifty500": 108.0522016573857,
+        "rsSector": 99.97747656547105
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 76.6,
+      "subMetrics": {
+        "daysAbove50DmaPct": 54.0,
+        "hhHlConfirmed": true
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 31.9,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 57.0,
+      "subMetrics": {
+        "relVolume20D": 0.9,
+        "upDownVolumeRatio": 1.67,
+        "deliveryPct": 2.0
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 56.1,
+      "subMetrics": {
+        "atrPct": 2.78,
+        "histVolPct": 34.96,
+        "avgDailyTurnoverCr": 902.83
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 2457.11,
+    "dma50": 2326.49,
+    "dma100": 2307.42,
+    "dma200": 2367.25,
+    "distFrom20EmaPct": 4.7,
+    "distFrom50DmaPct": 10.57,
+    "distFrom100DmaPct": 11.49,
+    "distFrom200DmaPct": 8.67,
+    "daysAbove50DmaPct": 54.0,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.9,
+    "avg20DVolumeLakhs": 36.4,
+    "volumeExpansionPct": -13.87,
+    "upDownVolumeRatio": 1.67,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 2.0
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -40.37,
+    "downsideCapture": 78.48,
+    "recoveryDays": 102,
+    "relativeDrawdownPct": -25.55,
+    "dist52WHighPct": -23.21,
+    "volAdjPerf": -0.51,
+    "resilienceScore": 31.9
+  },
+  "riskMetrics": {
+    "atrPct": 2.78,
+    "historicalVolPct": 34.96,
+    "maxDrawdownPct": -40.37,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 902.83,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      96.2,
+      88.8,
+      95.3,
+      101.4,
+      98.7,
+      101.7,
+      92.7,
+      95.1,
+      118.7,
+      105.6,
+      108.0
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      97.7,
+      90.9,
+      98.2,
+      104.0,
+      103.9,
+      106.4,
+      100.4,
+      100.7,
+      118.6,
+      109.5,
+      108.7
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 418
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 445
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 480
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 464
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 359
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 400
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 385
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 411
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 413
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 194
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 206
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 176
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty IT",
+    "sectorRank": 11,
+    "sectorScore": 50.2,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 8.6
+  }
+}

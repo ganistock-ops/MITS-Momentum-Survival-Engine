@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MITS 360° – Momentum Survival Engine</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/mits-360-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/dashboard.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body style="margin:0;background:#080d17;">
+  <div id="mits-ms-app" class="mits-ms-root">
+    <div id="mits-ms-sidebar-backdrop" class="mits-ms-sidebar-backdrop"></div>
+
+    <div class="mits-ms-shell">
+      <aside id="mits-ms-sidebar" class="mits-ms-sidebar" aria-label="Primary Navigation">
+        <div class="mits-ms-sidebar-brand">
+          <div class="mits-ms-brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="20" stroke="#10B981" stroke-opacity="0.28" stroke-width="3"/>
+              <path d="M32 12 A20 20 0 1 1 14.68 42" stroke="#10B981" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M18 39 L26 30 L33 34 L45 20" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M39 20 H45 V26" stroke="#34D399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="mits-ms-brand-title">MITS 360&#176;</div>
+            <div class="mits-ms-brand-sub">Momentum Survival Engine</div>
+          </div>
+        </div>
+
+        <nav class="mits-ms-nav-group">
+          <div class="mits-ms-nav-label">Intelligence Modules</div>
+          <div class="mits-ms-nav-list">
+            <button type="button" class="mits-ms-nav-item is-active" data-page="overview">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                <span>Overview</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="leaders">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+                <span>Momentum Leaders</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="rising">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+                <span>Momentum Rising</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="survival">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Momentum Survival</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="sectors">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                <span>Sector Momentum</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="weakening">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>Momentum Weakening</span>
+              </span>
+            </button>
+            <button type="button" class="mits-ms-nav-item" data-page="backtest">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6"/><path d="M10 3v5l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/></svg>
+                <span>Backtest Lab</span>
+              </span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="mits-ms-sidebar-footer">
+          <div style="font-size:10.5px;color:var(--mits-emerald);font-weight:600;margin-bottom:8px;">Identify Strength. Measure Resilience. Track Momentum.</div>
+          <div class="mits-ms-eod-meta-box">
+            <div class="mits-ms-eod-meta-row"><span>EOD Date</span><strong id="mits-ms-sb-eod-date" class="mits-ms-num">—</strong></div>
+            <div class="mits-ms-eod-meta-row"><span>Updated</span><span id="mits-ms-sb-updated" class="mits-ms-num">—</span></div>
+            <div class="mits-ms-eod-meta-row"><span>Source</span><span id="mits-ms-sb-source">—</span></div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="mits-ms-workspace">
+        <header class="mits-ms-header">
+          <div class="mits-ms-header-left">
+            <button type="button" id="mits-ms-mobile-menu-btn" class="mits-ms-mobile-menu-btn" aria-label="Open Navigation">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div class="mits-ms-header-title-block">
+              <span id="mits-ms-page-kicker" class="mits-ms-header-kicker">Market Intelligence Summary</span>
+              <h1 id="mits-ms-page-title" class="mits-ms-header-page-title">Overview Dashboard</h1>
+            </div>
+          </div>
+
+          <div class="mits-ms-header-controls">
+            <div class="mits-ms-segmented" role="group" aria-label="Investment Profile Switcher">
+              <button type="button" class="mits-ms-seg-btn mits-ms-profile-btn is-active" data-profile="swing">Swing (2–8W)</button>
+              <button type="button" class="mits-ms-seg-btn mits-ms-profile-btn" data-profile="positional">Positional (3–12M)</button>
+            </div>
+
+            <div class="mits-ms-eod-pill" title="Latest Completed NSE EOD Date & Data Status">
+              <span id="mits-ms-header-status-dot" class="mits-ms-dot is-amber"></span>
+              <span>EOD: <strong id="mits-ms-header-eod-date" class="mits-ms-num">—</strong></span>
+              <span class="mits-ms-muted">&middot;</span>
+              <span id="mits-ms-header-status-text" style="font-weight:600;">Loading</span>
+            </div>
+
+            <div id="mits-ms-search-wrap" class="mits-ms-search-wrap">
+              <svg class="mits-ms-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input id="mits-ms-global-search" type="search" class="mits-ms-input" placeholder="Search stock symbol..." autocomplete="off" />
+              <div id="mits-ms-search-dropdown" class="mits-ms-search-dropdown" style="display:none;"></div>
+            </div>
+
+            <button type="button" id="mits-ms-settings-btn" class="mits-ms-btn mits-ms-icon-btn" title="Data Source & Reliability Settings" aria-label="Settings">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </button>
+
+            <button type="button" id="mits-ms-user-btn" class="mits-ms-btn mits-ms-icon-btn" title="Institutional Workspace Profile" aria-label="User Profile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <div id="mits-ms-notice-bar" class="mits-ms-notice-bar is-live"></div>
+        <main id="mits-ms-viewport" class="mits-ms-content"></main>
+      </div>
+    </div>
+
+    <!-- Settings & Production GitHub JSON Data Source Modal -->
+    <div id="mits-ms-settings-modal" class="mits-ms-modal-backdrop" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="mits-ms-settings-title">
+      <div class="mits-ms-modal">
+        <div class="mits-ms-modal-header">
+          <strong id="mits-ms-settings-title">Production EOD JSON Source Settings</strong>
+          <button type="button" id="mits-ms-settings-close" class="mits-ms-btn mits-ms-btn-sm">Close</button>
+        </div>
+        <div class="mits-ms-modal-body">
+          <div>
+            <label class="mits-ms-muted" style="font-size:12px;display:block;margin-bottom:4px;">Published EOD JSON Base URL (GitHub Pages / HTTPS Endpoint)</label>
+            <input id="mits-ms-set-url" type="text" class="mits-ms-input mits-ms-input-plain" placeholder="https://your-org.github.io/your-repo/data/published" />
+            <div class="mits-ms-muted" style="font-size:11px;margin-top:4px;">Production mode connects directly to verified NSE EOD JSON feeds and never falls back to demo or sample fixtures.</div>
+          </div>
+          <div>
+            <label class="mits-ms-muted" style="font-size:12px;display:block;margin-bottom:4px;">Reliability State Verification (QA Testing)</label>
+            <select id="mits-ms-set-fault" class="mits-ms-select" style="width:100%;">
+              <option value="none">Normal Operation</option>
+              <option value="missing_json">Simulate Missing JSON (HTTP 404)</option>
+              <option value="invalid_json">Simulate Invalid / Malformed JSON</option>
+              <option value="network_error">Simulate Network Timeout / Failure</option>
+              <option value="stale_eod">Simulate Stale EOD Date</option>
+              <option value="missing_stock">Simulate Missing Stock Record (in Deep Dive)</option>
+            </select>
+          </div>
+        </div>
+        <div class="mits-ms-modal-footer">
+          <button type="button" id="mits-ms-settings-cancel" class="mits-ms-btn">Cancel</button>
+          <button type="button" id="mits-ms-settings-save" class="mits-ms-btn mits-ms-btn-primary">Apply &amp; Reload</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Profile Placeholder Modal -->
+    <div id="mits-ms-profile-modal" class="mits-ms-modal-backdrop" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="mits-ms-profile-title">
+      <div class="mits-ms-modal" style="max-width:440px;">
+        <div class="mits-ms-modal-header">
+          <strong id="mits-ms-profile-title">MITS 360&#176; Institutional Workspace</strong>
+          <button type="button" id="mits-ms-profile-close" class="mits-ms-btn mits-ms-btn-sm">Close</button>
+        </div>
+        <div class="mits-ms-modal-body" style="font-size:12.5px;color:var(--mits-text-secondary);">
+          <div><strong>Workspace Mode:</strong> Production NSE EOD Intelligence Shell</div>
+          <div><strong>Data Policy:</strong> NSE End-of-Day (EOD) Only &middot; Zero Intraday / Zero Live Feeds</div>
+          <div><strong>Universe Scope:</strong> NIFTY 500 (NSE EQ Equity Series Only)</div>
+          <div><strong>Scoring Architecture:</strong> MITS V1.0 Baseline (20 / 20 / 20 / 20 / 10 / 10)</div>
+          <div class="mits-ms-muted" style="font-size:11.5px;">Member authentication and saved watchlists integrate with the MITS 360&#176; WordPress environment.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./config/data-source.js"></script>
+  <script src="./js/data-adapter.js"></script>
+  <script src="./js/ui-components.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/tables.js"></script>
+  <script src="./js/navigation.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

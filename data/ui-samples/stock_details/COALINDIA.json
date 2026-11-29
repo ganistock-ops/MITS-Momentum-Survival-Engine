@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "COALINDIA",
+  "companyName": "Coal India Ltd",
+  "sector": "Metals & Mining",
+  "cmp": 418.7,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "COALINDIA",
+      "companyName": "Coal India Ltd",
+      "sector": "Metals & Mining",
+      "cmp": 418.7,
+      "rank": 168,
+      "previousRank": 64,
+      "rankChange": -104,
+      "momentumScore": 54.6,
+      "scoreChange": -9.4,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Watch",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Weakening",
+      "relativeStrength": 92.8,
+      "returns": {
+        "1M": -4.8,
+        "3M": -3.1,
+        "6M": 6.4,
+        "9M": 14.2,
+        "12M": 21.6
+      }
+    },
+    "positional": {
+      "rank": 177,
+      "previousRank": 75,
+      "rankChange": -104,
+      "momentumScore": 52.8,
+      "scoreChange": -9.4,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Watch",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Weakening",
+      "relativeStrength": 92.8,
+      "returns": {
+        "1M": -4.8,
+        "3M": -3.1,
+        "6M": 6.4,
+        "9M": 14.2,
+        "12M": 21.6
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 53.4,
+      "subMetrics": {
+        "1M": -4.8,
+        "3M": -3.1,
+        "6M": 6.4,
+        "9M": 14.2,
+        "12M": 21.6
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 56.0,
+      "subMetrics": {
+        "vsNifty500": -7.2,
+        "vsSector": 3.2,
+        "vsUniversePct": 58.0
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 54.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24,
+        "maAlignment": "Bearish / Broken",
+        "structure": "Lower High / Lower Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 53.1,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 56.4,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 0.72,
+        "deliveryPct": 36.8
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 55.1,
+      "subMetrics": {
+        "atrPct": 3.48,
+        "annualizedVolPct": 38.9,
+        "turnoverConsistency": "Moderate"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 431.26,
+    "dma50": 443.82,
+    "dma100": 452.2,
+    "dma200": 435.45,
+    "distFrom20EmaPct": -2.91,
+    "distFrom50DmaPct": -5.66,
+    "distFrom100DmaPct": -7.41,
+    "distFrom200DmaPct": -3.85,
+    "daysAbove50DmaPct": 24,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 26.9,
+    "volumeExpansionPct": -19.2,
+    "upDownVolumeRatio": 0.72,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 36.8
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.4,
+    "downsideCapture": 118.2,
+    "recoveryDays": null,
+    "relativeDrawdownPct": -8.2,
+    "dist52WHighPct": -21.5,
+    "volAdjPerf": 0.64,
+    "resilienceScore": 53.1
+  },
+  "riskMetrics": {
+    "atrPct": 3.48,
+    "historicalVolPct": 38.9,
+    "maxDrawdownPct": -22.4,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 203.0,
+    "turnoverConsistency": "Elevated Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      106.9,
+      106.6,
+      106.3,
+      102.8,
+      102.5,
+      102.2,
+      98.6,
+      98.3,
+      98.0,
+      94.5,
+      94.2,
+      93.9
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      99.1,
+      98.1,
+      97.2,
+      96.2,
+      95.3,
+      94.3,
+      93.4,
+      92.4,
+      91.5,
+      90.5,
+      89.6
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 1
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 16
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 31
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 47
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 62
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 77
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 92
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 107
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 122
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 138
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 64
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 168
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Metals & Mining",
+    "sectorRank": 9,
+    "sectorScore": 51.4,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 3.2
+  }
+}

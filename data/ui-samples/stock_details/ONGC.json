@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "ONGC",
+  "companyName": "Oil & Natural Gas Corp Ltd",
+  "sector": "Oil, Gas & Energy",
+  "cmp": 249.4,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "ONGC",
+      "companyName": "Oil & Natural Gas Corp Ltd",
+      "sector": "Oil, Gas & Energy",
+      "cmp": 249.4,
+      "rank": 295,
+      "previousRank": 142,
+      "rankChange": -153,
+      "momentumScore": 42.8,
+      "scoreChange": -14.7,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Bearish Aligned",
+      "relativeStrength": 83.2,
+      "returns": {
+        "1M": -9.6,
+        "3M": -14.2,
+        "6M": -10.5,
+        "9M": -4.8,
+        "12M": 3.2
+      }
+    },
+    "positional": {
+      "rank": 304,
+      "previousRank": 153,
+      "rankChange": -153,
+      "momentumScore": 41.0,
+      "scoreChange": -14.7,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Disqualified",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Bearish Aligned",
+      "relativeStrength": 83.2,
+      "returns": {
+        "1M": -9.6,
+        "3M": -14.2,
+        "6M": -10.5,
+        "9M": -4.8,
+        "12M": 3.2
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 43.5,
+      "subMetrics": {
+        "1M": -9.6,
+        "3M": -14.2,
+        "6M": -10.5,
+        "9M": -4.8,
+        "12M": 3.2
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 42.2,
+      "subMetrics": {
+        "vsNifty500": -16.8,
+        "vsSector": -2.9,
+        "vsUniversePct": 26.2
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 44.0,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24,
+        "maAlignment": "Bearish / Broken",
+        "structure": "Lower High / Lower Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 41.3,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 44.6,
+      "subMetrics": {
+        "relVolume20D": 0.78,
+        "upDownVolumeRatio": 0.72,
+        "deliveryPct": 36.8
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 41.3,
+      "subMetrics": {
+        "atrPct": 3.48,
+        "annualizedVolPct": 38.9,
+        "turnoverConsistency": "Moderate"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 256.88,
+    "dma50": 264.36,
+    "dma100": 269.35,
+    "dma200": 259.38,
+    "distFrom20EmaPct": -2.91,
+    "distFrom50DmaPct": -5.66,
+    "distFrom100DmaPct": -7.41,
+    "distFrom200DmaPct": -3.85,
+    "daysAbove50DmaPct": 24,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.78,
+    "avg20DVolumeLakhs": 47.9,
+    "volumeExpansionPct": -19.2,
+    "upDownVolumeRatio": 0.72,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 36.8
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -22.4,
+    "downsideCapture": 118.2,
+    "recoveryDays": null,
+    "relativeDrawdownPct": -8.2,
+    "dist52WHighPct": -21.5,
+    "volAdjPerf": 0.64,
+    "resilienceScore": 41.3
+  },
+  "riskMetrics": {
+    "atrPct": 3.48,
+    "historicalVolPct": 38.9,
+    "maxDrawdownPct": -22.4,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 348.0,
+    "turnoverConsistency": "Elevated Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      106.9,
+      105.7,
+      104.6,
+      100.1,
+      99.0,
+      97.8,
+      93.4,
+      92.2,
+      91.1,
+      86.6,
+      85.5,
+      84.3
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      98.7,
+      97.5,
+      96.2,
+      94.9,
+      93.7,
+      92.4,
+      91.2,
+      89.9,
+      88.6,
+      87.4,
+      86.1
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 77
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 97
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 117
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 136
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 156
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 176
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 196
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 216
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 236
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 255
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 142
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 295
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Oil, Gas & Energy",
+    "sectorRank": 10,
+    "sectorScore": 46.9,
+    "sectorTrend": "Underperforming",
+    "stockVsSectorDelta": -4.1
+  }
+}

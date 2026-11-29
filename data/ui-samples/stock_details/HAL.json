@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-27T13:15:00Z",
+    "dataStatus": "DEMO_FIXTURE",
+    "isDemoData": true,
+    "dataNotice": "DEMO DATA \u2014 Illustrative stock deep dive fixture only."
+  },
+  "symbol": "HAL",
+  "companyName": "Hindustan Aeronautics Ltd",
+  "sector": "Capital Goods & Defence",
+  "cmp": 4682.1,
+  "universeTag": "NSE 500 / Midcap 150",
+  "profiles": {
+    "swing": {
+      "symbol": "HAL",
+      "companyName": "Hindustan Aeronautics Ltd",
+      "sector": "Capital Goods & Defence",
+      "cmp": 4682.1,
+      "rank": 2,
+      "previousRank": 1,
+      "rankChange": -1,
+      "momentumScore": 91.1,
+      "scoreChange": -0.6,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "Strong Uptrend",
+      "relativeStrength": 124.2,
+      "returns": {
+        "1M": 9.4,
+        "3M": 22.1,
+        "6M": 38.7,
+        "9M": 54.0,
+        "12M": 71.5
+      }
+    },
+    "positional": {
+      "symbol": "HAL",
+      "companyName": "Hindustan Aeronautics Ltd",
+      "sector": "Capital Goods & Defence",
+      "cmp": 4682.1,
+      "rank": 3,
+      "previousRank": 2,
+      "rankChange": -1,
+      "momentumScore": 90.7,
+      "scoreChange": -0.5,
+      "classification": "Elite Momentum",
+      "eligibilityStatus": "Eligible",
+      "lifecycleStage": "SUSTAINING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 123.6,
+      "returns": {
+        "1M": 9.4,
+        "3M": 22.1,
+        "6M": 38.7,
+        "9M": 54.0,
+        "12M": 71.5
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 88.7,
+      "subMetrics": {
+        "1M": 9.4,
+        "3M": 22.1,
+        "6M": 38.7,
+        "9M": 54.0,
+        "12M": 71.5
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 92.5,
+      "subMetrics": {
+        "vsNifty500": 24.2,
+        "vsSector": 5.8,
+        "vsUniversePct": 99
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 92.3,
+      "subMetrics": {
+        "daysAbove50DmaPct": 86,
+        "maAlignment": "Bullish Stacked",
+        "structure": "Higher High / Higher Low"
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 90.2,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 91.9,
+      "subMetrics": {
+        "relVolume20D": 1.42,
+        "upDownVolumeRatio": 1.68,
+        "deliveryPct": 54.2
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 91.6,
+      "subMetrics": {
+        "atrPct": 2.15,
+        "annualizedVolPct": 26.4,
+        "turnoverConsistency": "High"
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 4494.82,
+    "dma50": 4260.71,
+    "dma100": 3979.79,
+    "dma200": 3652.04,
+    "distFrom20EmaPct": 4.17,
+    "distFrom50DmaPct": 9.89,
+    "distFrom100DmaPct": 17.65,
+    "distFrom200DmaPct": 28.21,
+    "daysAbove50DmaPct": 86,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 1.42,
+    "avg20DVolumeLakhs": 35.3,
+    "volumeExpansionPct": 34.6,
+    "upDownVolumeRatio": 1.68,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 54.2
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -9.8,
+    "downsideCapture": 54.6,
+    "recoveryDays": 24,
+    "relativeDrawdownPct": 4.4,
+    "dist52WHighPct": -3.2,
+    "volAdjPerf": 2.18,
+    "resilienceScore": 90.2
+  },
+  "riskMetrics": {
+    "atrPct": 2.15,
+    "historicalVolPct": 26.4,
+    "maxDrawdownPct": -9.8,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 261.0,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-06-26",
+      "2026-07-10",
+      "2026-07-24",
+      "2026-08-07",
+      "2026-08-21",
+      "2026-09-04",
+      "2026-09-18",
+      "2026-10-02",
+      "2026-10-16",
+      "2026-10-30",
+      "2026-11-13",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      102.9,
+      105.8,
+      108.8,
+      108.4,
+      111.3,
+      114.3,
+      113.9,
+      116.9,
+      119.8,
+      119.4,
+      122.4,
+      125.3
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      101.7,
+      103.3,
+      105.0,
+      106.7,
+      108.4,
+      110.0,
+      111.7,
+      113.4,
+      115.1,
+      116.7,
+      118.4
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-06-26",
+      "rank": 19
+    },
+    {
+      "date": "2026-07-10",
+      "rank": 17
+    },
+    {
+      "date": "2026-07-24",
+      "rank": 16
+    },
+    {
+      "date": "2026-08-07",
+      "rank": 14
+    },
+    {
+      "date": "2026-08-21",
+      "rank": 13
+    },
+    {
+      "date": "2026-09-04",
+      "rank": 11
+    },
+    {
+      "date": "2026-09-18",
+      "rank": 10
+    },
+    {
+      "date": "2026-10-02",
+      "rank": 8
+    },
+    {
+      "date": "2026-10-16",
+      "rank": 7
+    },
+    {
+      "date": "2026-10-30",
+      "rank": 5
+    },
+    {
+      "date": "2026-11-13",
+      "rank": 1
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 2
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Capital Goods & Defence",
+    "sectorRank": 1,
+    "sectorScore": 84.6,
+    "sectorTrend": "Strong Uptrend",
+    "stockVsSectorDelta": 6.5
+  }
+}

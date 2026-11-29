@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "IGIL",
+  "companyName": "International Gemological Institute Ltd.",
+  "sector": "Nifty Infrastructure",
+  "cmp": 429.65,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "IGIL",
+      "companyName": "International Gemological Institute Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 429.65,
+      "rank": 43,
+      "previousRank": 42,
+      "rankChange": -1,
+      "momentumScore": 75.6,
+      "scoreChange": -2.3,
+      "classification": "Strong Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 123.2,
+      "returns": {
+        "1M": 9.45,
+        "3M": 24.92,
+        "6M": 12.7,
+        "9M": 28.93,
+        "12M": 34.01
+      }
+    },
+    "positional": {
+      "symbol": "IGIL",
+      "companyName": "International Gemological Institute Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 429.65,
+      "rank": 72,
+      "previousRank": 61,
+      "rankChange": -11,
+      "momentumScore": 71.5,
+      "scoreChange": -2.2,
+      "classification": "Emerging Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "50/100/200 DMA Bullish",
+      "relativeStrength": 107.7,
+      "returns": {
+        "1M": 9.45,
+        "3M": 24.92,
+        "6M": 12.7,
+        "9M": 28.93,
+        "12M": 34.01
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 81.3,
+      "subMetrics": {
+        "1M": 9.45,
+        "3M": 24.92,
+        "6M": 12.7,
+        "9M": 28.93,
+        "12M": 34.01
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 76.7,
+      "subMetrics": {
+        "rsNifty500": 107.74412795418968,
+        "rsSector": 111.34031517080878
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 70.5,
+      "subMetrics": {
+        "daysAbove50DmaPct": 42.9,
+        "hhHlConfirmed": true
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 80.7,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 57.0,
+      "subMetrics": {
+        "relVolume20D": 2.01,
+        "upDownVolumeRatio": 1.3,
+        "deliveryPct": 1.26
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 40.0,
+      "subMetrics": {
+        "atrPct": 4.67,
+        "histVolPct": 33.15,
+        "avgDailyTurnoverCr": 50.97
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 416.62,
+    "dma50": 367.1,
+    "dma100": 354.59,
+    "dma200": 349.13,
+    "distFrom20EmaPct": 3.13,
+    "distFrom50DmaPct": 17.04,
+    "distFrom100DmaPct": 21.17,
+    "distFrom200DmaPct": 23.06,
+    "daysAbove50DmaPct": 42.9,
+    "higherHighHigherLow": true
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 2.01,
+    "avg20DVolumeLakhs": 12.07,
+    "volumeExpansionPct": -13.28,
+    "upDownVolumeRatio": 1.3,
+    "priceVolumeConfirmation": "Confirmed Accumulation",
+    "deliveryVolumePct": 1.26
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -19.46,
+    "downsideCapture": 97.56,
+    "recoveryDays": 11,
+    "relativeDrawdownPct": -4.64,
+    "dist52WHighPct": -5.29,
+    "volAdjPerf": 0.93,
+    "resilienceScore": 80.7
+  },
+  "riskMetrics": {
+    "atrPct": 4.67,
+    "historicalVolPct": 33.15,
+    "maxDrawdownPct": -19.46,
+    "abnormalGapsCount": 2,
+    "avgDailyTurnoverCr": 50.97,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      100.8,
+      95.9,
+      93.7,
+      93.5,
+      93.6,
+      87.5,
+      90.0,
+      89.4,
+      110.4,
+      112.4,
+      111.4
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      98.8,
+      98.8,
+      97.1,
+      97.0,
+      96.6,
+      95.9,
+      96.0,
+      95.8,
+      96.5,
+      97.1,
+      96.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 122
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 119
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 226
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 266
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 292
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 266
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 284
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 317
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 303
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 110
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 47
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 72
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Infrastructure",
+    "sectorRank": 15,
+    "sectorScore": 45.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 26.4
+  }
+}

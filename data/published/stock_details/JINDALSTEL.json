@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "JINDALSTEL",
+  "companyName": "Jindal Steel Ltd.",
+  "sector": "Nifty Metal",
+  "cmp": 1138.7,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "JINDALSTEL",
+      "companyName": "Jindal Steel Ltd.",
+      "sector": "Nifty Metal",
+      "cmp": 1138.7,
+      "rank": 194,
+      "previousRank": 174,
+      "rankChange": -20,
+      "momentumScore": 57.9,
+      "scoreChange": -2.0,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EXHAUSTION",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 97.3,
+      "returns": {
+        "1M": 7.42,
+        "3M": -1.33,
+        "6M": -6.89,
+        "9M": -6.8,
+        "12M": 6.79
+      }
+    },
+    "positional": {
+      "symbol": "JINDALSTEL",
+      "companyName": "Jindal Steel Ltd.",
+      "sector": "Nifty Metal",
+      "cmp": 1138.7,
+      "rank": 221,
+      "previousRank": 230,
+      "rankChange": 9,
+      "momentumScore": 54.1,
+      "scoreChange": 3.2,
+      "classification": "Weakening / Watch",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "EMERGING",
+      "trendStatus": "Reclaiming Trend",
+      "relativeStrength": 89.0,
+      "returns": {
+        "1M": 7.42,
+        "3M": -1.33,
+        "6M": -6.89,
+        "9M": -6.8,
+        "12M": 6.79
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 50.2,
+      "subMetrics": {
+        "1M": 7.42,
+        "3M": -1.33,
+        "6M": -6.89,
+        "9M": -6.8,
+        "12M": 6.79
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 52.3,
+      "subMetrics": {
+        "rsNifty500": 89.02398148946818,
+        "rsSector": 105.77160200221236
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 56.7,
+      "subMetrics": {
+        "daysAbove50DmaPct": 46.8,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 62.3,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 25.6,
+      "subMetrics": {
+        "relVolume20D": 0.46,
+        "upDownVolumeRatio": 1.01,
+        "deliveryPct": 1.18
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 72.5,
+      "subMetrics": {
+        "atrPct": 2.66,
+        "histVolPct": 25.54,
+        "avgDailyTurnoverCr": 125.77
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1118.75,
+    "dma50": 1098.94,
+    "dma100": 1099.02,
+    "dma200": 1143.48,
+    "distFrom20EmaPct": 1.78,
+    "distFrom50DmaPct": 3.62,
+    "distFrom100DmaPct": 3.61,
+    "distFrom200DmaPct": -0.42,
+    "daysAbove50DmaPct": 46.8,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.46,
+    "avg20DVolumeLakhs": 11.17,
+    "volumeExpansionPct": 7.94,
+    "upDownVolumeRatio": 1.01,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 1.18
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -21.63,
+    "downsideCapture": 112.91,
+    "recoveryDays": 33,
+    "relativeDrawdownPct": -6.81,
+    "dist52WHighPct": -12.82,
+    "volAdjPerf": 0.36,
+    "resilienceScore": 62.3
+  },
+  "riskMetrics": {
+    "atrPct": 2.66,
+    "historicalVolPct": 25.54,
+    "maxDrawdownPct": -21.63,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 125.77,
+    "turnoverConsistency": "Institutional Grade"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      95.6,
+      86.7,
+      83.3,
+      88.4,
+      89.1,
+      93.9,
+      92.2,
+      92.0,
+      89.2,
+      91.5,
+      89.5
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      95.2,
+      91.1,
+      90.0,
+      90.8,
+      93.1,
+      94.9,
+      95.7,
+      95.0,
+      89.7,
+      90.0,
+      83.0
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 157
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 213
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 270
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 354
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 300
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 326
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 236
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 237
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 238
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 281
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 149
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 221
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Metal",
+    "sectorRank": 17,
+    "sectorScore": 37.3,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": 16.8
+  }
+}

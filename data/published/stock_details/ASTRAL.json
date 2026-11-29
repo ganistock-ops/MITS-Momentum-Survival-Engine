@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "eodDate": "2026-11-27",
+    "lastUpdatedUtc": "2026-11-29T03:57:47Z",
+    "dataStatus": "VALID_EOD",
+    "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
+    "universe": "NIFTY 500 (NSE EQ Series Only)",
+    "totalUniqueSymbols": 495,
+    "calculationVersion": "V1.0",
+    "isDemoData": false
+  },
+  "symbol": "ASTRAL",
+  "companyName": "Astral Ltd.",
+  "sector": "Nifty Infrastructure",
+  "cmp": 1262.5,
+  "universeTag": "NIFTY 500 (EQ)",
+  "profiles": {
+    "swing": {
+      "symbol": "ASTRAL",
+      "companyName": "Astral Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 1262.5,
+      "rank": 445,
+      "previousRank": 429,
+      "rankChange": -16,
+      "momentumScore": 24.4,
+      "scoreChange": -1.9,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 80.8,
+      "returns": {
+        "1M": -8.25,
+        "3M": -18.02,
+        "6M": -20.03,
+        "9M": -22.86,
+        "12M": -12.92
+      }
+    },
+    "positional": {
+      "symbol": "ASTRAL",
+      "companyName": "Astral Ltd.",
+      "sector": "Nifty Infrastructure",
+      "cmp": 1262.5,
+      "rank": 434,
+      "previousRank": 278,
+      "rankChange": -156,
+      "momentumScore": 26.6,
+      "scoreChange": -19.5,
+      "classification": "Weak Momentum",
+      "eligibilityStatus": "Eligible",
+      "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
+      "lifecycleStage": "BREAKDOWN",
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 76.5,
+      "returns": {
+        "1M": -8.25,
+        "3M": -18.02,
+        "6M": -20.03,
+        "9M": -22.86,
+        "12M": -12.92
+      }
+    }
+  },
+  "scoreBreakdown": {
+    "multiTimeframeMomentum": {
+      "weight": 20,
+      "score": 17.2,
+      "subMetrics": {
+        "1M": -8.25,
+        "3M": -18.02,
+        "6M": -20.03,
+        "9M": -22.86,
+        "12M": -12.92
+      }
+    },
+    "relativeStrength": {
+      "weight": 20,
+      "score": 15.9,
+      "subMetrics": {
+        "rsNifty500": 76.45271316497242,
+        "rsSector": 79.00448350253197
+      }
+    },
+    "trendPersistence": {
+      "weight": 20,
+      "score": 12.8,
+      "subMetrics": {
+        "daysAbove50DmaPct": 24.6,
+        "hhHlConfirmed": false
+      }
+    },
+    "survivalResilience": {
+      "weight": 20,
+      "score": 52.4,
+      "subMetrics": {
+        "observationStatus": "OBSERVED"
+      }
+    },
+    "volumeConfirmation": {
+      "weight": 10,
+      "score": 19.5,
+      "subMetrics": {
+        "relVolume20D": 0.46,
+        "upDownVolumeRatio": 0.48,
+        "deliveryPct": 2.75
+      }
+    },
+    "riskStability": {
+      "weight": 10,
+      "score": 49.5,
+      "subMetrics": {
+        "atrPct": 2.83,
+        "histVolPct": 31.31,
+        "avgDailyTurnoverCr": 80.9
+      }
+    }
+  },
+  "movingAverages": {
+    "ema20": 1286.17,
+    "dma50": 1353.79,
+    "dma100": 1405.38,
+    "dma200": 1486.0,
+    "distFrom20EmaPct": -1.84,
+    "distFrom50DmaPct": -6.74,
+    "distFrom100DmaPct": -10.17,
+    "distFrom200DmaPct": -15.04,
+    "daysAbove50DmaPct": 24.6,
+    "higherHighHigherLow": false
+  },
+  "volumeAnalysis": {
+    "relativeVolume": 0.46,
+    "avg20DVolumeLakhs": 6.34,
+    "volumeExpansionPct": -14.53,
+    "upDownVolumeRatio": 0.48,
+    "priceVolumeConfirmation": "Distribution Pressure",
+    "deliveryVolumePct": 2.75
+  },
+  "survivalMetrics": {
+    "observationStatus": "OBSERVED",
+    "maxDrawdownPct": -29.85,
+    "downsideCapture": 96.2,
+    "recoveryDays": 3,
+    "relativeDrawdownPct": -15.03,
+    "dist52WHighPct": -28.62,
+    "volAdjPerf": -0.28,
+    "resilienceScore": 52.4
+  },
+  "riskMetrics": {
+    "atrPct": 2.83,
+    "historicalVolPct": 31.31,
+    "maxDrawdownPct": -29.85,
+    "abnormalGapsCount": 0,
+    "avgDailyTurnoverCr": 80.9,
+    "turnoverConsistency": "Moderate Variance"
+  },
+  "relativeStrengthSeries": {
+    "dates": [
+      "2026-05-27",
+      "2026-06-12",
+      "2026-06-30",
+      "2026-07-16",
+      "2026-07-31",
+      "2026-08-17",
+      "2026-09-02",
+      "2026-09-18",
+      "2026-10-06",
+      "2026-10-23",
+      "2026-11-09",
+      "2026-11-27"
+    ],
+    "stockVsNifty500": [
+      100.0,
+      95.9,
+      83.4,
+      85.2,
+      88.7,
+      93.8,
+      92.0,
+      89.8,
+      90.7,
+      91.0,
+      77.6,
+      75.7
+    ],
+    "sectorVsNifty500": [
+      100.0,
+      98.8,
+      98.8,
+      97.1,
+      97.0,
+      96.6,
+      95.9,
+      96.0,
+      95.8,
+      96.5,
+      97.1,
+      96.2
+    ],
+    "nifty500Baseline": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "rankHistory": [
+    {
+      "date": "2026-05-21",
+      "rank": 262
+    },
+    {
+      "date": "2026-06-08",
+      "rank": 238
+    },
+    {
+      "date": "2026-06-24",
+      "rank": 282
+    },
+    {
+      "date": "2026-07-13",
+      "rank": 414
+    },
+    {
+      "date": "2026-07-28",
+      "rank": 244
+    },
+    {
+      "date": "2026-08-13",
+      "rank": 153
+    },
+    {
+      "date": "2026-08-31",
+      "rank": 265
+    },
+    {
+      "date": "2026-09-17",
+      "rank": 392
+    },
+    {
+      "date": "2026-10-05",
+      "rank": 366
+    },
+    {
+      "date": "2026-10-22",
+      "rank": 271
+    },
+    {
+      "date": "2026-11-09",
+      "rank": 394
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 434
+    }
+  ],
+  "sectorComparison": {
+    "sectorName": "Nifty Infrastructure",
+    "sectorRank": 15,
+    "sectorScore": 45.1,
+    "sectorTrend": "Weakening",
+    "stockVsSectorDelta": -18.5
+  }
+}
