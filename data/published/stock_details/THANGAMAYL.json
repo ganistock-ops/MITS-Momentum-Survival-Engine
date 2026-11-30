@@ -1,7 +1,7 @@
 {
   "meta": {
-    "eodDate": "2026-11-27",
-    "lastUpdatedUtc": "2026-11-29T04:05:47Z",
+    "eodDate": "2026-11-30",
+    "lastUpdatedUtc": "2026-11-30T13:12:40Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -12,192 +12,192 @@
   "symbol": "THANGAMAYL",
   "companyName": "Thangamayil Jewellery Ltd.",
   "sector": "Nifty Consumer Durables",
-  "cmp": 3945.3,
+  "cmp": 3786.1,
   "universeTag": "NIFTY 500 (EQ)",
   "profiles": {
     "swing": {
       "symbol": "THANGAMAYL",
       "companyName": "Thangamayil Jewellery Ltd.",
       "sector": "Nifty Consumer Durables",
-      "cmp": 3945.3,
-      "rank": 467,
-      "previousRank": 447,
-      "rankChange": -20,
-      "momentumScore": 20.7,
-      "scoreChange": -1.9,
+      "cmp": 3786.1,
+      "rank": 474,
+      "previousRank": 451,
+      "rankChange": -23,
+      "momentumScore": 18.4,
+      "scoreChange": -3.9,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Eligible",
       "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
       "lifecycleStage": "BREAKDOWN",
       "trendStatus": "Below 50 & 200 DMA",
-      "relativeStrength": 72.1,
+      "relativeStrength": 66.5,
       "returns": {
-        "1M": -17.15,
-        "3M": -26.9,
-        "6M": 3.68,
-        "9M": 8.58,
-        "12M": 22.63
+        "1M": -19.11,
+        "3M": -31.11,
+        "6M": -3.51,
+        "9M": 8.35,
+        "12M": 18.93
       }
     },
     "positional": {
       "symbol": "THANGAMAYL",
       "companyName": "Thangamayil Jewellery Ltd.",
       "sector": "Nifty Consumer Durables",
-      "cmp": 3945.3,
-      "rank": 340,
-      "previousRank": 158,
-      "rankChange": -182,
-      "momentumScore": 39.0,
-      "scoreChange": -21.6,
+      "cmp": 3786.1,
+      "rank": 367,
+      "previousRank": 162,
+      "rankChange": -205,
+      "momentumScore": 34.7,
+      "scoreChange": -24.6,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Eligible",
       "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
       "lifecycleStage": "BREAKDOWN",
       "trendStatus": "Below 50 & 200 DMA",
-      "relativeStrength": 99.1,
+      "relativeStrength": 90.9,
       "returns": {
-        "1M": -17.15,
-        "3M": -26.9,
-        "6M": 3.68,
-        "9M": 8.58,
-        "12M": 22.63
+        "1M": -19.11,
+        "3M": -31.11,
+        "6M": -3.51,
+        "9M": 8.35,
+        "12M": 18.93
       }
     }
   },
   "scoreBreakdown": {
     "multiTimeframeMomentum": {
       "weight": 20,
-      "score": 47.7,
+      "score": 42.3,
       "subMetrics": {
-        "1M": -17.15,
-        "3M": -26.9,
-        "6M": 3.68,
-        "9M": 8.58,
-        "12M": 22.63
+        "1M": -19.11,
+        "3M": -31.11,
+        "6M": -3.51,
+        "9M": 8.35,
+        "12M": 18.93
       }
     },
     "relativeStrength": {
       "weight": 20,
-      "score": 57.6,
+      "score": 46.7,
       "subMetrics": {
-        "rsNifty500": 99.12682513376207,
-        "rsSector": 95.67624436340563
+        "rsNifty500": 90.86336313708216,
+        "rsSector": 89.75111544205335
       }
     },
     "trendPersistence": {
       "weight": 20,
-      "score": 18.8,
+      "score": 17.7,
       "subMetrics": {
-        "daysAbove50DmaPct": 35.7,
+        "daysAbove50DmaPct": 34.9,
         "hhHlConfirmed": false
       }
     },
     "survivalResilience": {
       "weight": 20,
-      "score": 44.1,
+      "score": 43.6,
       "subMetrics": {
         "observationStatus": "OBSERVED"
       }
     },
     "volumeConfirmation": {
       "weight": 10,
-      "score": 33.0,
+      "score": 25.7,
       "subMetrics": {
-        "relVolume20D": 0.79,
-        "upDownVolumeRatio": 0.68,
-        "deliveryPct": 1.75
+        "relVolume20D": 0.9,
+        "upDownVolumeRatio": 0.65,
+        "deliveryPct": 3.98
       }
     },
     "riskStability": {
       "weight": 10,
-      "score": 20.6,
+      "score": 20.3,
       "subMetrics": {
-        "atrPct": 4.2,
-        "histVolPct": 57.4,
-        "avgDailyTurnoverCr": 38.11
+        "atrPct": 4.33,
+        "histVolPct": 56.84,
+        "avgDailyTurnoverCr": 38.88
       }
     }
   },
   "movingAverages": {
-    "ema20": 4155.03,
-    "dma50": 4613.76,
-    "dma100": 5194.83,
-    "dma200": 4682.59,
-    "distFrom20EmaPct": -5.05,
-    "distFrom50DmaPct": -14.49,
-    "distFrom100DmaPct": -24.05,
-    "distFrom200DmaPct": -15.75,
-    "daysAbove50DmaPct": 35.7,
+    "ema20": 4119.9,
+    "dma50": 4591.24,
+    "dma100": 5169.86,
+    "dma200": 4685.11,
+    "distFrom20EmaPct": -8.1,
+    "distFrom50DmaPct": -17.54,
+    "distFrom100DmaPct": -26.77,
+    "distFrom200DmaPct": -19.19,
+    "daysAbove50DmaPct": 34.9,
     "higherHighHigherLow": false
   },
   "volumeAnalysis": {
-    "relativeVolume": 0.79,
-    "avg20DVolumeLakhs": 0.92,
-    "volumeExpansionPct": 15.9,
-    "upDownVolumeRatio": 0.68,
+    "relativeVolume": 0.9,
+    "avg20DVolumeLakhs": 0.95,
+    "volumeExpansionPct": 19.01,
+    "upDownVolumeRatio": 0.65,
     "priceVolumeConfirmation": "Distribution Pressure",
-    "deliveryVolumePct": 1.75
+    "deliveryVolumePct": 3.98
   },
   "survivalMetrics": {
     "observationStatus": "OBSERVED",
     "maxDrawdownPct": -48.4,
     "downsideCapture": 61.18,
-    "recoveryDays": 3,
+    "recoveryDays": 4,
     "relativeDrawdownPct": -33.58,
-    "dist52WHighPct": -46.9,
-    "volAdjPerf": 0.66,
-    "resilienceScore": 44.1
+    "dist52WHighPct": -49.04,
+    "volAdjPerf": 0.6,
+    "resilienceScore": 43.6
   },
   "riskMetrics": {
-    "atrPct": 4.2,
-    "historicalVolPct": 57.4,
+    "atrPct": 4.33,
+    "historicalVolPct": 56.84,
     "maxDrawdownPct": -48.4,
     "abnormalGapsCount": 0,
-    "avgDailyTurnoverCr": 38.11,
+    "avgDailyTurnoverCr": 38.88,
     "turnoverConsistency": "Moderate Variance"
   },
   "relativeStrengthSeries": {
     "dates": [
-      "2026-05-27",
-      "2026-06-12",
-      "2026-06-30",
-      "2026-07-16",
-      "2026-07-31",
-      "2026-08-17",
-      "2026-09-02",
-      "2026-09-18",
-      "2026-10-06",
-      "2026-10-23",
-      "2026-11-09",
-      "2026-11-27"
+      "2026-05-29",
+      "2026-06-15",
+      "2026-07-01",
+      "2026-07-17",
+      "2026-08-03",
+      "2026-08-18",
+      "2026-09-03",
+      "2026-09-21",
+      "2026-10-07",
+      "2026-10-26",
+      "2026-11-11",
+      "2026-11-30"
     ],
     "stockVsNifty500": [
       100.0,
-      141.9,
-      162.9,
-      160.7,
-      130.4,
-      132.6,
-      132.0,
-      129.3,
-      125.4,
-      128.1,
-      105.1,
-      96.4
+      129.5,
+      138.6,
+      148.6,
+      112.4,
+      125.8,
+      122.7,
+      116.2,
+      117.3,
+      115.6,
+      97.5,
+      83.6
     ],
     "sectorVsNifty500": [
       100.0,
-      100.1,
-      102.5,
-      110.0,
-      110.4,
-      110.9,
+      102.0,
+      102.3,
+      109.5,
       110.7,
-      107.2,
-      107.0,
-      102.4,
-      105.0,
-      103.3
+      111.2,
+      110.6,
+      108.4,
+      106.8,
+      101.6,
+      105.1,
+      101.5
     ],
     "nifty500Baseline": [
       100.0,
@@ -216,59 +216,59 @@
   },
   "rankHistory": [
     {
-      "date": "2026-05-21",
-      "rank": 118
+      "date": "2026-05-22",
+      "rank": 149
     },
     {
-      "date": "2026-06-08",
-      "rank": 8
+      "date": "2026-06-09",
+      "rank": 16
     },
     {
-      "date": "2026-06-24",
-      "rank": 23
+      "date": "2026-06-25",
+      "rank": 19
     },
     {
-      "date": "2026-07-13",
-      "rank": 22
+      "date": "2026-07-14",
+      "rank": 10
     },
     {
-      "date": "2026-07-28",
-      "rank": 3
+      "date": "2026-07-29",
+      "rank": 19
     },
     {
-      "date": "2026-08-13",
+      "date": "2026-08-14",
       "rank": 131
     },
     {
-      "date": "2026-08-31",
-      "rank": 165
+      "date": "2026-09-01",
+      "rank": 152
     },
     {
-      "date": "2026-09-17",
-      "rank": 221
+      "date": "2026-09-18",
+      "rank": 178
     },
     {
-      "date": "2026-10-05",
-      "rank": 196
+      "date": "2026-10-06",
+      "rank": 205
     },
     {
-      "date": "2026-10-22",
-      "rank": 177
+      "date": "2026-10-23",
+      "rank": 144
     },
     {
-      "date": "2026-11-09",
-      "rank": 282
+      "date": "2026-11-11",
+      "rank": 263
     },
     {
-      "date": "2026-11-27",
-      "rank": 340
+      "date": "2026-11-30",
+      "rank": 367
     }
   ],
   "sectorComparison": {
     "sectorName": "Nifty Consumer Durables",
-    "sectorRank": 12,
-    "sectorScore": 49.3,
+    "sectorRank": 10,
+    "sectorScore": 50.2,
     "sectorTrend": "Weakening",
-    "stockVsSectorDelta": -10.3
+    "stockVsSectorDelta": -15.5
   }
 }

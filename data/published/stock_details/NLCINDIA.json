@@ -1,7 +1,7 @@
 {
   "meta": {
-    "eodDate": "2026-11-27",
-    "lastUpdatedUtc": "2026-11-29T04:05:47Z",
+    "eodDate": "2026-11-30",
+    "lastUpdatedUtc": "2026-11-30T13:12:40Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -12,191 +12,191 @@
   "symbol": "NLCINDIA",
   "companyName": "NLC India Ltd.",
   "sector": "Nifty Energy",
-  "cmp": 236.51,
+  "cmp": 234.17,
   "universeTag": "NIFTY 500 (EQ)",
   "profiles": {
     "swing": {
       "symbol": "NLCINDIA",
       "companyName": "NLC India Ltd.",
       "sector": "Nifty Energy",
-      "cmp": 236.51,
-      "rank": 384,
-      "previousRank": 432,
-      "rankChange": 48,
-      "momentumScore": 32.0,
-      "scoreChange": 5.9,
+      "cmp": 234.17,
+      "rank": 425,
+      "previousRank": 423,
+      "rankChange": -2,
+      "momentumScore": 26.4,
+      "scoreChange": -0.2,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Eligible",
       "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
       "lifecycleStage": "BREAKDOWN",
-      "trendStatus": "Reclaiming Trend",
-      "relativeStrength": 85.9,
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 83.3,
       "returns": {
-        "1M": 2.65,
-        "3M": -12.82,
-        "6M": -31.13,
-        "9M": -10.67,
-        "12M": -7.31
+        "1M": 2.73,
+        "3M": -13.72,
+        "6M": -33.08,
+        "9M": -10.38,
+        "12M": -7.06
       }
     },
     "positional": {
       "symbol": "NLCINDIA",
       "companyName": "NLC India Ltd.",
       "sector": "Nifty Energy",
-      "cmp": 236.51,
-      "rank": 407,
-      "previousRank": 431,
-      "rankChange": 24,
-      "momentumScore": 30.5,
-      "scoreChange": 2.6,
+      "cmp": 234.17,
+      "rank": 436,
+      "previousRank": 453,
+      "rankChange": 17,
+      "momentumScore": 25.2,
+      "scoreChange": 0.5,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Eligible",
       "eligibilityReason": "Meets history, liquidity, and EOD presence criteria",
       "lifecycleStage": "BREAKDOWN",
-      "trendStatus": "Reclaiming Trend",
-      "relativeStrength": 65.8,
+      "trendStatus": "Below 50 & 200 DMA",
+      "relativeStrength": 63.0,
       "returns": {
-        "1M": 2.65,
-        "3M": -12.82,
-        "6M": -31.13,
-        "9M": -10.67,
-        "12M": -7.31
+        "1M": 2.73,
+        "3M": -13.72,
+        "6M": -33.08,
+        "9M": -10.38,
+        "12M": -7.06
       }
     }
   },
   "scoreBreakdown": {
     "multiTimeframeMomentum": {
       "weight": 20,
-      "score": 25.2,
+      "score": 23.9,
       "subMetrics": {
-        "1M": 2.65,
-        "3M": -12.82,
-        "6M": -31.13,
-        "9M": -10.67,
-        "12M": -7.31
+        "1M": 2.73,
+        "3M": -13.72,
+        "6M": -33.08,
+        "9M": -10.38,
+        "12M": -7.06
       }
     },
     "relativeStrength": {
       "weight": 20,
-      "score": 6.7,
+      "score": 5.8,
       "subMetrics": {
-        "rsNifty500": 65.84728480851369,
-        "rsSector": 76.10736153362475
+        "rsNifty500": 63.021816395308306,
+        "rsSector": 74.09754995818216
       }
     },
     "trendPersistence": {
       "weight": 20,
-      "score": 23.5,
+      "score": 12.5,
       "subMetrics": {
-        "daysAbove50DmaPct": 12.7,
+        "daysAbove50DmaPct": 11.9,
         "hhHlConfirmed": false
       }
     },
     "survivalResilience": {
       "weight": 20,
-      "score": 37.4,
+      "score": 37.2,
       "subMetrics": {
         "observationStatus": "OBSERVED"
       }
     },
     "volumeConfirmation": {
       "weight": 10,
-      "score": 82.8,
+      "score": 58.0,
       "subMetrics": {
-        "relVolume20D": 3.8,
-        "upDownVolumeRatio": 2.25,
-        "deliveryPct": 0.69
+        "relVolume20D": 0.61,
+        "upDownVolumeRatio": 2.46,
+        "deliveryPct": 2.74
       }
     },
     "riskStability": {
       "weight": 10,
-      "score": 36.5,
+      "score": 35.4,
       "subMetrics": {
-        "atrPct": 3.29,
-        "histVolPct": 34.13,
-        "avgDailyTurnoverCr": 59.65
+        "atrPct": 3.32,
+        "histVolPct": 34.14,
+        "avgDailyTurnoverCr": 59.76
       }
     }
   },
   "movingAverages": {
-    "ema20": 235.49,
-    "dma50": 244.95,
-    "dma100": 265.65,
-    "dma200": 281.1,
-    "distFrom20EmaPct": 0.43,
-    "distFrom50DmaPct": -3.45,
-    "distFrom100DmaPct": -10.97,
-    "distFrom200DmaPct": -15.86,
-    "daysAbove50DmaPct": 12.7,
+    "ema20": 235.36,
+    "dma50": 244.41,
+    "dma100": 264.91,
+    "dma200": 280.95,
+    "distFrom20EmaPct": -0.51,
+    "distFrom50DmaPct": -4.19,
+    "distFrom100DmaPct": -11.6,
+    "distFrom200DmaPct": -16.65,
+    "daysAbove50DmaPct": 11.9,
     "higherHighHigherLow": false
   },
   "volumeAnalysis": {
-    "relativeVolume": 3.8,
-    "avg20DVolumeLakhs": 24.97,
-    "volumeExpansionPct": 39.56,
-    "upDownVolumeRatio": 2.25,
+    "relativeVolume": 0.61,
+    "avg20DVolumeLakhs": 25.03,
+    "volumeExpansionPct": 40.53,
+    "upDownVolumeRatio": 2.46,
     "priceVolumeConfirmation": "Confirmed Accumulation",
-    "deliveryVolumePct": 0.69
+    "deliveryVolumePct": 2.74
   },
   "survivalMetrics": {
     "observationStatus": "OBSERVED",
     "maxDrawdownPct": -39.04,
     "downsideCapture": 117.36,
-    "recoveryDays": 2,
+    "recoveryDays": 3,
     "relativeDrawdownPct": -24.22,
-    "dist52WHighPct": -39.01,
+    "dist52WHighPct": -39.62,
     "volAdjPerf": 0.03,
-    "resilienceScore": 37.4
+    "resilienceScore": 37.2
   },
   "riskMetrics": {
-    "atrPct": 3.29,
-    "historicalVolPct": 34.13,
+    "atrPct": 3.32,
+    "historicalVolPct": 34.14,
     "maxDrawdownPct": -39.04,
     "abnormalGapsCount": 0,
-    "avgDailyTurnoverCr": 59.65,
+    "avgDailyTurnoverCr": 59.76,
     "turnoverConsistency": "Moderate Variance"
   },
   "relativeStrengthSeries": {
     "dates": [
-      "2026-05-27",
-      "2026-06-12",
-      "2026-06-30",
-      "2026-07-16",
-      "2026-07-31",
-      "2026-08-17",
-      "2026-09-02",
-      "2026-09-18",
-      "2026-10-06",
-      "2026-10-23",
-      "2026-11-09",
-      "2026-11-27"
+      "2026-05-29",
+      "2026-06-15",
+      "2026-07-01",
+      "2026-07-17",
+      "2026-08-03",
+      "2026-08-18",
+      "2026-09-03",
+      "2026-09-21",
+      "2026-10-07",
+      "2026-10-26",
+      "2026-11-11",
+      "2026-11-30"
     ],
     "stockVsNifty500": [
       100.0,
-      91.9,
-      91.9,
-      85.0,
-      83.3,
-      77.3,
-      77.9,
-      77.2,
-      75.4,
-      70.0,
-      67.7,
-      64.8
+      90.5,
+      89.4,
+      82.6,
+      81.6,
+      76.8,
+      77.1,
+      76.0,
+      74.0,
+      69.2,
+      68.2,
+      62.6
     ],
     "sectorVsNifty500": [
       100.0,
-      96.0,
       95.6,
-      93.6,
-      91.3,
+      95.4,
+      93.3,
       90.7,
-      90.5,
-      91.4,
-      91.9,
-      89.1,
-      87.2,
+      91.1,
+      90.9,
+      91.7,
+      92.2,
+      89.8,
+      87.5,
       85.3
     ],
     "nifty500Baseline": [
@@ -216,59 +216,59 @@
   },
   "rankHistory": [
     {
-      "date": "2026-05-21",
-      "rank": 15
+      "date": "2026-05-22",
+      "rank": 16
     },
     {
-      "date": "2026-06-08",
-      "rank": 28
+      "date": "2026-06-09",
+      "rank": 30
     },
     {
-      "date": "2026-06-24",
-      "rank": 130
+      "date": "2026-06-25",
+      "rank": 152
     },
     {
-      "date": "2026-07-13",
-      "rank": 192
+      "date": "2026-07-14",
+      "rank": 181
     },
     {
-      "date": "2026-07-28",
-      "rank": 238
+      "date": "2026-07-29",
+      "rank": 246
     },
     {
-      "date": "2026-08-13",
-      "rank": 352
+      "date": "2026-08-14",
+      "rank": 343
     },
     {
-      "date": "2026-08-31",
-      "rank": 367
+      "date": "2026-09-01",
+      "rank": 333
     },
     {
-      "date": "2026-09-17",
-      "rank": 342
+      "date": "2026-09-18",
+      "rank": 333
     },
     {
-      "date": "2026-10-05",
-      "rank": 429
+      "date": "2026-10-06",
+      "rank": 421
     },
     {
-      "date": "2026-10-22",
-      "rank": 447
+      "date": "2026-10-23",
+      "rank": 423
     },
     {
-      "date": "2026-11-09",
-      "rank": 428
+      "date": "2026-11-11",
+      "rank": 427
     },
     {
-      "date": "2026-11-27",
-      "rank": 407
+      "date": "2026-11-30",
+      "rank": 436
     }
   ],
   "sectorComparison": {
     "sectorName": "Nifty Energy",
-    "sectorRank": 16,
-    "sectorScore": 45.0,
+    "sectorRank": 15,
+    "sectorScore": 45.5,
     "sectorTrend": "Weakening",
-    "stockVsSectorDelta": -14.5
+    "stockVsSectorDelta": -20.3
   }
 }
