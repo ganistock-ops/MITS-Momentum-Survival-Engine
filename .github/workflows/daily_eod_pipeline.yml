@@ -74,11 +74,16 @@ jobs:
 
           python run_pipeline.py --mode "$MODE" $DATE_ARG $LATEST_FLAG | tee pipeline_run.json
 
-          # Handle NSE publication delay on scheduled runs with one delayed retry
-          if [ "${{ github.event_name }}" = "schedule" ] && grep -q '"NO_NEW_EOD_AVAILABLE"' pipeline_run.json; then
-            echo "NSE EOD file not yet available; waiting 90s for delayed publication and retrying once..."
-            sleep 90
-            python run_pipeline.py --mode "$MODE" $DATE_ARG $LATEST_FLAG | tee pipeline_run.json
+          # Handle NSE publication delay identically for both scheduled and manual runs
+          if grep -q '"NO_NEW_EOD_AVAILABLE"' pipeline_run.json; then
+            DOW=$(TZ='Asia/Kolkata' date +%u)
+            if [ "$DOW" -le 5 ]; then
+              echo "NSE EOD file not yet available on trading weekday; waiting 90s for delayed publication and retrying once..."
+              sleep 90
+              python run_pipeline.py --mode "$MODE" $DATE_ARG $LATEST_FLAG | tee pipeline_run.json
+            else
+              echo "Weekend detected (Asia/Kolkata); skipping delayed retry and preserving prior valid EOD outputs."
+            fi
           fi
 
       - name: 23–24. Validate Published JSON Schemas, Manifest & Run Tests

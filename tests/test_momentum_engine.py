@@ -96,13 +96,15 @@ class TestMomentumSurvivalEngine(unittest.TestCase):
             self.assertEqual(df["trade_date"].tolist(), ["2026-11-26", "2026-11-27"])
 
     def test_holiday_or_missing_eod_aborts_without_fake_data(self):
-        # Weekend or NSE holiday must return NO_NEW_EOD_AVAILABLE and never invent EOD records
+        # Weekend or NSE holiday must return NO_NEW_EOD_AVAILABLE and preserve existing latest EOD date
+        expected_latest = HistoricalStore().get_latest_stock_date()
         with patch.object(Nifty500Universe, "refresh_from_nse", return_value=False), \
              patch.object(BhavcopyDownloader, "download_eod", return_value=None), \
              patch.object(IndexDownloader, "download_eod", return_value=None):
             res = run_pipeline(mode="daily", target_date=date(2026, 11, 29))
             self.assertEqual(res["status"], "NO_NEW_EOD_AVAILABLE")
-            self.assertEqual(res["latest_historical_date"], "2026-11-27")
+            self.assertEqual(res["latest_historical_date"], expected_latest)
+            self.assertEqual(HistoricalStore().get_latest_stock_date(), expected_latest)
 
     def test_percentile_normalization_preserves_nan_and_handles_outliers(self):
         s = pd.Series([10.0, 20.0, 30.0, 10000.0, np.nan])
