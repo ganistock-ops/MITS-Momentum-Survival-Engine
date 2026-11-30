@@ -63,11 +63,15 @@ class HistoricalStore:
         indices_parquet: Optional[Path] = None,
         daily_stocks_dir: Optional[Path] = None,
         daily_indices_dir: Optional[Path] = None,
+        history_daily_dir: Optional[Path] = None,
+        history_index_dir: Optional[Path] = None,
     ):
         self.stocks_parquet = stocks_parquet or STOCKS_PARQUET_PATH
         self.indices_parquet = indices_parquet or INDICES_PARQUET_PATH
         self.daily_stocks_dir = daily_stocks_dir or DAILY_STOCKS_DIR
         self.daily_indices_dir = daily_indices_dir or DAILY_INDICES_DIR
+        self.history_daily_dir = history_daily_dir or ((daily_stocks_dir / "history") if daily_stocks_dir else HISTORY_ALT_DAILY_DIR)
+        self.history_index_dir = history_index_dir or ((daily_indices_dir / "history") if daily_indices_dir else HISTORY_ALT_INDEX_DIR)
         self.daily_stocks_dir.mkdir(parents=True, exist_ok=True)
         self.daily_indices_dir.mkdir(parents=True, exist_ok=True)
 
@@ -111,8 +115,8 @@ class HistoricalStore:
         for dt_str, grp in new_df.groupby("trade_date"):
             ymd = dt_str.replace("-", "")
             grp.to_csv(self.daily_stocks_dir / f"daily_bhavcopy_{ymd}.csv", index=False)
-            HISTORY_ALT_DAILY_DIR.mkdir(parents=True, exist_ok=True)
-            grp.to_csv(HISTORY_ALT_DAILY_DIR / f"{dt_str}.csv.gz", index=False, compression="gzip")
+            self.history_daily_dir.mkdir(parents=True, exist_ok=True)
+            grp.to_csv(self.history_daily_dir / f"{dt_str}.csv.gz", index=False, compression="gzip")
 
         existing = self.load_stocks()
         before_count = len(existing)
@@ -146,8 +150,8 @@ class HistoricalStore:
         for dt_str, grp in new_df.groupby("trade_date"):
             ymd = dt_str.replace("-", "")
             grp.to_csv(self.daily_indices_dir / f"daily_indices_{ymd}.csv", index=False)
-            HISTORY_ALT_INDEX_DIR.mkdir(parents=True, exist_ok=True)
-            grp.to_csv(HISTORY_ALT_INDEX_DIR / f"{dt_str}.csv.gz", index=False, compression="gzip")
+            self.history_index_dir.mkdir(parents=True, exist_ok=True)
+            grp.to_csv(self.history_index_dir / f"{dt_str}.csv.gz", index=False, compression="gzip")
 
         existing = self.load_indices()
         before_count = len(existing)
