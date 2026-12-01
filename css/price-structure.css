@@ -1,0 +1,204 @@
+/* ==========================================================================
+   MITS 360° – PRICE STRUCTURE & VOLATILITY CONTEXT (Phase 2 Isolated CSS)
+   Strictly scoped under .mits-ms-root for zero theme interference.
+   ========================================================================== */
+
+.mits-ms-root .mits-ms-psc-card {
+  background: var(--mits-bg-surface);
+  border: 1px solid var(--mits-border-default);
+  border-radius: var(--mits-radius-md);
+  box-shadow: var(--mits-shadow-sm);
+  overflow: hidden;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.mits-ms-root .mits-ms-psc-header {
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--mits-border-subtle);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.mits-ms-root .mits-ms-psc-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.mits-ms-root .mits-ms-psc-badges .mits-ms-badge {
+  white-space: normal;
+  max-width: 100%;
+}
+
+.mits-ms-root .mits-ms-psc-badge-neutral {
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--mits-text-primary);
+  border-color: rgba(148, 163, 184, 0.30);
+}
+
+.mits-ms-root .mits-ms-psc-body {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.mits-ms-root .mits-ms-psc-alert {
+  padding: 12px 14px;
+  border-radius: var(--mits-radius-sm);
+  font-size: 12.5px;
+  line-height: 1.5;
+  border: 1px solid var(--mits-amber-border);
+  background: var(--mits-amber-soft);
+  color: #fde68a;
+}
+
+.mits-ms-root .mits-ms-psc-alert.is-info {
+  border-color: var(--mits-border-default);
+  background: var(--mits-bg-surface-2);
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-root .mits-ms-psc-ladder-wrap {
+  background: rgba(8, 13, 23, 0.55);
+  border: 1px solid var(--mits-border-subtle);
+  border-radius: var(--mits-radius-sm);
+  padding: 12px 14px 10px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.mits-ms-root .mits-ms-psc-ladder-wrap svg {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mits-ms-root .mits-ms-psc-ladder-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.mits-ms-root .mits-ms-psc-legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--mits-border-subtle);
+  font-size: 11px;
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-root .mits-ms-psc-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mits-ms-root .mits-ms-psc-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.mits-ms-root .mits-ms-psc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mits-ms-root .mits-ms-psc-panel {
+  background: var(--mits-bg-surface-2);
+  border: 1px solid var(--mits-border-subtle);
+  border-radius: var(--mits-radius-sm);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.mits-ms-root .mits-ms-psc-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mits-ms-root .mits-ms-psc-panel-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--mits-text-primary);
+}
+
+.mits-ms-root .mits-ms-psc-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.mits-ms-root .mits-ms-psc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+}
+
+.mits-ms-root .mits-ms-psc-note {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--mits-text-secondary);
+  margin-top: auto;
+  padding-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.mits-ms-root .mits-ms-psc-disclaimer {
+  font-size: 11.5px;
+  color: var(--mits-text-muted);
+  border-top: 1px solid var(--mits-border-subtle);
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1100px) {
+  .mits-ms-root .mits-ms-psc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .mits-ms-root .mits-ms-psc-header,
+  .mits-ms-root .mits-ms-psc-body {
+    padding: 13px 14px;
+  }
+  .mits-ms-root .mits-ms-psc-grid {
+    grid-template-columns: 1fr;
+  }
+  .mits-ms-root .mits-ms-psc-ladder-wrap {
+    padding: 10px;
+  }
+}

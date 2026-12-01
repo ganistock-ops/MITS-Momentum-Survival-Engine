@@ -1,7 +1,7 @@
 {
   "meta": {
     "eodDate": "2026-12-01",
-    "lastUpdatedUtc": "2026-12-01T12:21:08Z",
+    "lastUpdatedUtc": "2026-12-01T14:09:37Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -270,5 +270,122 @@
     "sectorScore": 37.0,
     "sectorTrend": "Weakening",
     "stockVsSectorDelta": 2.5
+  },
+  "priceStructureContext": {
+    "version": "1.0",
+    "eodDate": "2026-12-01",
+    "cmp": 544.1,
+    "dataQuality": {
+      "status": "VALID",
+      "label": "VALID EOD STRUCTURE",
+      "sessionsAvailable": 267,
+      "minRequiredSessions": 126,
+      "warnings": [],
+      "windowAnomalies": [],
+      "priorAnomaliesCount": 0
+    },
+    "ema20Extension": {
+      "cmp": 544.1,
+      "ema20": 539.15,
+      "absDistance": 4.95,
+      "pctDistance": 0.92,
+      "atrExtension": 0.3,
+      "cautionThresholdAtr": 2.0,
+      "statusLabel": "WITHIN NORMAL RANGE",
+      "calculationDate": "2026-12-01",
+      "explanation": "Closed +0.30 ATR (+0.92%) above EMA20 (within 2.0 ATR normal band)."
+    },
+    "dma50Extension": {
+      "cmp": 544.1,
+      "dma50": 546.45,
+      "absDistance": -2.35,
+      "pctDistance": -0.43,
+      "atrExtension": -0.14,
+      "positionLabel": "BELOW DMA50",
+      "calculationDate": "2026-12-01",
+      "explanation": "Trading below its 50-day simple moving average (\u20b9546.45) by \u20b92.35 (-0.43%). Informational trend context only."
+    },
+    "swingLowReference": {
+      "price": 503.0,
+      "date": "2026-11-20",
+      "sessionsAgo": 6,
+      "k": 3,
+      "distanceFromCmpRs": 41.1,
+      "distanceFromCmpPct": 8.17,
+      "disclaimer": "Confirmed historical swing low (k=3) \u2014 structural reference only, not a guaranteed support level."
+    },
+    "resistance20D": {
+      "price": 582.6,
+      "date": "2026-11-11",
+      "lookbackSessions": 20,
+      "distanceFromCmpRs": -38.5,
+      "distanceFromCmpPct": -6.61,
+      "isCmpAboveReference": false,
+      "methodology": "Highest intraday high across the 20 completed sessions prior to 2026-12-01 (recorded on 2026-11-11). Reference level only \u2014 not a breakout recommendation."
+    },
+    "atr14VolatilityBand": {
+      "cmp": 544.1,
+      "atr14": 16.51,
+      "atrPct": 3.03,
+      "multiplier": 2.0,
+      "lowerReference": 511.08,
+      "upperReference": 577.12,
+      "label": "VOLATILITY REFERENCE BAND \u2013 NOT A STOP-LOSS",
+      "explanation": "Expected \u00b12.0 \u00d7 ATR14 (\u00b1\u20b933.02 or \u00b16.06%) volatility envelope around current EOD close. Informational volatility band only \u2014 not an automatic stop-loss."
+    },
+    "marketRegime": {
+      "status": "BULL_CONSTRUCTIVE",
+      "label": "BULL_CONSTRUCTIVE (NIFTY 500 > 50 DMA)",
+      "eodDate": "2026-12-01",
+      "close": 24248.8,
+      "dma50": 22726.65,
+      "distFromDma50Pct": 6.7,
+      "dma50Slope20": 162.09,
+      "explanation": "NIFTY 500 (24,248.80) closed +6.70% above its rising 50 DMA (22,726.65) on 2026-12-01. Informational context only \u2014 not a market timing prediction."
+    },
+    "priceLadderLevels": [
+      {
+        "key": "SWING_LOW",
+        "label": "Swing Low (k=3)",
+        "price": 503.0,
+        "role": "reference"
+      },
+      {
+        "key": "ATR_LOWER",
+        "label": "-2.0 ATR Band",
+        "price": 511.08,
+        "role": "band"
+      },
+      {
+        "key": "EMA20",
+        "label": "20 EMA",
+        "price": 539.15,
+        "role": "ma"
+      },
+      {
+        "key": "CMP",
+        "label": "EOD Close",
+        "price": 544.1,
+        "role": "cmp"
+      },
+      {
+        "key": "DMA50",
+        "label": "50 DMA",
+        "price": 546.45,
+        "role": "ma"
+      },
+      {
+        "key": "ATR_UPPER",
+        "label": "+2.0 ATR Band",
+        "price": 577.12,
+        "role": "band"
+      },
+      {
+        "key": "RES20",
+        "label": "20D Resistance",
+        "price": 582.6,
+        "role": "resistance"
+      }
+    ]
   }
 }

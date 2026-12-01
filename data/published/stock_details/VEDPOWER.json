@@ -1,7 +1,7 @@
 {
   "meta": {
     "eodDate": "2026-12-01",
-    "lastUpdatedUtc": "2026-12-01T12:21:08Z",
+    "lastUpdatedUtc": "2026-12-01T14:09:37Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -262,5 +262,37 @@
     "sectorScore": 45.6,
     "sectorTrend": "Weakening",
     "stockVsSectorDelta": -2.0
+  },
+  "priceStructureContext": {
+    "version": "1.0",
+    "eodDate": "2026-12-01",
+    "cmp": 34.83,
+    "dataQuality": {
+      "status": "INSUFFICIENT_HISTORY",
+      "label": "INSUFFICIENT HISTORY \u2013 CONTEXT LIMITED",
+      "sessionsAvailable": 116,
+      "minRequiredSessions": 126,
+      "warnings": [
+        "Only 116 valid EOD sessions available (minimum 126 required per Phase 1 calibration). Derived structure and volatility levels are suppressed."
+      ],
+      "windowAnomalies": [],
+      "priorAnomaliesCount": 0
+    },
+    "ema20Extension": null,
+    "dma50Extension": null,
+    "swingLowReference": null,
+    "resistance20D": null,
+    "atr14VolatilityBand": null,
+    "marketRegime": {
+      "status": "BULL_CONSTRUCTIVE",
+      "label": "BULL_CONSTRUCTIVE (NIFTY 500 > 50 DMA)",
+      "eodDate": "2026-12-01",
+      "close": 24248.8,
+      "dma50": 22726.65,
+      "distFromDma50Pct": 6.7,
+      "dma50Slope20": 162.09,
+      "explanation": "NIFTY 500 (24,248.80) closed +6.70% above its rising 50 DMA (22,726.65) on 2026-12-01. Informational context only \u2014 not a market timing prediction."
+    },
+    "priceLadderLevels": []
   }
 }
