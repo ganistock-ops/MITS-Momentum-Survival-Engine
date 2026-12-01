@@ -1,7 +1,7 @@
 {
   "meta": {
     "eodDate": "2026-12-01",
-    "lastUpdatedUtc": "2026-12-01T12:21:08Z",
+    "lastUpdatedUtc": "2026-12-01T14:09:37Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -270,5 +270,122 @@
     "sectorScore": 45.7,
     "sectorTrend": "Weakening",
     "stockVsSectorDelta": 33.0
+  },
+  "priceStructureContext": {
+    "version": "1.0",
+    "eodDate": "2026-12-01",
+    "cmp": 5410.0,
+    "dataQuality": {
+      "status": "VALID",
+      "label": "VALID EOD STRUCTURE",
+      "sessionsAvailable": 267,
+      "minRequiredSessions": 126,
+      "warnings": [],
+      "windowAnomalies": [],
+      "priorAnomaliesCount": 0
+    },
+    "ema20Extension": {
+      "cmp": 5410.0,
+      "ema20": 4956.07,
+      "absDistance": 453.93,
+      "pctDistance": 9.16,
+      "atrExtension": 3.27,
+      "cautionThresholdAtr": 2.0,
+      "statusLabel": "EXTENDED \u2013 CAUTION",
+      "calculationDate": "2026-12-01",
+      "explanation": "Closed +3.27 ATR (+9.16%) above EMA20. Informational caution only \u2014 price is stretched relative to its 20-day mean; not a Sell signal."
+    },
+    "dma50Extension": {
+      "cmp": 5410.0,
+      "dma50": 4849.3,
+      "absDistance": 560.7,
+      "pctDistance": 11.56,
+      "atrExtension": 4.04,
+      "positionLabel": "ABOVE DMA50",
+      "calculationDate": "2026-12-01",
+      "explanation": "Trading above its 50-day simple moving average (\u20b94,849.30) by \u20b9560.70 (+11.56%). Informational trend context only."
+    },
+    "swingLowReference": {
+      "price": 4644.1,
+      "date": "2026-11-18",
+      "sessionsAgo": 8,
+      "k": 3,
+      "distanceFromCmpRs": 765.9,
+      "distanceFromCmpPct": 16.49,
+      "disclaimer": "Confirmed historical swing low (k=3) \u2014 structural reference only, not a guaranteed support level."
+    },
+    "resistance20D": {
+      "price": 5306.0,
+      "date": "2026-11-30",
+      "lookbackSessions": 20,
+      "distanceFromCmpRs": 104.0,
+      "distanceFromCmpPct": 1.96,
+      "isCmpAboveReference": true,
+      "methodology": "Highest intraday high across the 20 completed sessions prior to 2026-12-01 (recorded on 2026-11-30). Reference level only \u2014 not a breakout recommendation."
+    },
+    "atr14VolatilityBand": {
+      "cmp": 5410.0,
+      "atr14": 138.64,
+      "atrPct": 2.56,
+      "multiplier": 2.0,
+      "lowerReference": 5132.73,
+      "upperReference": 5687.27,
+      "label": "VOLATILITY REFERENCE BAND \u2013 NOT A STOP-LOSS",
+      "explanation": "Expected \u00b12.0 \u00d7 ATR14 (\u00b1\u20b9277.27 or \u00b15.12%) volatility envelope around current EOD close. Informational volatility band only \u2014 not an automatic stop-loss."
+    },
+    "marketRegime": {
+      "status": "BULL_CONSTRUCTIVE",
+      "label": "BULL_CONSTRUCTIVE (NIFTY 500 > 50 DMA)",
+      "eodDate": "2026-12-01",
+      "close": 24248.8,
+      "dma50": 22726.65,
+      "distFromDma50Pct": 6.7,
+      "dma50Slope20": 162.09,
+      "explanation": "NIFTY 500 (24,248.80) closed +6.70% above its rising 50 DMA (22,726.65) on 2026-12-01. Informational context only \u2014 not a market timing prediction."
+    },
+    "priceLadderLevels": [
+      {
+        "key": "SWING_LOW",
+        "label": "Swing Low (k=3)",
+        "price": 4644.1,
+        "role": "reference"
+      },
+      {
+        "key": "DMA50",
+        "label": "50 DMA",
+        "price": 4849.3,
+        "role": "ma"
+      },
+      {
+        "key": "EMA20",
+        "label": "20 EMA",
+        "price": 4956.07,
+        "role": "ma"
+      },
+      {
+        "key": "ATR_LOWER",
+        "label": "-2.0 ATR Band",
+        "price": 5132.73,
+        "role": "band"
+      },
+      {
+        "key": "RES20",
+        "label": "20D Resistance",
+        "price": 5306.0,
+        "role": "resistance"
+      },
+      {
+        "key": "CMP",
+        "label": "EOD Close",
+        "price": 5410.0,
+        "role": "cmp"
+      },
+      {
+        "key": "ATR_UPPER",
+        "label": "+2.0 ATR Band",
+        "price": 5687.27,
+        "role": "band"
+      }
+    ]
   }
 }

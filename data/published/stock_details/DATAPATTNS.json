@@ -1,7 +1,7 @@
 {
   "meta": {
     "eodDate": "2026-12-01",
-    "lastUpdatedUtc": "2026-12-01T12:21:08Z",
+    "lastUpdatedUtc": "2026-12-01T14:09:37Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -270,5 +270,122 @@
     "sectorScore": 45.7,
     "sectorTrend": "Weakening",
     "stockVsSectorDelta": 18.9
+  },
+  "priceStructureContext": {
+    "version": "1.0",
+    "eodDate": "2026-12-01",
+    "cmp": 4420.0,
+    "dataQuality": {
+      "status": "VALID",
+      "label": "VALID EOD STRUCTURE",
+      "sessionsAvailable": 267,
+      "minRequiredSessions": 126,
+      "warnings": [],
+      "windowAnomalies": [],
+      "priorAnomaliesCount": 0
+    },
+    "ema20Extension": {
+      "cmp": 4420.0,
+      "ema20": 4177.52,
+      "absDistance": 242.48,
+      "pctDistance": 5.8,
+      "atrExtension": 1.6,
+      "cautionThresholdAtr": 2.0,
+      "statusLabel": "WITHIN NORMAL RANGE",
+      "calculationDate": "2026-12-01",
+      "explanation": "Closed +1.60 ATR (+5.80%) above EMA20 (within 2.0 ATR normal band)."
+    },
+    "dma50Extension": {
+      "cmp": 4420.0,
+      "dma50": 4151.11,
+      "absDistance": 268.89,
+      "pctDistance": 6.48,
+      "atrExtension": 1.78,
+      "positionLabel": "ABOVE DMA50",
+      "calculationDate": "2026-12-01",
+      "explanation": "Trading above its 50-day simple moving average (\u20b94,151.11) by \u20b9268.89 (+6.48%). Informational trend context only."
+    },
+    "swingLowReference": {
+      "price": 4040.0,
+      "date": "2026-11-20",
+      "sessionsAgo": 6,
+      "k": 3,
+      "distanceFromCmpRs": 380.0,
+      "distanceFromCmpPct": 9.41,
+      "disclaimer": "Confirmed historical swing low (k=3) \u2014 structural reference only, not a guaranteed support level."
+    },
+    "resistance20D": {
+      "price": 4422.0,
+      "date": "2026-11-27",
+      "lookbackSessions": 20,
+      "distanceFromCmpRs": -2.0,
+      "distanceFromCmpPct": -0.05,
+      "isCmpAboveReference": false,
+      "methodology": "Highest intraday high across the 20 completed sessions prior to 2026-12-01 (recorded on 2026-11-27). Reference level only \u2014 not a breakout recommendation."
+    },
+    "atr14VolatilityBand": {
+      "cmp": 4420.0,
+      "atr14": 151.43,
+      "atrPct": 3.43,
+      "multiplier": 2.0,
+      "lowerReference": 4117.14,
+      "upperReference": 4722.86,
+      "label": "VOLATILITY REFERENCE BAND \u2013 NOT A STOP-LOSS",
+      "explanation": "Expected \u00b12.0 \u00d7 ATR14 (\u00b1\u20b9302.86 or \u00b16.86%) volatility envelope around current EOD close. Informational volatility band only \u2014 not an automatic stop-loss."
+    },
+    "marketRegime": {
+      "status": "BULL_CONSTRUCTIVE",
+      "label": "BULL_CONSTRUCTIVE (NIFTY 500 > 50 DMA)",
+      "eodDate": "2026-12-01",
+      "close": 24248.8,
+      "dma50": 22726.65,
+      "distFromDma50Pct": 6.7,
+      "dma50Slope20": 162.09,
+      "explanation": "NIFTY 500 (24,248.80) closed +6.70% above its rising 50 DMA (22,726.65) on 2026-12-01. Informational context only \u2014 not a market timing prediction."
+    },
+    "priceLadderLevels": [
+      {
+        "key": "SWING_LOW",
+        "label": "Swing Low (k=3)",
+        "price": 4040.0,
+        "role": "reference"
+      },
+      {
+        "key": "ATR_LOWER",
+        "label": "-2.0 ATR Band",
+        "price": 4117.14,
+        "role": "band"
+      },
+      {
+        "key": "DMA50",
+        "label": "50 DMA",
+        "price": 4151.11,
+        "role": "ma"
+      },
+      {
+        "key": "EMA20",
+        "label": "20 EMA",
+        "price": 4177.52,
+        "role": "ma"
+      },
+      {
+        "key": "CMP",
+        "label": "EOD Close",
+        "price": 4420.0,
+        "role": "cmp"
+      },
+      {
+        "key": "RES20",
+        "label": "20D Resistance",
+        "price": 4422.0,
+        "role": "resistance"
+      },
+      {
+        "key": "ATR_UPPER",
+        "label": "+2.0 ATR Band",
+        "price": 4722.86,
+        "role": "band"
+      }
+    ]
   }
 }

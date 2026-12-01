@@ -17,6 +17,10 @@ from ingestion.config import (
     PUBLISHED_DIR,
     STOCK_DETAILS_DIR,
 )
+from scoring.price_structure_context import (
+    compute_nifty500_regime_context,
+    compute_price_structure_context,
+)
 from scoring.profiles import MODULE_WEIGHTS
 
 
@@ -169,6 +173,7 @@ def publish_all_json(
     indices_df: pd.DataFrame,
     published_dir: Path = PUBLISHED_DIR,
     missing_symbols: Optional[List[str]] = None,
+    include_price_structure: bool = True,
 ) -> Dict[str, Any]:
     """Writes all 8 top-level JSON artifacts + per-stock detail JSONs for eligible NIFTY 500 stocks."""
     latest_date = scoring_results["latest_date"]
@@ -421,6 +426,7 @@ def publish_all_json(
     stock_groups = {sym: grp.sort_values("trade_date") for sym, grp in stocks_df.groupby("symbol")}
     hist_sw = scoring_results["history_trajectories"]["swing"]
     hist_po = scoring_results["history_trajectories"]["positional"]
+    market_regime_ctx = compute_nifty500_regime_context(indices_df, as_of_date=latest_date) if include_price_structure else None
 
     generated_details = 0
     for sym, s_row in sw_map.items():
@@ -583,6 +589,12 @@ def publish_all_json(
                 "stockVsSectorDelta": round(float(p_row["momentumScore"]) - float(sec_info["sectorMomentumScore"]), 1),
             },
         }
+        if include_price_structure and market_regime_ctx is not None:
+            detail_payload["priceStructureContext"] = compute_price_structure_context(
+                grp,
+                market_regime=market_regime_ctx,
+                as_of_date=latest_date,
+            )
         _write_json(details_dir / f"{sym}.json", detail_payload)
         generated_details += 1
 

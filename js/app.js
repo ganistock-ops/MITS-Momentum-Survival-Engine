@@ -702,6 +702,8 @@
             '</div>' +
           '</div>' +
 
+          '<div id="mits-ms-dd-psc-mount"></div>' +
+
           '<div class="mits-ms-grid-2">' +
             '<div class="mits-ms-card">' +
               '<div class="mits-ms-card-header"><div class="mits-ms-card-title-group"><div class="mits-ms-card-title">V1.0 Momentum Score Breakdown (100%)</div><div class="mits-ms-card-subtitle">Six weighted institutional factor modules</div></div></div>' +
@@ -740,6 +742,8 @@
               '</div>' +
             '</div>' +
           '</div>' +
+
+          '<div id="mits-ms-dd-psc-mount"></div>' +
 
           '<div class="mits-ms-grid-2">' +
             '<div class="mits-ms-card">' +
@@ -793,6 +797,9 @@
 
       NS.Charts.renderRelativeStrengthChart(viewport.querySelector('#mits-ms-dd-rs-chart'), d.relativeStrengthSeries);
       NS.Charts.renderRankHistoryChart(viewport.querySelector('#mits-ms-dd-rk-chart'), d.rankHistory);
+      if (NS.PriceStructureWidget && d.priceStructureContext) {
+        NS.PriceStructureWidget.renderCard(viewport.querySelector('#mits-ms-dd-psc-mount'), d);
+      }
       viewport.querySelector('#mits-ms-dd-back-btn').addEventListener('click', function () { navigateTo('leaders'); });
     });
   }
@@ -1063,6 +1070,17 @@
 
   NS.App = {
     init: function () {
+      try {
+        var params = new URLSearchParams(global.location.search || '');
+        var qpPage = params.get('page');
+        var qpSym = params.get('symbol');
+        if (qpPage && NS.Navigation && NS.Navigation.PAGES && NS.Navigation.PAGES[qpPage]) {
+          appState.activePage = qpPage;
+        }
+        if (qpSym) {
+          appState.selectedSymbol = String(qpSym).trim().toUpperCase();
+        }
+      } catch (e) { /* ignore URL param errors */ }
       wireGlobalEvents();
       loadDashboard();
     },
