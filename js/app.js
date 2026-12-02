@@ -122,11 +122,9 @@
       noticeEl.innerHTML =
         '<div><strong>DATA RELIABILITY ALERT:</strong> ' + UI.escapeHtml(appState.loadError.message) + '</div>' +
         '<div style="display:flex;gap:8px;">' +
-          '<button type="button" class="mits-ms-btn mits-ms-btn-sm" id="mits-ms-retry-load">Retry Endpoint</button>' +
-          '<button type="button" class="mits-ms-btn mits-ms-btn-sm mits-ms-btn-primary" id="mits-ms-notice-cfg">Configure Endpoint</button>' +
+          '<button type="button" class="mits-ms-btn mits-ms-btn-sm" id="mits-ms-retry-load">Retry</button>' +
         '</div>';
       noticeEl.querySelector('#mits-ms-retry-load').addEventListener('click', loadDashboard);
-      noticeEl.querySelector('#mits-ms-notice-cfg').addEventListener('click', openSettingsModal);
     } else if (meta) {
       var staleWarn = meta.dataStatus === 'STALE_EOD';
       noticeEl.className = 'mits-ms-notice-bar ' + (staleWarn ? 'is-demo' : 'is-live');
@@ -925,12 +923,10 @@
           '<div style="font-size:13px;color:var(--mits-text-secondary);">' + NS.UI.escapeHtml(appState.loadError.message) + '</div>' +
           '<div style="font-size:12px;color:var(--mits-text-muted);">Strict EOD Data Integrity Policy: Production mode will never silently fall back to sample or demo fixtures when EOD JSON data is unavailable.</div>' +
           '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">' +
-            '<button type="button" class="mits-ms-btn mits-ms-btn-primary" id="mits-ms-err-retry">Retry EOD Endpoint</button>' +
-            '<button type="button" class="mits-ms-btn" id="mits-ms-err-settings">Configure Production JSON Endpoint</button>' +
+            '<button type="button" class="mits-ms-btn mits-ms-btn-primary" id="mits-ms-err-retry">Retry</button>' +
           '</div>' +
         '</div>';
       viewport.querySelector('#mits-ms-err-retry').addEventListener('click', loadDashboard);
-      viewport.querySelector('#mits-ms-err-settings').addEventListener('click', openSettingsModal);
       return;
     }
 
@@ -945,22 +941,6 @@
       case 'deep-dive': renderDeepDivePage(viewport); break;
       default: renderOverviewPage(viewport);
     }
-  }
-
-  function openSettingsModal() {
-    var root = getRoot();
-    var modal = root.querySelector('#mits-ms-settings-modal');
-    if (!modal) return;
-    var st = NS.DataAdapter.getState();
-    root.querySelector('#mits-ms-set-url').value = st.customEndpoint;
-    root.querySelector('#mits-ms-set-fault').value = st.simulatedFault;
-    modal.style.display = 'flex';
-  }
-
-  function closeSettingsModal() {
-    var root = getRoot();
-    var modal = root.querySelector('#mits-ms-settings-modal');
-    if (modal) modal.style.display = 'none';
   }
 
   function wireGlobalEvents() {
@@ -1028,26 +1008,6 @@
           searchDrop.style.display = 'none';
         }
       });
-    }
-
-    // Settings Modal
-    root.querySelector('#mits-ms-settings-btn').addEventListener('click', openSettingsModal);
-    root.querySelector('#mits-ms-settings-close').addEventListener('click', closeSettingsModal);
-    root.querySelector('#mits-ms-settings-cancel').addEventListener('click', closeSettingsModal);
-    root.querySelector('#mits-ms-settings-save').addEventListener('click', function () {
-      NS.DataAdapter.setCustomEndpoint(root.querySelector('#mits-ms-set-url').value);
-      NS.DataAdapter.setSimulatedFault(root.querySelector('#mits-ms-set-fault').value);
-      closeSettingsModal();
-      loadDashboard();
-    });
-
-    // User Profile Placeholder Modal
-    var profBtn = root.querySelector('#mits-ms-user-btn');
-    var profModal = root.querySelector('#mits-ms-profile-modal');
-    var profClose = root.querySelector('#mits-ms-profile-close');
-    if (profBtn && profModal) {
-      profBtn.addEventListener('click', function () { profModal.style.display = 'flex'; });
-      profClose.addEventListener('click', function () { profModal.style.display = 'none'; });
     }
   }
 

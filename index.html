@@ -123,68 +123,11 @@
               <input id="mits-ms-global-search" type="search" class="mits-ms-input" placeholder="Search stock symbol..." autocomplete="off" />
               <div id="mits-ms-search-dropdown" class="mits-ms-search-dropdown" style="display:none;"></div>
             </div>
-
-            <button type="button" id="mits-ms-settings-btn" class="mits-ms-btn mits-ms-icon-btn" title="Data Source & Reliability Settings" aria-label="Settings">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-            </button>
-
-            <button type="button" id="mits-ms-user-btn" class="mits-ms-btn mits-ms-icon-btn" title="Institutional Workspace Profile" aria-label="User Profile">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            </button>
           </div>
         </header>
 
         <div id="mits-ms-notice-bar" class="mits-ms-notice-bar is-live"></div>
         <main id="mits-ms-viewport" class="mits-ms-content"></main>
-      </div>
-    </div>
-
-    <!-- Settings & Production GitHub JSON Data Source Modal -->
-    <div id="mits-ms-settings-modal" class="mits-ms-modal-backdrop" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="mits-ms-settings-title">
-      <div class="mits-ms-modal">
-        <div class="mits-ms-modal-header">
-          <strong id="mits-ms-settings-title">Production EOD JSON Source Settings</strong>
-          <button type="button" id="mits-ms-settings-close" class="mits-ms-btn mits-ms-btn-sm">Close</button>
-        </div>
-        <div class="mits-ms-modal-body">
-          <div>
-            <label class="mits-ms-muted" style="font-size:12px;display:block;margin-bottom:4px;">Published EOD JSON Base URL (GitHub Pages / HTTPS Endpoint)</label>
-            <input id="mits-ms-set-url" type="text" class="mits-ms-input mits-ms-input-plain" placeholder="https://your-org.github.io/your-repo/data/published" />
-            <div class="mits-ms-muted" style="font-size:11px;margin-top:4px;">Production mode connects directly to verified NSE EOD JSON feeds and never falls back to demo or sample fixtures.</div>
-          </div>
-          <div>
-            <label class="mits-ms-muted" style="font-size:12px;display:block;margin-bottom:4px;">Reliability State Verification (QA Testing)</label>
-            <select id="mits-ms-set-fault" class="mits-ms-select" style="width:100%;">
-              <option value="none">Normal Operation</option>
-              <option value="missing_json">Simulate Missing JSON (HTTP 404)</option>
-              <option value="invalid_json">Simulate Invalid / Malformed JSON</option>
-              <option value="network_error">Simulate Network Timeout / Failure</option>
-              <option value="stale_eod">Simulate Stale EOD Date</option>
-              <option value="missing_stock">Simulate Missing Stock Record (in Deep Dive)</option>
-            </select>
-          </div>
-        </div>
-        <div class="mits-ms-modal-footer">
-          <button type="button" id="mits-ms-settings-cancel" class="mits-ms-btn">Cancel</button>
-          <button type="button" id="mits-ms-settings-save" class="mits-ms-btn mits-ms-btn-primary">Apply &amp; Reload</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- User Profile Placeholder Modal -->
-    <div id="mits-ms-profile-modal" class="mits-ms-modal-backdrop" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="mits-ms-profile-title">
-      <div class="mits-ms-modal" style="max-width:440px;">
-        <div class="mits-ms-modal-header">
-          <strong id="mits-ms-profile-title">MITS 360&#176; Institutional Workspace</strong>
-          <button type="button" id="mits-ms-profile-close" class="mits-ms-btn mits-ms-btn-sm">Close</button>
-        </div>
-        <div class="mits-ms-modal-body" style="font-size:12.5px;color:var(--mits-text-secondary);">
-          <div><strong>Workspace Mode:</strong> Production NSE EOD Intelligence Shell</div>
-          <div><strong>Data Policy:</strong> NSE End-of-Day (EOD) Only &middot; Zero Intraday / Zero Live Feeds</div>
-          <div><strong>Universe Scope:</strong> NIFTY 500 (NSE EQ Equity Series Only)</div>
-          <div><strong>Scoring Architecture:</strong> MITS V1.0 Baseline (20 / 20 / 20 / 20 / 10 / 10)</div>
-          <div class="mits-ms-muted" style="font-size:11.5px;">Member authentication and saved watchlists integrate with the MITS 360&#176; WordPress environment.</div>
-        </div>
       </div>
     </div>
   </div>
