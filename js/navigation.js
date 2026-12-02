@@ -14,6 +14,7 @@
     survival: { title: 'Momentum Survival', kicker: 'Drawdown Resilience & Recovery' },
     sectors: { title: 'Sector Momentum', kicker: 'Sector Leadership & Breadth' },
     weakening: { title: 'Momentum Weakening', kicker: 'Deterioration, Exhaustion & Breakdowns' },
+    compare: { title: 'Stock Comparison', kicker: 'Side-by-Side EOD Intelligence' },
     backtest: { title: 'Backtest Lab', kicker: 'Strategy Framework (Phase 1 UI)' },
     'deep-dive': { title: 'Stock Deep Dive', kicker: 'Institutional Equity Research' }
   };

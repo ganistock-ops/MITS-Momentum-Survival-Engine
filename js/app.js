@@ -937,6 +937,13 @@
       case 'survival': renderSurvivalPage(viewport); break;
       case 'sectors': renderSectorsPage(viewport); break;
       case 'weakening': renderWeakeningPage(viewport); break;
+      case 'compare':
+        if (NS.StockComparison) {
+          NS.StockComparison.renderPage(viewport, appState.dataBundle, {
+            onNavigate: function (pageId, opts) { navigateTo(pageId, opts); }
+          });
+        }
+        break;
       case 'backtest': renderBacktestPage(viewport); break;
       case 'deep-dive': renderDeepDivePage(viewport); break;
       default: renderOverviewPage(viewport);
