@@ -225,17 +225,32 @@ def generate_preset_backtests(
     mirror_dir: Optional[Path] = STATIC_BACKTESTS_DIR,
 ) -> Dict[str, Any]:
     """
-    Pre-computes the standard approved Backtest Lab presets into isolated `data/backtests/` JSONs
-    (and mirrors static preset copies to `assets/backtests/` for GitHub Pages) so both static
-    GitHub Pages and local execution stay fast and 100% Python-backed.
+    Pre-computes all supported standard Backtest Lab dropdown combinations (2x3x2x2 = 24
+    at 15 bps) into isolated `data/backtests/` JSONs (and mirrors static preset copies to
+    `assets/backtests/` for GitHub Pages) so both static GitHub Pages and local execution
+    map every dropdown combination to genuine Python-computed results.
     """
+    profiles = ["swing", "positional"]
+    portfolios = [
+        "20 Equal-Weighted Stocks",
+        "15 Equal-Weighted Stocks",
+        "25 Volatility-Adjusted Stocks",
+    ]
+    rebalances = ["Weekly (Friday EOD)", "Monthly (Month-End EOD)"]
+    benchmarks = ["NIFTY 500 TRI", "NIFTY 50 TRI"]
+
     presets: List[BacktestConfig] = [
-        BacktestConfig(profile="swing", portfolio_size="20 Equal-Weighted Stocks", rebalance="Weekly (Friday EOD)", benchmark="NIFTY 500 TRI", cost_bps=15.0),
-        BacktestConfig(profile="positional", portfolio_size="20 Equal-Weighted Stocks", rebalance="Monthly (Month-End EOD)", benchmark="NIFTY 500 TRI", cost_bps=15.0),
-        BacktestConfig(profile="positional", portfolio_size="20 Equal-Weighted Stocks", rebalance="Weekly (Friday EOD)", benchmark="NIFTY 500 TRI", cost_bps=15.0),
-        BacktestConfig(profile="swing", portfolio_size="15 Equal-Weighted Stocks", rebalance="Weekly (Friday EOD)", benchmark="NIFTY 500 TRI", cost_bps=15.0),
-        BacktestConfig(profile="swing", portfolio_size="25 Volatility-Adjusted Stocks", rebalance="Weekly (Friday EOD)", benchmark="NIFTY 500 TRI", cost_bps=15.0),
-        BacktestConfig(profile="swing", portfolio_size="20 Equal-Weighted Stocks", rebalance="Weekly (Friday EOD)", benchmark="NIFTY 50 TRI", cost_bps=15.0),
+        BacktestConfig(
+            profile=prof,
+            portfolio_size=port,
+            rebalance=reb,
+            benchmark=bench,
+            cost_bps=15.0,
+        )
+        for prof in profiles
+        for port in portfolios
+        for reb in rebalances
+        for bench in benchmarks
     ]
 
     output_dir.mkdir(parents=True, exist_ok=True)

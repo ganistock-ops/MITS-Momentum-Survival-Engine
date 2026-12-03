@@ -1,6 +1,6 @@
 {
   "engineVersion": "V2.0-BACKTEST-PHASE2",
-  "generatedAtUtc": "2026-12-03T13:55:13Z",
+  "generatedAtUtc": "2026-12-03T14:44:45Z",
   "defaultRunId": "bt_sw_w_1dc4b6fa18",
   "runs": [
     {
@@ -29,12 +29,37 @@
       }
     },
     {
-      "runId": "bt_pos_m_1d43b50d13",
-      "file": "bt_pos_m_1d43b50d13.json",
+      "runId": "bt_sw_w_441f422ad4",
+      "file": "bt_sw_w_441f422ad4.json",
       "status": "COMPLETED",
       "config": {
         "strategy": "MITS V1.0 Composite Momentum",
-        "profile": "positional",
+        "profile": "swing",
+        "portfolioSize": "20 Equal-Weighted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 5.41,
+        "maxDrawdownPct": -13.26,
+        "sharpeRatio": 0.06,
+        "winRatePct": 37.04
+      }
+    },
+    {
+      "runId": "bt_sw_m_88e6ec6b67",
+      "file": "bt_sw_m_88e6ec6b67.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
         "portfolioSize": "20 Equal-Weighted Stocks",
         "rebalance": "Monthly (Month-End EOD)",
         "benchmark": "NIFTY 500 TRI",
@@ -47,22 +72,22 @@
         "riskFreeRateAnnualPct": 6.0
       },
       "summary": {
-        "cagrPct": 17.11,
-        "maxDrawdownPct": -14.93,
-        "sharpeRatio": 0.65,
-        "winRatePct": 36.67
+        "cagrPct": 36.34,
+        "maxDrawdownPct": -11.64,
+        "sharpeRatio": 1.56,
+        "winRatePct": 45.07
       }
     },
     {
-      "runId": "bt_pos_w_ff1ccf4777",
-      "file": "bt_pos_w_ff1ccf4777.json",
+      "runId": "bt_sw_m_7ce72f31df",
+      "file": "bt_sw_m_7ce72f31df.json",
       "status": "COMPLETED",
       "config": {
         "strategy": "MITS V1.0 Composite Momentum",
-        "profile": "positional",
+        "profile": "swing",
         "portfolioSize": "20 Equal-Weighted Stocks",
-        "rebalance": "Weekly (Friday EOD)",
-        "benchmark": "NIFTY 500 TRI",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
         "costBps": 15.0,
         "requestedStartDate": null,
         "requestedEndDate": null,
@@ -72,10 +97,10 @@
         "riskFreeRateAnnualPct": 6.0
       },
       "summary": {
-        "cagrPct": 9.61,
-        "maxDrawdownPct": -18.14,
-        "sharpeRatio": 0.27,
-        "winRatePct": 32.6
+        "cagrPct": 36.34,
+        "maxDrawdownPct": -11.64,
+        "sharpeRatio": 1.56,
+        "winRatePct": 45.07
       }
     },
     {
@@ -104,6 +129,81 @@
       }
     },
     {
+      "runId": "bt_sw_w_7400d03b03",
+      "file": "bt_sw_w_7400d03b03.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 19.91,
+        "maxDrawdownPct": -10.84,
+        "sharpeRatio": 0.8,
+        "winRatePct": 39.05
+      }
+    },
+    {
+      "runId": "bt_sw_m_c12ebf517f",
+      "file": "bt_sw_m_c12ebf517f.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 36.11,
+        "maxDrawdownPct": -14.27,
+        "sharpeRatio": 1.46,
+        "winRatePct": 44.44
+      }
+    },
+    {
+      "runId": "bt_sw_m_7a9e7c5de9",
+      "file": "bt_sw_m_7a9e7c5de9.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 36.11,
+        "maxDrawdownPct": -14.27,
+        "sharpeRatio": 1.46,
+        "winRatePct": 44.44
+      }
+    },
+    {
       "runId": "bt_sw_w_7d1e6a4284",
       "file": "bt_sw_w_7d1e6a4284.json",
       "status": "COMPLETED",
@@ -129,12 +229,112 @@
       }
     },
     {
-      "runId": "bt_sw_w_441f422ad4",
-      "file": "bt_sw_w_441f422ad4.json",
+      "runId": "bt_sw_w_e06a0b0c09",
+      "file": "bt_sw_w_e06a0b0c09.json",
       "status": "COMPLETED",
       "config": {
         "strategy": "MITS V1.0 Composite Momentum",
         "profile": "swing",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 1.16,
+        "maxDrawdownPct": -12.05,
+        "sharpeRatio": -0.2,
+        "winRatePct": 33.98
+      }
+    },
+    {
+      "runId": "bt_sw_m_e743255982",
+      "file": "bt_sw_m_e743255982.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 20.54,
+        "maxDrawdownPct": -11.24,
+        "sharpeRatio": 0.91,
+        "winRatePct": 38.2
+      }
+    },
+    {
+      "runId": "bt_sw_m_bb5940264a",
+      "file": "bt_sw_m_bb5940264a.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "swing",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 20.54,
+        "maxDrawdownPct": -11.24,
+        "sharpeRatio": 0.91,
+        "winRatePct": 38.2
+      }
+    },
+    {
+      "runId": "bt_pos_w_ff1ccf4777",
+      "file": "bt_pos_w_ff1ccf4777.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "20 Equal-Weighted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 9.61,
+        "maxDrawdownPct": -18.14,
+        "sharpeRatio": 0.27,
+        "winRatePct": 32.6
+      }
+    },
+    {
+      "runId": "bt_pos_w_73de37e24d",
+      "file": "bt_pos_w_73de37e24d.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
         "portfolioSize": "20 Equal-Weighted Stocks",
         "rebalance": "Weekly (Friday EOD)",
         "benchmark": "NIFTY 50 TRI",
@@ -147,10 +347,260 @@
         "riskFreeRateAnnualPct": 6.0
       },
       "summary": {
-        "cagrPct": 5.41,
-        "maxDrawdownPct": -13.26,
-        "sharpeRatio": 0.06,
-        "winRatePct": 37.04
+        "cagrPct": 9.61,
+        "maxDrawdownPct": -18.14,
+        "sharpeRatio": 0.27,
+        "winRatePct": 32.6
+      }
+    },
+    {
+      "runId": "bt_pos_m_1d43b50d13",
+      "file": "bt_pos_m_1d43b50d13.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "20 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 17.11,
+        "maxDrawdownPct": -14.93,
+        "sharpeRatio": 0.65,
+        "winRatePct": 36.67
+      }
+    },
+    {
+      "runId": "bt_pos_m_c857bf495c",
+      "file": "bt_pos_m_c857bf495c.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "20 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 17.11,
+        "maxDrawdownPct": -14.93,
+        "sharpeRatio": 0.65,
+        "winRatePct": 36.67
+      }
+    },
+    {
+      "runId": "bt_pos_w_dadea38942",
+      "file": "bt_pos_w_dadea38942.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 17.27,
+        "maxDrawdownPct": -17.25,
+        "sharpeRatio": 0.6,
+        "winRatePct": 38.36
+      }
+    },
+    {
+      "runId": "bt_pos_w_5f68e2e57a",
+      "file": "bt_pos_w_5f68e2e57a.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 17.27,
+        "maxDrawdownPct": -17.25,
+        "sharpeRatio": 0.6,
+        "winRatePct": 38.36
+      }
+    },
+    {
+      "runId": "bt_pos_m_215bf1e05f",
+      "file": "bt_pos_m_215bf1e05f.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 26.51,
+        "maxDrawdownPct": -15.89,
+        "sharpeRatio": 1.05,
+        "winRatePct": 33.33
+      }
+    },
+    {
+      "runId": "bt_pos_m_153e7a3728",
+      "file": "bt_pos_m_153e7a3728.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "15 Equal-Weighted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 26.51,
+        "maxDrawdownPct": -15.89,
+        "sharpeRatio": 1.05,
+        "winRatePct": 33.33
+      }
+    },
+    {
+      "runId": "bt_pos_w_62c16a84c5",
+      "file": "bt_pos_w_62c16a84c5.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 3.47,
+        "maxDrawdownPct": -16.8,
+        "sharpeRatio": -0.04,
+        "winRatePct": 30.91
+      }
+    },
+    {
+      "runId": "bt_pos_w_ee488bb755",
+      "file": "bt_pos_w_ee488bb755.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Weekly (Friday EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 3.47,
+        "maxDrawdownPct": -16.8,
+        "sharpeRatio": -0.04,
+        "winRatePct": 30.91
+      }
+    },
+    {
+      "runId": "bt_pos_m_06da38663c",
+      "file": "bt_pos_m_06da38663c.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 500 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 13.24,
+        "maxDrawdownPct": -13.43,
+        "sharpeRatio": 0.49,
+        "winRatePct": 35.14
+      }
+    },
+    {
+      "runId": "bt_pos_m_855c70cc1f",
+      "file": "bt_pos_m_855c70cc1f.json",
+      "status": "COMPLETED",
+      "config": {
+        "strategy": "MITS V1.0 Composite Momentum",
+        "profile": "positional",
+        "portfolioSize": "25 Volatility-Adjusted Stocks",
+        "rebalance": "Monthly (Month-End EOD)",
+        "benchmark": "NIFTY 50 TRI",
+        "costBps": 15.0,
+        "requestedStartDate": null,
+        "requestedEndDate": null,
+        "effectiveStartDate": "2026-05-07",
+        "effectiveEndDate": "2026-12-03",
+        "initialCapitalRs": 10000000.0,
+        "riskFreeRateAnnualPct": 6.0
+      },
+      "summary": {
+        "cagrPct": 13.24,
+        "maxDrawdownPct": -13.43,
+        "sharpeRatio": 0.49,
+        "winRatePct": 35.14
       }
     }
   ]

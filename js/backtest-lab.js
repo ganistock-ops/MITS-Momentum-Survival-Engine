@@ -22,15 +22,21 @@
   };
 
   var btState = {
-    execStatus: 'Ready', // Ready | Validating Historical Data | Running Backtest | Completed | Failed | Insufficient Historical Data
+    execStatus: 'Ready', // Ready | Validating Historical Data | Loading Preset | Running Backtest | Completed | Configuration Pending | Failed | Insufficient Historical Data
     errorMessage: '',
+    infoMessage: '',
+    resultSource: '',
     activeTab: 'performance', // performance | trades | holdings | monthly | quality
     runsIndex: null,
+    presetCache: {},
     activeResult: null,
-    lastCompletedResult: null,
     initialized: false,
     abortCtrl: null
   };
+
+  function isLocalEnvironment() {
+    return /^(localhost|127\.0\.0\.1)$/i.test(global.location.hostname || '');
+  }
 
   function cloneDefaults() {
     return Object.assign({}, DEFAULT_CONFIG);
@@ -74,36 +80,57 @@
   }
 
   function kpiBox(label, valueHtml, subtext, tone) {
-    var col = tone === 'pos' ? 'var(--mits-emerald)' : tone === 'neg' ? 'var(--mits-red)' : 'var(--mits-text-primary)';
+    var col = tone === 'pos' ? 'var(--mits-emerald)' : tone === 'neg' ? 'var(--mits-red)' : (tone === 'warn' ? '#fde68a' : 'var(--mits-text-primary)');
     return (
       '<div class="mits-ms-kpi-card">' +
         '<div class="mits-ms-kpi-label">' + NS.UI.escapeHtml(label) + '</div>' +
-        '<div class="mits-ms-kpi-value" style="font-size:21px;color:' + col + ';">' + valueHtml + '</div>' +
+        '<div class="mits-ms-kpi-value" style="font-size:20px;color:' + col + ';">' + valueHtml + '</div>' +
         '<div class="mits-ms-kpi-sub">' + NS.UI.escapeHtml(subtext) + '</div>' +
       '</div>'
     );
   }
 
+  function parseCostBps(rawCost) {
+    var s = String(rawCost === undefined || rawCost === null ? '' : rawCost).trim();
+    if (s === '') return NaN;
+    return Number(s);
+  }
+
+  function configsMatch(cfg, resCfg, opts) {
+    if (!cfg || !resCfg) return false;
+    var reqCost = parseCostBps(cfg.costBps);
+    if (isNaN(reqCost)) return false;
+    var resCost = Number(resCfg.costBps);
+    var ignoreEmptyDates = Boolean(opts && opts.ignoreEmptyDates);
+    var cfgStart = String(cfg.startDate || '').trim();
+    var cfgEnd = String(cfg.endDate || '').trim();
+    var resStart = String(resCfg.effectiveStartDate || '').trim();
+    var resEnd = String(resCfg.effectiveEndDate || '').trim();
+    var startMatch = (ignoreEmptyDates && !cfgStart) ? true : (!cfgStart || cfgStart === resStart);
+    var endMatch = (ignoreEmptyDates && !cfgEnd) ? true : (!cfgEnd || cfgEnd === resEnd);
+    return String(cfg.strategy) === String(resCfg.strategy) &&
+           String(cfg.profile || '').toLowerCase() === String(resCfg.profile || '').toLowerCase() &&
+           String(cfg.portfolioSize) === String(resCfg.portfolioSize) &&
+           String(cfg.rebalance) === String(resCfg.rebalance) &&
+           String(cfg.benchmark) === String(resCfg.benchmark) &&
+           Math.abs(resCost - reqCost) < 1e-6 &&
+           startMatch &&
+           endMatch;
+  }
+
   function findMatchingPresetRun(cfg) {
     if (!btState.runsIndex || !btState.runsIndex.runs) return null;
-    var reqCost = Number(cfg.costBps || 15);
     return btState.runsIndex.runs.find(function (run) {
-      var rc = run.config || {};
-      var dateMatch = (!cfg.startDate || cfg.startDate === rc.effectiveStartDate) &&
-                      (!cfg.endDate || cfg.endDate === rc.effectiveEndDate);
-      return rc.strategy === cfg.strategy &&
-             rc.profile === cfg.profile &&
-             rc.portfolioSize === cfg.portfolioSize &&
-             rc.rebalance === cfg.rebalance &&
-             rc.benchmark === cfg.benchmark &&
-             Math.abs(Number(rc.costBps) - reqCost) < 1e-6 &&
-             dateMatch;
+      return configsMatch(cfg, run.config || {});
     }) || null;
   }
 
   function loadInitialBacktest(viewport, cfg) {
     btState.initialized = true;
     btState.execStatus = 'Validating Historical Data';
+    btState.activeResult = null;
+    btState.errorMessage = '';
+    btState.infoMessage = '';
     renderPage(viewport, cfg);
 
     Promise.all([
@@ -112,30 +139,103 @@
     ]).then(function (pair) {
       btState.runsIndex = pair[0];
       var latest = pair[1];
-      if (latest && latest.status === 'COMPLETED') {
-        btState.activeResult = latest;
-        btState.lastCompletedResult = latest;
-        btState.execStatus = 'Completed';
-        if (latest.config) {
-          cfg.startDate = cfg.startDate || latest.config.effectiveStartDate || '';
-          cfg.endDate = cfg.endDate || latest.config.effectiveEndDate || '';
+      if (latest && latest.status === 'COMPLETED' && latest.config) {
+        btState.presetCache[latest.runId] = latest;
+        if (!cfg.startDate) cfg.startDate = latest.config.effectiveStartDate || '';
+        if (!cfg.endDate) cfg.endDate = latest.config.effectiveEndDate || '';
+        if (configsMatch(cfg, latest.config)) {
+          btState.activeResult = latest;
+          btState.execStatus = 'Completed';
+          btState.resultSource = isLocalEnvironment()
+            ? 'Precomputed Python Default Snapshot (15 bps)'
+            : 'Precomputed Python Preset (GitHub Pages)';
+        } else {
+          var match = findMatchingPresetRun(cfg);
+          if (match && !isLocalEnvironment()) {
+            loadPresetRun(viewport, cfg, match);
+            return;
+          }
+          btState.activeResult = null;
+          btState.execStatus = 'Configuration Pending';
         }
       } else {
-        btState.execStatus = 'Ready';
+        btState.activeResult = null;
+        btState.execStatus = 'Configuration Pending';
       }
       renderPage(viewport, cfg);
     });
   }
 
-  function runBacktest(viewport, cfg) {
-    if (btState.execStatus === 'Running Backtest' || btState.execStatus === 'Validating Historical Data') {
-      return; // Prevent duplicate simultaneous executions
+  function loadPresetRun(viewport, cfg, presetMeta) {
+    if (!presetMeta) return;
+    if (btState.abortCtrl) {
+      try { btState.abortCtrl.abort(); } catch (e) { /* ignore */ }
     }
-    btState.errorMessage = '';
-    btState.execStatus = 'Validating Historical Data';
+    var runId = presetMeta.runId;
+    if (btState.presetCache[runId] && configsMatch(cfg, btState.presetCache[runId].config)) {
+      btState.activeResult = btState.presetCache[runId];
+      btState.execStatus = 'Completed';
+      btState.errorMessage = '';
+      btState.infoMessage = '';
+      btState.resultSource = 'Precomputed Python Preset (GitHub Pages)';
+      renderPage(viewport, cfg);
+      return;
+    }
+
     var ctrl = typeof global.AbortController === 'function' ? new global.AbortController() : null;
     btState.abortCtrl = ctrl;
+    btState.activeResult = null;
+    btState.errorMessage = '';
+    btState.infoMessage = '';
+    btState.execStatus = 'Loading Preset';
     renderPage(viewport, cfg);
+
+    fetchJsonNoCache('./assets/backtests/' + presetMeta.file, ctrl ? ctrl.signal : undefined)
+      .then(function (res) {
+        btState.abortCtrl = null;
+        if (res && res.status === 'COMPLETED' && res.config && configsMatch(cfg, res.config)) {
+          btState.presetCache[res.runId] = res;
+          btState.activeResult = res;
+          btState.execStatus = 'Completed';
+          btState.resultSource = 'Precomputed Python Preset (GitHub Pages)';
+          cfg.startDate = res.config.effectiveStartDate || cfg.startDate;
+          cfg.endDate = res.config.effectiveEndDate || cfg.endDate;
+        } else {
+          btState.activeResult = null;
+          btState.execStatus = 'Configuration Pending';
+          btState.errorMessage = 'Loaded preset metadata did not match the selected configuration.';
+        }
+        renderPage(viewport, cfg);
+      })
+      .catch(function (err) {
+        btState.abortCtrl = null;
+        if (err && err.name === 'AbortError') return;
+        btState.activeResult = null;
+        btState.execStatus = 'Failed';
+        btState.errorMessage = (err && err.message) ? err.message : 'Unable to load preset backtest JSON.';
+        renderPage(viewport, cfg);
+      });
+  }
+
+  function runBacktest(viewport, cfg) {
+    if (btState.execStatus === 'Running Backtest' || btState.execStatus === 'Validating Historical Data' || btState.execStatus === 'Loading Preset') {
+      return; // Prevent duplicate simultaneous executions
+    }
+
+    var parsedCost = parseCostBps(cfg.costBps);
+    if (isNaN(parsedCost) || parsedCost < 0 || parsedCost > 100) {
+      btState.activeResult = null;
+      btState.execStatus = 'Failed';
+      btState.infoMessage = '';
+      btState.errorMessage = 'Transaction Cost & Slippage must be a valid number between 0 and 100 bps.';
+      renderPage(viewport, cfg);
+      return;
+    }
+
+    btState.errorMessage = '';
+    btState.infoMessage = '';
+    btState.resultSource = '';
+    btState.activeResult = null; // Clear old metrics immediately while running or checking availability
 
     var payload = {
       strategy: cfg.strategy,
@@ -143,75 +243,70 @@
       portfolioSize: cfg.portfolioSize,
       rebalance: cfg.rebalance,
       benchmark: cfg.benchmark,
-      costBps: Number(cfg.costBps || 15),
+      costBps: parsedCost,
       startDate: cfg.startDate || null,
       endDate: cfg.endDate || null
     };
 
+    if (!isLocalEnvironment()) {
+      var match = findMatchingPresetRun(cfg);
+      if (match) {
+        loadPresetRun(viewport, cfg, match);
+      } else {
+        btState.execStatus = 'Configuration Pending';
+        btState.infoMessage =
+          'Configuration Pending: No precomputed GitHub Pages preset exists for ' +
+          parsedCost + ' bps / date window ' + (cfg.startDate || 'auto') + ' to ' + (cfg.endDate || 'auto') +
+          '. All 24 dropdown combinations are precomputed at 15 bps for the full historical range; run locally via start_dashboard.bat (scripts/serve_dashboard.py) for custom transaction costs or date ranges.';
+        renderPage(viewport, cfg);
+      }
+      return;
+    }
+
+    var ctrl = typeof global.AbortController === 'function' ? new global.AbortController() : null;
+    btState.abortCtrl = ctrl;
     btState.execStatus = 'Running Backtest';
     renderPage(viewport, cfg);
 
-    var isLocalServer = /^(localhost|127\.0\.0\.1)$/i.test(global.location.hostname || '');
-
-    var attemptPromise;
-    if (isLocalServer) {
-      attemptPromise = global.fetch('./api/backtest/run', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-        signal: ctrl ? ctrl.signal : undefined
-      }).then(function (resp) {
-        return resp.json().then(function (data) {
-          if (!resp.ok && data && data.error) return data;
-          return data;
-        });
-      }).catch(function (err) {
-        if (err && err.name === 'AbortError') throw err;
-        // Fallback to matching preset if local server does not handle POST
-        var match = findMatchingPresetRun(cfg);
-        if (match) return fetchJsonNoCache('./assets/backtests/' + match.file, ctrl ? ctrl.signal : undefined);
-        throw err;
+    global.fetch('./api/backtest/run', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal: ctrl ? ctrl.signal : undefined
+    }).then(function (resp) {
+      return resp.json().then(function (data) {
+        if (!resp.ok && data && data.error) return data;
+        return data;
       });
-    } else {
-      var match = findMatchingPresetRun(cfg);
-      if (match) {
-        attemptPromise = fetchJsonNoCache('./assets/backtests/' + match.file, ctrl ? ctrl.signal : undefined);
-      } else {
-        attemptPromise = Promise.resolve({
-          status: 'FAILED',
-          error:
-            'Custom arbitrary parameters (such as custom date ranges or non-preset transaction costs) require executing the Python Backtest Engine locally via `python scripts/serve_dashboard.py` or `python scripts/run_backtest.py`. Static GitHub Pages hosts pre-computed Python preset runs (15 bps full historical range); previous completed results are preserved.'
-        });
-      }
-    }
-
-    attemptPromise.then(function (res) {
+    }).then(function (res) {
       btState.abortCtrl = null;
       if (!res || res.status === 'FAILED' || res.status === 'INSUFFICIENT_HISTORICAL_DATA') {
-        btState.execStatus = res && res.status === 'INSUFFICIENT_HISTORICAL_DATA' ? 'Insufficient Historical Data' : 'Failed';
+        btState.activeResult = null;
+        btState.execStatus = (res && res.status === 'INSUFFICIENT_HISTORICAL_DATA') ? 'Insufficient Historical Data' : 'Failed';
         btState.errorMessage = (res && res.error) ? res.error : 'Backtest execution failed.';
-        // Preserve previous completed results on failure (Step 11)
-        if (btState.lastCompletedResult) btState.activeResult = btState.lastCompletedResult;
-      } else if (res.status === 'COMPLETED') {
+      } else if (res.status === 'COMPLETED' && res.config && configsMatch(payload, res.config, { ignoreEmptyDates: true })) {
         btState.execStatus = 'Completed';
         btState.errorMessage = '';
+        btState.infoMessage = '';
         btState.activeResult = res;
-        btState.lastCompletedResult = res;
-        if (res.config) {
-          cfg.startDate = res.config.effectiveStartDate || cfg.startDate;
-          cfg.endDate = res.config.effectiveEndDate || cfg.endDate;
-        }
+        btState.resultSource = 'Live Local Python Engine (POST /api/backtest/run)';
+        cfg.startDate = res.config.effectiveStartDate || cfg.startDate;
+        cfg.endDate = res.config.effectiveEndDate || cfg.endDate;
+      } else {
+        btState.activeResult = null;
+        btState.execStatus = 'Failed';
+        btState.errorMessage = 'Returned backtest configuration did not match the submitted parameters.';
       }
       renderPage(viewport, cfg);
     }).catch(function (err) {
       btState.abortCtrl = null;
+      btState.activeResult = null;
       if (err && err.name === 'AbortError') {
-        btState.execStatus = btState.lastCompletedResult ? 'Completed' : 'Ready';
-        btState.errorMessage = 'Backtest run cancelled by user.';
+        btState.execStatus = 'Configuration Pending';
+        btState.infoMessage = 'Backtest execution cancelled by user. Click Run Backtest to execute the selected configuration.';
       } else {
         btState.execStatus = 'Failed';
-        btState.errorMessage = (err && err.message) ? err.message : 'Backtest request failed.';
-        if (btState.lastCompletedResult) btState.activeResult = btState.lastCompletedResult;
+        btState.errorMessage = (err && err.message) ? err.message : 'Backtest request failed. Ensure scripts/serve_dashboard.py is running locally.';
       }
       renderPage(viewport, cfg);
     });
@@ -497,17 +592,29 @@
       return;
     }
 
-    var res = btState.activeResult;
+    var localMode = isLocalEnvironment();
+    var res = (btState.activeResult && btState.activeResult.config && configsMatch(cfg, btState.activeResult.config))
+      ? btState.activeResult
+      : null;
+    if (btState.activeResult && !res) {
+      // Defensive guard: never display an old result under a mismatched configuration
+      btState.activeResult = null;
+      if (btState.execStatus === 'Completed') {
+        btState.execStatus = 'Configuration Pending';
+      }
+    }
+
     var m = res && res.metrics ? res.metrics : null;
     var dq = res && res.dataQuality ? res.dataQuality : {};
     var bInfo = dq.benchmarkInfo || {};
-    var isRunning = btState.execStatus === 'Running Backtest' || btState.execStatus === 'Validating Historical Data';
+    var isRunning = btState.execStatus === 'Running Backtest' || btState.execStatus === 'Validating Historical Data' || btState.execStatus === 'Loading Preset';
+    var isPending = btState.execStatus === 'Configuration Pending';
 
     var statusCls = btState.execStatus === 'Completed' ? 'mits-ms-badge-elite'
       : (btState.execStatus === 'Failed' || btState.execStatus === 'Insufficient Historical Data' ? 'mits-ms-badge-weak'
-      : (isRunning ? 'mits-ms-badge-emerging' : 'mits-ms-badge-strong'));
+      : ((isRunning || isPending) ? 'mits-ms-badge-emerging' : 'mits-ms-badge-strong'));
 
-    var benchLabel = bInfo.actualSymbolUsed
+    var benchLabel = (res && bInfo.actualSymbolUsed)
       ? (bInfo.actualSymbolUsed + (bInfo.isTri ? '' : ' (Price Index · Non-TRI Approximation)'))
       : cfg.benchmark;
 
@@ -517,6 +624,8 @@
     var warningHtml = '';
     if (btState.errorMessage) {
       warningHtml += '<div class="mits-ms-bt-err-box"><strong>' + UI.escapeHtml(btState.execStatus) + ':</strong> ' + UI.escapeHtml(btState.errorMessage) + '</div>';
+    } else if (btState.infoMessage) {
+      warningHtml += '<div class="mits-ms-bt-pending-box">' + UI.escapeHtml(btState.infoMessage) + '</div>';
     }
     if (res && dq.warnings && dq.warnings.length) {
       warningHtml +=
@@ -525,10 +634,44 @@
         '</div>';
     }
 
+    var modeLabel = localMode ? 'Local Dynamic Python Mode' : 'GitHub Pages Static Preset Mode';
+    var activeCfgBarHtml = '';
+    if (res && res.config) {
+      var rc = res.config;
+      activeCfgBarHtml =
+        '<div class="mits-ms-bt-active-cfg" id="mits-ms-bt-active-cfg">' +
+          '<strong>Result Linked To:</strong>' +
+          '<span class="mits-ms-bt-cfg-pill">' + UI.escapeHtml(rc.profile.toUpperCase()) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill">' + UI.escapeHtml(rc.portfolioSize) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill">' + UI.escapeHtml(rc.rebalance) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill">' + UI.escapeHtml((bInfo.actualSymbolUsed || rc.benchmark)) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill mits-ms-num">' + UI.escapeHtml(rc.costBps) + ' bps</span>' +
+          '<span class="mits-ms-bt-cfg-pill mits-ms-num">' + UI.escapeHtml(rc.effectiveStartDate + ' to ' + rc.effectiveEndDate) + '</span>' +
+          (btState.resultSource ? '<span class="mits-ms-muted" style="margin-left:auto;font-size:11px;">Source: ' + UI.escapeHtml(btState.resultSource) + '</span>' : '') +
+        '</div>';
+    } else {
+      activeCfgBarHtml =
+        '<div class="mits-ms-bt-active-cfg" id="mits-ms-bt-active-cfg">' +
+          '<strong>Selected Target:</strong>' +
+          '<span class="mits-ms-bt-cfg-pill is-pending">' + UI.escapeHtml(String(cfg.profile || '').toUpperCase()) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill is-pending">' + UI.escapeHtml(cfg.portfolioSize) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill is-pending">' + UI.escapeHtml(cfg.rebalance) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill is-pending">' + UI.escapeHtml(cfg.benchmark) + '</span>' +
+          '<span class="mits-ms-bt-cfg-pill is-pending mits-ms-num">' + UI.escapeHtml(cfg.costBps === '' ? '?' : cfg.costBps) + ' bps</span>' +
+          '<span class="mits-ms-muted" style="margin-left:auto;font-size:11px;">' + UI.escapeHtml(isRunning ? 'Executing selected configuration...' : 'Configuration Pending — no stale result shown') + '</span>' +
+        '</div>';
+    }
+
+    var emptyMetricText = isRunning ? (btState.execStatus === 'Loading Preset' ? 'Loading...' : 'Running...') : (isPending ? 'Config Pending' : 'Unavailable');
+    var emptySubText = isRunning
+      ? 'Calculating in Python engine'
+      : (localMode ? 'Click Run Backtest to compute' : 'Unavailable for custom params on static host');
+    var emptyTone = isPending ? 'warn' : 'neutral';
+
     viewport.innerHTML =
       '<div class="mits-ms-page">' +
         '<div class="mits-ms-bt-status-bar">' +
-          '<div><strong>MITS V1.0 Historical EOD Backtest Engine</strong> &middot; <span class="mits-ms-muted">Causal Signal (t) &rarr; Next-Session Open Execution (t+1)</span></div>' +
+          '<div><strong>MITS V1.0 Historical EOD Backtest Engine</strong> &middot; <span class="mits-ms-muted">' + UI.escapeHtml(modeLabel) + '</span></div>' +
           '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
             '<span class="mits-ms-badge ' + statusCls + '" id="mits-ms-bt-exec-badge">' + UI.escapeHtml(btState.execStatus) + '</span>' +
             (res ? '<span class="mits-ms-muted mits-ms-num" style="font-size:11px;">Run: ' + UI.escapeHtml(res.runId) + '</span>' : '') +
@@ -594,15 +737,17 @@
           '</div>' +
 
           '<div style="display:flex;flex-direction:column;gap:18px;min-width:0;">' +
+            activeCfgBarHtml +
+
             '<div class="mits-ms-bt-kpi-4">' +
-              kpiBox('CAGR', m ? fmtSigned(m.cagrPct, 2, '%') : 'Unavailable', m ? ('Bench: ' + (m.benchmarkCagrPct != null ? m.benchmarkCagrPct.toFixed(2) + '%' : 'N/A') + ' · ' + m.calendarDays + 'd') : 'Run backtest', m && m.cagrPct >= 0 ? 'pos' : (m ? 'neg' : 'neutral')) +
-              kpiBox('Maximum Drawdown', m ? fmtNum(m.maxDrawdownPct, 2, '%') : 'Unavailable', m ? ('Avg DD: ' + m.averageDrawdownPct + '% · Recov: ' + m.recoveryPeriodSessions + 'd') : 'Run backtest', m ? 'neg' : 'neutral') +
-              kpiBox('Sharpe Ratio', m ? fmtNum(m.sharpeRatio, 2, '') : 'Unavailable', m ? ('Vol: ' + m.annualizedVolatilityPct + '% · Rf ' + m.riskFreeRateAnnualPct + '%') : 'Run backtest', m && m.sharpeRatio >= 1 ? 'pos' : 'neutral') +
-              kpiBox('Win Rate', m ? fmtNum(m.winRatePct, 2, '%') : 'Unavailable', m ? (m.winningClosedTrades + 'W / ' + m.losingClosedTrades + 'L (' + m.totalClosedTrades + ' closed)') : 'Run backtest', m && m.winRatePct >= 50 ? 'pos' : 'neutral') +
+              kpiBox('CAGR', m ? fmtSigned(m.cagrPct, 2, '%') : emptyMetricText, m ? ('Bench: ' + (m.benchmarkCagrPct != null ? m.benchmarkCagrPct.toFixed(2) + '%' : 'N/A') + ' · ' + m.calendarDays + 'd') : emptySubText, m ? (m.cagrPct >= 0 ? 'pos' : 'neg') : emptyTone) +
+              kpiBox('Maximum Drawdown', m ? fmtNum(m.maxDrawdownPct, 2, '%') : emptyMetricText, m ? ('Avg DD: ' + m.averageDrawdownPct + '% · Recov: ' + m.recoveryPeriodSessions + 'd') : emptySubText, m ? 'neg' : emptyTone) +
+              kpiBox('Sharpe Ratio', m ? fmtNum(m.sharpeRatio, 2, '') : emptyMetricText, m ? ('Vol: ' + m.annualizedVolatilityPct + '% · Rf ' + m.riskFreeRateAnnualPct + '%') : emptySubText, m ? (m.sharpeRatio >= 1 ? 'pos' : 'neutral') : emptyTone) +
+              kpiBox('Win Rate', m ? fmtNum(m.winRatePct, 2, '%') : emptyMetricText, m ? (m.winningClosedTrades + 'W / ' + m.losingClosedTrades + 'L (' + m.totalClosedTrades + ' closed)') : emptySubText, m ? (m.winRatePct >= 50 ? 'pos' : 'neutral') : emptyTone) +
             '</div>' +
 
             '<div class="mits-ms-card">' +
-              '<div class="mits-ms-card-header"><div class="mits-ms-card-title-group"><div class="mits-ms-card-title">Portfolio Equity Curve vs ' + UI.escapeHtml(benchLabel) + '</div><div class="mits-ms-card-subtitle">' + (res ? ('Normalized to 100.0 &middot; ' + UI.escapeHtml(res.config.effectiveStartDate) + ' to ' + UI.escapeHtml(res.config.effectiveEndDate)) : 'Awaiting backtest execution') + '</div></div></div>' +
+              '<div class="mits-ms-card-header"><div class="mits-ms-card-title-group"><div class="mits-ms-card-title">Portfolio Equity Curve vs ' + UI.escapeHtml(benchLabel) + '</div><div class="mits-ms-card-subtitle">' + (res ? ('Normalized to 100.0 &middot; ' + UI.escapeHtml(res.config.effectiveStartDate) + ' to ' + UI.escapeHtml(res.config.effectiveEndDate)) : (isRunning ? 'Computing historical EOD equity curve...' : 'Configuration Pending')) + '</div></div></div>' +
               '<div class="mits-ms-card-body" id="mits-ms-bt-curve"></div>' +
             '</div>' +
 
@@ -625,7 +770,7 @@
                     return '<button type="button" class="mits-ms-bt-tab ' + (btState.activeTab === t[0] ? 'is-active' : '') + '" data-bt-tab="' + t[0] + '">' + UI.escapeHtml(t[1]) + '</button>';
                   }).join('') +
                 '</div>' +
-                (res ? renderDetailsTab(res) : UI.emptyStateHtml('No Backtest Result Loaded', 'Click Run Backtest to evaluate the MITS V1.0 strategy over historical NSE EOD data.')) +
+                (res ? renderDetailsTab(res) : UI.emptyStateHtml(isRunning ? 'Backtest Calculation In Progress' : 'Configuration Pending', isRunning ? 'Executing the selected strategy configuration on historical NSE EOD data...' : (localMode ? 'Click Run Backtest to execute this configuration in the Local Python Backtest Engine.' : 'Select a supported 15 bps configuration or run locally via start_dashboard.bat for custom costs/dates.'))) +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -635,8 +780,10 @@
     if (res && res.equityCurve && res.equityCurve.length >= 2) {
       renderEquityAndDrawdownCharts(viewport.querySelector('#mits-ms-bt-curve'), viewport.querySelector('#mits-ms-bt-dd-curve'), res.equityCurve, benchLabel);
     } else {
-      viewport.querySelector('#mits-ms-bt-curve').innerHTML = UI.emptyStateHtml('Equity Curve Pending', 'Execute a valid backtest run to render the normalized portfolio vs benchmark curve.');
-      viewport.querySelector('#mits-ms-bt-dd-curve').innerHTML = UI.emptyStateHtml('Drawdown Curve Pending', 'Execute a valid backtest run to render peak-to-trough drawdown history.');
+      var curveTitle = isRunning ? 'Generating Equity Curve...' : 'Configuration Pending';
+      var curveMsg = isRunning ? 'Executing causal signal and portfolio simulation in Python.' : (localMode ? 'Click Run Backtest to compute equity and drawdown curves for this configuration.' : 'No precomputed chart is available for custom parameters on GitHub Pages.');
+      viewport.querySelector('#mits-ms-bt-curve').innerHTML = UI.emptyStateHtml(curveTitle, curveMsg);
+      viewport.querySelector('#mits-ms-bt-dd-curve').innerHTML = UI.emptyStateHtml(isRunning ? 'Generating Drawdown Curve...' : 'Configuration Pending', curveMsg);
     }
 
     function syncCfgInputs() {
@@ -645,15 +792,72 @@
       cfg.portfolioSize = viewport.querySelector('#mits-ms-bt-port').value;
       cfg.rebalance = viewport.querySelector('#mits-ms-bt-reb').value;
       cfg.benchmark = viewport.querySelector('#mits-ms-bt-bench').value;
-      cfg.costBps = viewport.querySelector('#mits-ms-bt-cost').value || '15';
+      cfg.costBps = viewport.querySelector('#mits-ms-bt-cost').value;
       cfg.startDate = viewport.querySelector('#mits-ms-bt-start').value;
       cfg.endDate = viewport.querySelector('#mits-ms-bt-end').value;
+    }
+
+    function handleConfigChange(restoreCostFocus) {
+      if (btState.execStatus === 'Loading Preset' && btState.abortCtrl) {
+        try { btState.abortCtrl.abort(); } catch (e) { /* ignore */ }
+      }
+      syncCfgInputs();
+      if (btState.activeResult && btState.activeResult.config && configsMatch(cfg, btState.activeResult.config)) {
+        return;
+      }
+      btState.activeResult = null;
+      btState.errorMessage = '';
+      btState.resultSource = '';
+
+      if (!localMode) {
+        var match = findMatchingPresetRun(cfg);
+        if (match) {
+          loadPresetRun(viewport, cfg, match);
+          return;
+        }
+        btState.execStatus = 'Configuration Pending';
+        btState.infoMessage =
+          'Configuration Pending: No precomputed GitHub Pages preset matches Transaction Cost ' +
+          (cfg.costBps === '' ? '(empty)' : cfg.costBps + ' bps') + ' / window ' +
+          (cfg.startDate || 'auto') + ' to ' + (cfg.endDate || 'auto') +
+          '. All 24 dropdown combinations are precomputed at 15 bps for the full historical range; run locally via start_dashboard.bat (scripts/serve_dashboard.py) for custom costs or dates.';
+      } else {
+        btState.execStatus = 'Configuration Pending';
+        btState.infoMessage = 'Configuration updated to ' + String(cfg.profile).toUpperCase() + ' · ' + cfg.portfolioSize + ' · ' + cfg.rebalance + ' · ' + (cfg.costBps || '0') + ' bps. Click Run Backtest to execute in the Local Python Engine.';
+      }
+      renderPage(viewport, cfg);
+      if (restoreCostFocus) {
+        var cEl = viewport.querySelector('#mits-ms-bt-cost');
+        if (cEl) {
+          cEl.focus();
+          try { cEl.setSelectionRange(cEl.value.length, cEl.value.length); } catch (e) { /* ignore number input restriction */ }
+        }
+      }
+    }
+
+    ['#mits-ms-bt-strat', '#mits-ms-bt-prof', '#mits-ms-bt-port', '#mits-ms-bt-reb', '#mits-ms-bt-bench', '#mits-ms-bt-start', '#mits-ms-bt-end'].forEach(function (sel) {
+      var el = viewport.querySelector(sel);
+      if (el) {
+        el.addEventListener('change', function () { handleConfigChange(false); });
+      }
+    });
+
+    var costEl = viewport.querySelector('#mits-ms-bt-cost');
+    if (costEl) {
+      costEl.addEventListener('input', function () { handleConfigChange(true); });
+      costEl.addEventListener('change', function () {
+        if (String(costEl.value).trim() === '') {
+          costEl.value = '15';
+        }
+        handleConfigChange(false);
+      });
     }
 
     var runBtn = viewport.querySelector('#mits-ms-bt-run');
     if (runBtn) {
       runBtn.addEventListener('click', function () {
         syncCfgInputs();
+        if (String(cfg.costBps).trim() === '') cfg.costBps = '15';
         runBacktest(viewport, cfg);
       });
     }
@@ -671,6 +875,9 @@
         var defs = cloneDefaults();
         Object.keys(defs).forEach(function (k) { cfg[k] = defs[k]; });
         btState.errorMessage = '';
+        btState.infoMessage = '';
+        btState.activeResult = null;
+        btState.resultSource = '';
         btState.initialized = false;
         renderPage(viewport, cfg);
       });
