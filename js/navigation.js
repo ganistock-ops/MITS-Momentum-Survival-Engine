@@ -15,7 +15,7 @@
     sectors: { title: 'Sector Momentum', kicker: 'Sector Leadership & Breadth' },
     weakening: { title: 'Momentum Weakening', kicker: 'Deterioration, Exhaustion & Breakdowns' },
     compare: { title: 'Stock Comparison', kicker: 'Side-by-Side EOD Intelligence' },
-    backtest: { title: 'Backtest Lab', kicker: 'Strategy Framework (Phase 1 UI)' },
+    backtest: { title: 'Backtest Lab', kicker: 'Historical EOD Backtesting Engine' },
     'deep-dive': { title: 'Stock Deep Dive', kicker: 'Institutional Equity Research' }
   };
 

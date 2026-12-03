@@ -1,0 +1,190 @@
+/* ==========================================================================
+   MITS 360° – BACKTEST LAB PHASE 2 (Scoped Under .mits-ms-root)
+   Responsive desktop (1440px), tablet (820px), and mobile (390px) styling.
+   ========================================================================== */
+
+.mits-ms-root .mits-ms-bt-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 11px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-border-default);
+  background: var(--mits-bg-surface);
+  font-size: 12.5px;
+}
+
+.mits-ms-root .mits-ms-bt-kpi-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mits-ms-root .mits-ms-bt-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mits-ms-root .mits-ms-bt-action-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mits-ms-root .mits-ms-bt-action-row .mits-ms-btn {
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.mits-ms-root .mits-ms-bt-dates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mits-ms-root .mits-ms-bt-warn-box {
+  padding: 11px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-amber-border);
+  background: var(--mits-amber-soft);
+  color: #fde68a;
+  font-size: 12px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mits-ms-root .mits-ms-bt-err-box {
+  padding: 11px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-red-border);
+  background: var(--mits-red-soft);
+  color: #fca5a5;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.mits-ms-root .mits-ms-bt-chart-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.mits-ms-root .mits-ms-bt-chart-wrap svg {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mits-ms-root .mits-ms-bt-legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 11.5px;
+  color: var(--mits-text-secondary);
+  margin-top: 8px;
+}
+
+.mits-ms-root .mits-ms-bt-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mits-ms-root .mits-ms-bt-swatch {
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.mits-ms-root .mits-ms-bt-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--mits-border-subtle);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.mits-ms-root .mits-ms-bt-tab {
+  background: var(--mits-bg-surface-2);
+  border: 1px solid var(--mits-border-subtle);
+  color: var(--mits-text-secondary);
+  border-radius: var(--mits-radius-sm);
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mits-ms-root .mits-ms-bt-tab.is-active {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: var(--mits-green-border);
+  color: var(--mits-emerald);
+}
+
+.mits-ms-root .mits-ms-bt-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--mits-border-subtle);
+  border-radius: var(--mits-radius-sm);
+}
+
+.mits-ms-root .mits-ms-bt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  min-width: 580px;
+}
+
+.mits-ms-root .mits-ms-bt-table th,
+.mits-ms-root .mits-ms-bt-table td {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--mits-border-subtle);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mits-ms-root .mits-ms-bt-table th {
+  background: var(--mits-bg-surface-2);
+  color: var(--mits-text-secondary);
+  font-weight: 600;
+  font-size: 11.5px;
+}
+
+.mits-ms-root .mits-ms-bt-kv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 1080px) {
+  .mits-ms-root .mits-ms-bt-kpi-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .mits-ms-root .mits-ms-bt-dates-grid,
+  .mits-ms-root .mits-ms-bt-kv-grid {
+    grid-template-columns: 1fr;
+  }
+  .mits-ms-root .mits-ms-bt-kpi-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .mits-ms-root .mits-ms-bt-kpi-4 {
+    grid-template-columns: 1fr;
+  }
+}
