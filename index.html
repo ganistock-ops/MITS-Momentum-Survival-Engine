@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="./css/price-structure.css" />
   <link rel="stylesheet" href="./css/stock-comparison.css" />
   <link rel="stylesheet" href="./css/backtest-lab.css" />
+  <link rel="stylesheet" href="./css/watchlist.css" />
 </head>
 <body style="margin:0;background:#080d17;">
   <div id="mits-ms-app" class="mits-ms-root">
@@ -88,6 +89,13 @@
                 <span>Backtest Lab</span>
               </span>
             </button>
+            <button type="button" class="mits-ms-nav-item" data-page="watchlist">
+              <span class="mits-ms-nav-left">
+                <svg class="mits-ms-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>Watchlist</span>
+              </span>
+              <span id="mits-ms-sb-watchlist-count" class="mits-ms-nav-count">0</span>
+            </button>
           </div>
         </nav>
 
@@ -149,6 +157,7 @@
   <script src="./js/price-structure-widget.js"></script>
   <script src="./js/stock-comparison.js"></script>
   <script src="./js/backtest-lab.js"></script>
+  <script src="./js/watchlist-alerts.js"></script>
   <script src="./js/app.js"></script>
 </body>
 </html>

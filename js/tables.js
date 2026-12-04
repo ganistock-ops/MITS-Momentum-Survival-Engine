@@ -137,7 +137,7 @@
       return;
     }
 
-    var theadHtml = cols.map(function (c) {
+    var theadHtml = '<th style="width:40px;text-align:center;" title="Watchlist">&#9733;</th>' + cols.map(function (c) {
       var isSorted = state.sortKey === c.key;
       var arrow = isSorted ? (state.sortDir === 'asc' ? ' &#9650;' : ' &#9660;') : '';
       return '<th class="is-sortable ' + (isSorted ? 'is-sorted ' : '') + (c.align === 'right' ? 'mits-ms-th-right' : '') + '" data-sort="' + c.key + '">' +
@@ -146,8 +146,12 @@
     }).join('');
 
     var tbodyHtml = pageRows.map(function (r) {
+      var starHtml = NS.WatchlistAlerts
+        ? NS.WatchlistAlerts.starButtonHtml(r.symbol, { companyName: r.companyName })
+        : '';
       return (
         '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
+          '<td style="text-align:center;">' + starHtml + '</td>' +
           '<td class="mits-ms-num" style="font-weight:700;">#' + r.rank + '</td>' +
           '<td>' +
             '<button type="button" class="mits-ms-stock-link" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
@@ -213,6 +217,9 @@
     }
     if (nextBtn && currentPage < totalPages && callbacks.onPageChange) {
       nextBtn.addEventListener('click', function () { callbacks.onPageChange(currentPage + 1); });
+    }
+    if (NS.WatchlistAlerts && typeof NS.WatchlistAlerts.wireStarButtons === 'function') {
+      NS.WatchlistAlerts.wireStarButtons(container);
     }
   }
 

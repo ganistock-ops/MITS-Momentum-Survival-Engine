@@ -16,6 +16,7 @@
     weakening: { title: 'Momentum Weakening', kicker: 'Deterioration, Exhaustion & Breakdowns' },
     compare: { title: 'Stock Comparison', kicker: 'Side-by-Side EOD Intelligence' },
     backtest: { title: 'Backtest Lab', kicker: 'Historical EOD Backtesting Engine' },
+    watchlist: { title: 'Watchlist & EOD Score Alerts', kicker: 'Browser-Local Watchlist - NSE EOD Alerts' },
     'deep-dive': { title: 'Stock Deep Dive', kicker: 'Institutional Equity Research' }
   };
 

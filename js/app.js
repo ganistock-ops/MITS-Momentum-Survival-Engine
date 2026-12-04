@@ -87,6 +87,9 @@
     root.querySelector('#mits-ms-page-kicker').textContent = pageMeta.kicker;
     root.querySelector('#mits-ms-page-title').textContent = pageMeta.title;
     NS.Navigation.syncSidebarHighlight(root, appState.activePage);
+    if (NS.WatchlistAlerts && typeof NS.WatchlistAlerts.syncSidebarBadge === 'function') {
+      NS.WatchlistAlerts.syncSidebarBadge(root);
+    }
 
     // Update Profile Switcher UI
     root.querySelectorAll('.mits-ms-profile-btn').forEach(function (btn) {
@@ -142,6 +145,11 @@
   function eodBadge(meta) {
     var dt = meta && meta.eodDate ? meta.eodDate : 'EOD';
     return '<span class="mits-ms-badge mits-ms-badge-elite">NSE EOD ' + NS.UI.escapeHtml(dt) + '</span>';
+  }
+
+  function wlStarBtn(symbol, companyName, hero) {
+    if (!NS.WatchlistAlerts || typeof NS.WatchlistAlerts.starButtonHtml !== 'function') return '';
+    return NS.WatchlistAlerts.starButtonHtml(symbol, { companyName: companyName || '', hero: Boolean(hero), showLabel: Boolean(hero) });
   }
 
   function renderOverviewPage(viewport) {
@@ -215,7 +223,7 @@
             leadersTop.map(function (r) {
               return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
                 '<td class="mits-ms-num"><strong>#' + r.rank + '</strong></td>' +
-                '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.sector) + '</div></td>' +
+                '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.sector) + '</div></div></div></td>' +
                 '<td>' + UI.scoreCellHtml(r.momentumScore) + '</td>' +
                 '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.returns['1M']) + '</td>' +
                 '<td class="mits-ms-td-right mits-ms-num">' + r.relativeStrength.toFixed(1) + '</td>' +
@@ -233,7 +241,7 @@
             '<div class="mits-ms-table-wrap"><table class="mits-ms-table"><thead><tr><th>Symbol</th><th class="mits-ms-th-right">Rank</th><th class="mits-ms-th-right">Gain</th><th class="mits-ms-th-right">Score &#916;</th><th>Stage</th></tr></thead><tbody>' +
             risingTop.map(function (r) {
               return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
-                '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></td>' +
+                '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></div></div></td>' +
                 '<td class="mits-ms-td-right mits-ms-num">#' + r.currentRank + '</td>' +
                 '<td class="mits-ms-td-right">' + UI.fmtRankDelta(r.rankImprovement) + '</td>' +
                 '<td class="mits-ms-td-right mits-ms-num">' + (r.scoreChange != null ? '<span class="mits-ms-pos">+' + r.scoreChange.toFixed(1) + '</span>' : '—') + '</td>' +
@@ -253,7 +261,7 @@
             '<div class="mits-ms-table-wrap"><table class="mits-ms-table"><thead><tr><th>Symbol</th><th class="mits-ms-th-right">Rank &#916;</th><th class="mits-ms-th-right">RS &#916;</th><th>Alert</th><th>Stage</th></tr></thead><tbody>' +
             weakeningTop.map(function (r) {
               return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
-                '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.sector) + '</div></td>' +
+                '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.sector) + '</div></div></div></td>' +
                 '<td class="mits-ms-td-right">' + UI.fmtRankDelta(r.rankDeterioration) + '</td>' +
                 '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.rsDecline) + '</td>' +
                 '<td style="font-size:11.5px;color:#fbbf24;">' + UI.escapeHtml(r.breakdownAlert) + '</td>' +
@@ -305,6 +313,7 @@
     viewport.querySelectorAll('tr[data-symbol]').forEach(function (tr) {
       tr.addEventListener('click', function () { navigateTo('deep-dive', { symbol: tr.getAttribute('data-symbol') }); });
     });
+    if (NS.WatchlistAlerts) NS.WatchlistAlerts.wireStarButtons(viewport);
   }
 
   function kpiCard(label, val, meta, tone) {
@@ -461,7 +470,7 @@
           rows.map(function (r) {
             var highlight = r.enteredStrongOrElite ? 'style="background:rgba(16,185,129,0.045);"' : '';
             return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '" ' + highlight + '>' +
-              '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong> ' + (r.enteredStrongOrElite ? '<span class="mits-ms-badge mits-ms-badge-elite">TIER UPGRADE</span>' : '') + '<div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + ' &middot; ' + UI.escapeHtml(r.sector) + '</div></td>' +
+              '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong> ' + (r.enteredStrongOrElite ? '<span class="mits-ms-badge mits-ms-badge-elite">TIER UPGRADE</span>' : '') + '<div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + ' &middot; ' + UI.escapeHtml(r.sector) + '</div></div></div></td>' +
               '<td style="text-transform:uppercase;font-size:11px;">' + UI.escapeHtml(r.profile) + '</td>' +
               '<td class="mits-ms-td-right mits-ms-num"><strong>#' + r.currentRank + '</strong></td>' +
               '<td class="mits-ms-td-right mits-ms-num mits-ms-muted">#' + r.previousRank + '</td>' +
@@ -483,6 +492,7 @@
     viewport.querySelectorAll('tr[data-symbol]').forEach(function (tr) {
       tr.addEventListener('click', function () { navigateTo('deep-dive', { symbol: tr.getAttribute('data-symbol') }); });
     });
+    if (NS.WatchlistAlerts) NS.WatchlistAlerts.wireStarButtons(viewport);
   }
 
   function renderSurvivalPage(viewport) {
@@ -547,7 +557,7 @@
             var relStr = r.relativeDrawdownPct === null ? '<span class="mits-ms-muted">Unavailable</span>' : UI.fmtSignedPct(r.relativeDrawdownPct);
             var vapStr = r.volAdjPerf === null ? '<span class="mits-ms-muted">Unavailable</span>' : '<span class="mits-ms-num">' + r.volAdjPerf.toFixed(2) + '</span>';
             return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
-              '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></td>' +
+              '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></div></div></td>' +
               '<td>' + obsBadge + '</td>' +
               '<td class="mits-ms-td-right">' + ddStr + '</td>' +
               '<td class="mits-ms-td-right">' + dcStr + '</td>' +
@@ -575,6 +585,7 @@
         navigateTo('deep-dive', { symbol: tr.getAttribute('data-symbol') });
       });
     });
+    if (NS.WatchlistAlerts) NS.WatchlistAlerts.wireStarButtons(viewport);
   }
 
   function renderSectorsPage(viewport) {
@@ -649,7 +660,7 @@
           '<div class="mits-ms-table-wrap"><table class="mits-ms-table"><thead><tr><th>Stock</th><th>Profile</th><th class="mits-ms-th-right">Rank &#916;</th><th class="mits-ms-th-right">Score</th><th class="mits-ms-th-right">RS Decline</th><th>Trend Weakening</th><th>Volume Deterioration</th><th>Exhaustion</th><th>Alert</th><th>Lifecycle</th></tr></thead><tbody>' +
           rows.map(function (r) {
             return '<tr class="is-clickable" data-symbol="' + UI.escapeHtml(r.symbol) + '">' +
-              '<td><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></td>' +
+              '<td><div style="display:flex;align-items:center;gap:6px;">' + wlStarBtn(r.symbol, r.companyName) + '<div><strong>' + UI.escapeHtml(r.symbol) + '</strong><div class="mits-ms-stock-name">' + UI.escapeHtml(r.companyName) + '</div></div></div></td>' +
               '<td style="text-transform:uppercase;font-size:11px;">' + UI.escapeHtml(r.profile) + '</td>' +
               '<td class="mits-ms-td-right">' + UI.fmtRankDelta(r.rankDeterioration) + '</td>' +
               '<td class="mits-ms-td-right mits-ms-num">' + r.momentumScore.toFixed(1) + '</td>' +
@@ -672,6 +683,7 @@
     viewport.querySelectorAll('tr[data-symbol]').forEach(function (tr) {
       tr.addEventListener('click', function () { navigateTo('deep-dive', { symbol: tr.getAttribute('data-symbol') }); });
     });
+    if (NS.WatchlistAlerts) NS.WatchlistAlerts.wireStarButtons(viewport);
   }
 
   function renderDeepDivePage(viewport) {
@@ -720,6 +732,7 @@
             '<div>' +
               '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">' +
                 '<h2 style="font-size:22px;font-weight:700;">' + UI.escapeHtml(d.symbol) + '</h2>' +
+                wlStarBtn(d.symbol, d.companyName, true) +
                 UI.classificationBadge(prof.classification) +
                 UI.eligibilityBadge(prof.eligibilityStatus) +
                 UI.lifecycleBadge(prof.lifecycleStage) +
@@ -847,6 +860,7 @@
         NS.PriceStructureWidget.renderCard(viewport.querySelector('#mits-ms-dd-psc-mount'), d);
       }
       viewport.querySelector('#mits-ms-dd-back-btn').addEventListener('click', function () { navigateTo('leaders'); });
+      if (NS.WatchlistAlerts) NS.WatchlistAlerts.wireStarButtons(viewport);
     });
   }
 
@@ -904,6 +918,15 @@
         }
         break;
       case 'backtest': renderBacktestPage(viewport); break;
+      case 'watchlist':
+        if (NS.WatchlistAlerts) {
+          NS.WatchlistAlerts.renderPage(viewport, {
+            dataBundle: appState.dataBundle,
+            activeProfile: appState.activeProfile,
+            onNavigate: function (pageId, opts) { navigateTo(pageId, opts); }
+          });
+        }
+        break;
       case 'deep-dive': renderDeepDivePage(viewport); break;
       default: renderOverviewPage(viewport);
     }
@@ -989,6 +1012,9 @@
       } else {
         appState.loadError = null;
         appState.dataBundle = result.payload;
+        if (NS.WatchlistAlerts && typeof NS.WatchlistAlerts.evaluateEod === 'function') {
+          NS.WatchlistAlerts.evaluateEod(result.payload, result);
+        }
       }
       renderApp();
     });

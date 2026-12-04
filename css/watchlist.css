@@ -1,0 +1,164 @@
+/**
+ * MITS 360° - Browser-Local Watchlist & EOD Score Alerts Styles
+ */
+
+.mits-ms-star-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--mits-text-muted);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color var(--mits-transition), background var(--mits-transition), border-color var(--mits-transition), transform var(--mits-transition);
+}
+
+.mits-ms-star-btn:hover {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.32);
+}
+
+.mits-ms-star-btn.is-saved {
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.14);
+  border-color: rgba(251, 191, 36, 0.4);
+}
+
+.mits-ms-star-btn svg {
+  width: 15px;
+  height: 15px;
+  pointer-events: none;
+}
+
+.mits-ms-star-btn.is-hero {
+  width: auto;
+  height: auto;
+  gap: 6px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  border-color: var(--mits-border-subtle);
+  background: var(--mits-bg-surface-2);
+}
+
+.mits-ms-star-btn.is-hero.is-saved {
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.14);
+  color: #fde68a;
+}
+
+.mits-ms-wl-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  border: 1px solid var(--mits-border-subtle);
+  background: var(--mits-bg-surface-2);
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-wl-banner.is-warn {
+  border-color: rgba(245, 158, 11, 0.45);
+  background: rgba(245, 158, 11, 0.09);
+  color: #fde68a;
+}
+
+.mits-ms-wl-banner.is-error {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.1);
+  color: #fecaca;
+}
+
+.mits-ms-wl-banner.is-success {
+  border-color: var(--mits-green-border);
+  background: rgba(16, 185, 129, 0.09);
+  color: #a7f3d0;
+}
+
+.mits-ms-wl-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  align-items: end;
+}
+
+.mits-ms-wl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mits-ms-wl-field label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--mits-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.mits-ms-wl-confirm-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(59, 130, 246, 0.45);
+  background: rgba(59, 130, 246, 0.09);
+  font-size: 12.5px;
+}
+
+.mits-ms-wl-confirm-box.is-danger {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.09);
+}
+
+.mits-ms-wl-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.mits-ms-wl-pill-armed {
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.mits-ms-wl-pill-disarmed {
+  background: rgba(245, 158, 11, 0.14);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.mits-ms-wl-pill-initial {
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--mits-text-secondary);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+.mits-ms-nav-alert-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #fbbf24;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+@media (max-width: 640px) {
+  .mits-ms-wl-form {
+    grid-template-columns: 1fr;
+  }
+}
