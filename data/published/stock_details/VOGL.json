@@ -1,7 +1,7 @@
 {
   "meta": {
-    "eodDate": "2026-12-03",
-    "lastUpdatedUtc": "2026-12-03T15:34:31Z",
+    "eodDate": "2026-12-04",
+    "lastUpdatedUtc": "2026-12-04T12:41:05Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -12,28 +12,28 @@
   "symbol": "VOGL",
   "companyName": "Vedanta Oil and Gas Ltd.",
   "sector": "Nifty Energy",
-  "cmp": 29.31,
+  "cmp": 29.33,
   "universeTag": "NIFTY 500 (EQ)",
   "profiles": {
     "swing": {
       "symbol": "VOGL",
       "companyName": "Vedanta Oil and Gas Ltd.",
       "sector": "Nifty Energy",
-      "cmp": 29.31,
-      "rank": 485,
-      "previousRank": 460,
-      "rankChange": -25,
-      "momentumScore": 16.8,
+      "cmp": 29.33,
+      "rank": 484,
+      "previousRank": 462,
+      "rankChange": -22,
+      "momentumScore": 16.9,
       "scoreChange": -4.6,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Watch",
-      "eligibilityReason": "Partial history (118 sessions; < 126)",
+      "eligibilityReason": "Partial history (119 sessions; < 126)",
       "lifecycleStage": "BREAKDOWN",
       "trendStatus": "Below 50 & 200 DMA",
-      "relativeStrength": 73.8,
+      "relativeStrength": 75.3,
       "returns": {
-        "1M": -5.6,
-        "3M": -24.28,
+        "1M": -3.17,
+        "3M": -22.37,
         "6M": null,
         "9M": null,
         "12M": null
@@ -43,21 +43,21 @@
       "symbol": "VOGL",
       "companyName": "Vedanta Oil and Gas Ltd.",
       "sector": "Nifty Energy",
-      "cmp": 29.31,
+      "cmp": 29.33,
       "rank": 470,
-      "previousRank": 348,
-      "rankChange": -122,
-      "momentumScore": 20.7,
-      "scoreChange": -17.7,
+      "previousRank": 374,
+      "rankChange": -96,
+      "momentumScore": 20.8,
+      "scoreChange": -13.8,
       "classification": "Weak Momentum",
       "eligibilityStatus": "Watch",
-      "eligibilityReason": "Partial history (118 sessions; < 126)",
+      "eligibilityReason": "Partial history (119 sessions; < 126)",
       "lifecycleStage": "BREAKDOWN",
       "trendStatus": "Below 50 & 200 DMA",
       "relativeStrength": 77.3,
       "returns": {
-        "1M": -5.6,
-        "3M": -24.28,
+        "1M": -3.17,
+        "3M": -22.37,
         "6M": null,
         "9M": null,
         "12M": null
@@ -67,10 +67,10 @@
   "scoreBreakdown": {
     "multiTimeframeMomentum": {
       "weight": 20,
-      "score": 6.6,
+      "score": 10.0,
       "subMetrics": {
-        "1M": -5.6,
-        "3M": -24.28,
+        "1M": -3.17,
+        "3M": -22.37,
         "6M": null,
         "9M": null,
         "12M": null
@@ -78,82 +78,82 @@
     },
     "relativeStrength": {
       "weight": 20,
-      "score": 21.2,
+      "score": 23.2,
       "subMetrics": {
-        "rsNifty500": 77.2818580200065,
-        "rsSector": 86.06605722314482
+        "rsNifty500": 77.27996426978564,
+        "rsSector": 86.65742557239177
       }
     },
     "trendPersistence": {
       "weight": 20,
-      "score": 12.2,
+      "score": 12.3,
       "subMetrics": {
-        "daysAbove50DmaPct": 14.5,
+        "daysAbove50DmaPct": 14.3,
         "hhHlConfirmed": false
       }
     },
     "survivalResilience": {
       "weight": 20,
-      "score": 26.1,
+      "score": 26.2,
       "subMetrics": {
         "observationStatus": "OBSERVED"
       }
     },
     "volumeConfirmation": {
       "weight": 10,
-      "score": 48.3,
+      "score": 36.5,
       "subMetrics": {
-        "relVolume20D": 1.24,
-        "upDownVolumeRatio": 1.22,
-        "deliveryPct": 12.25
+        "relVolume20D": 0.92,
+        "upDownVolumeRatio": 1.1,
+        "deliveryPct": 14.92
       }
     },
     "riskStability": {
       "weight": 10,
-      "score": 27.0,
+      "score": 27.6,
       "subMetrics": {
-        "atrPct": 2.89,
-        "histVolPct": 62.48,
-        "avgDailyTurnoverCr": 32.36
+        "atrPct": 2.85,
+        "histVolPct": 62.22,
+        "avgDailyTurnoverCr": 30.58
       }
     }
   },
   "movingAverages": {
-    "ema20": 29.68,
-    "dma50": 30.66,
-    "dma100": 33.75,
+    "ema20": 29.64,
+    "dma50": 30.57,
+    "dma100": 33.66,
     "dma200": null,
-    "distFrom20EmaPct": -1.25,
-    "distFrom50DmaPct": -4.4,
-    "distFrom100DmaPct": -13.16,
+    "distFrom20EmaPct": -1.05,
+    "distFrom50DmaPct": -4.06,
+    "distFrom100DmaPct": -12.86,
     "distFrom200DmaPct": null,
-    "daysAbove50DmaPct": 14.5,
+    "daysAbove50DmaPct": 14.3,
     "higherHighHigherLow": false
   },
   "volumeAnalysis": {
-    "relativeVolume": 1.24,
-    "avg20DVolumeLakhs": 107.32,
-    "volumeExpansionPct": -49.9,
-    "upDownVolumeRatio": 1.22,
-    "priceVolumeConfirmation": "Confirmed Accumulation",
-    "deliveryVolumePct": 12.25
+    "relativeVolume": 0.92,
+    "avg20DVolumeLakhs": 101.81,
+    "volumeExpansionPct": -51.66,
+    "upDownVolumeRatio": 1.1,
+    "priceVolumeConfirmation": "Neutral Volume",
+    "deliveryVolumePct": 14.92
   },
   "survivalMetrics": {
     "observationStatus": "OBSERVED",
     "maxDrawdownPct": -39.07,
     "downsideCapture": 119.35,
-    "recoveryDays": 27,
+    "recoveryDays": 28,
     "relativeDrawdownPct": -24.25,
-    "dist52WHighPct": -38.42,
-    "volAdjPerf": -0.39,
-    "resilienceScore": 26.1
+    "dist52WHighPct": -38.38,
+    "volAdjPerf": -0.38,
+    "resilienceScore": 26.2
   },
   "riskMetrics": {
-    "atrPct": 2.89,
-    "historicalVolPct": 62.48,
+    "atrPct": 2.85,
+    "historicalVolPct": 62.22,
     "maxDrawdownPct": -39.07,
     "abnormalGapsCount": 1,
-    "avgDailyTurnoverCr": 32.36,
+    "avgDailyTurnoverCr": 30.58,
     "turnoverConsistency": "Institutional Grade"
   },
   "relativeStrengthSeries": {
@@ -161,43 +161,43 @@
       "2026-06-15",
       "2026-06-30",
       "2026-07-15",
-      "2026-07-29",
+      "2026-07-30",
       "2026-08-13",
       "2026-08-28",
-      "2026-09-11",
-      "2026-09-29",
+      "2026-09-15",
+      "2026-09-30",
       "2026-10-15",
-      "2026-10-30",
-      "2026-11-17",
-      "2026-12-03"
+      "2026-11-02",
+      "2026-11-18",
+      "2026-12-04"
     ],
     "stockVsNifty500": [
       100.0,
       88.9,
       100.0,
-      95.2,
+      91.3,
       101.4,
       108.7,
-      101.8,
-      97.4,
+      98.3,
+      95.1,
       90.2,
-      87.5,
-      79.9,
+      88.5,
+      79.5,
       77.3
     ],
     "sectorVsNifty500": [
       100.0,
       100.2,
       98.1,
-      94.8,
+      95.1,
       94.8,
       93.6,
+      95.8,
       96.2,
-      95.7,
       94.6,
-      92.5,
-      90.5,
-      89.8
+      94.7,
+      90.7,
+      89.2
     ],
     "nifty500Baseline": [
       100.0,
@@ -216,64 +216,68 @@
   },
   "rankHistory": [
     {
-      "date": "2026-07-01",
-      "rank": 194
+      "date": "2026-06-15",
+      "rank": 244
     },
     {
-      "date": "2026-07-17",
-      "rank": 292
+      "date": "2026-07-02",
+      "rank": 222
     },
     {
-      "date": "2026-08-03",
-      "rank": 480
+      "date": "2026-07-20",
+      "rank": 286
     },
     {
-      "date": "2026-08-19",
-      "rank": 325
+      "date": "2026-08-04",
+      "rank": 209
     },
     {
-      "date": "2026-09-04",
-      "rank": 134
+      "date": "2026-08-20",
+      "rank": 310
     },
     {
-      "date": "2026-09-23",
-      "rank": 303
+      "date": "2026-09-07",
+      "rank": 185
     },
     {
-      "date": "2026-10-09",
-      "rank": 450
+      "date": "2026-09-24",
+      "rank": 320
     },
     {
-      "date": "2026-10-28",
-      "rank": 465
+      "date": "2026-10-12",
+      "rank": 457
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-10-29",
       "rank": 471
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-11-17",
+      "rank": 457
+    },
+    {
+      "date": "2026-12-04",
       "rank": 470
     }
   ],
   "sectorComparison": {
     "sectorName": "Nifty Energy",
     "sectorRank": 16,
-    "sectorScore": 45.7,
+    "sectorScore": 44.9,
     "sectorTrend": "Weakening",
-    "stockVsSectorDelta": -25.0
+    "stockVsSectorDelta": -24.1
   },
   "priceStructureContext": {
     "version": "1.0",
-    "eodDate": "2026-12-03",
-    "cmp": 29.31,
+    "eodDate": "2026-12-04",
+    "cmp": 29.33,
     "dataQuality": {
       "status": "INSUFFICIENT_HISTORY",
       "label": "INSUFFICIENT HISTORY \u2013 CONTEXT LIMITED",
-      "sessionsAvailable": 118,
+      "sessionsAvailable": 119,
       "minRequiredSessions": 126,
       "warnings": [
-        "Only 118 valid EOD sessions available (minimum 126 required per Phase 1 calibration). Derived structure and volatility levels are suppressed."
+        "Only 119 valid EOD sessions available (minimum 126 required per Phase 1 calibration). Derived structure and volatility levels are suppressed."
       ],
       "windowAnomalies": [],
       "priorAnomaliesCount": 0
@@ -286,12 +290,12 @@
     "marketRegime": {
       "status": "BULL_CONSTRUCTIVE",
       "label": "BULL_CONSTRUCTIVE (NIFTY 500 > 50 DMA)",
-      "eodDate": "2026-12-03",
-      "close": 24049.25,
-      "dma50": 22778.81,
-      "distFromDma50Pct": 5.58,
-      "dma50Slope20": 257.01,
-      "explanation": "NIFTY 500 (24,049.25) closed +5.58% above its rising 50 DMA (22,778.81) on 2026-12-03. Informational context only \u2014 not a market timing prediction."
+      "eodDate": "2026-12-04",
+      "close": 24066.25,
+      "dma50": 22802.94,
+      "distFromDma50Pct": 5.54,
+      "dma50Slope20": 296.35,
+      "explanation": "NIFTY 500 (24,066.25) closed +5.54% above its rising 50 DMA (22,802.94) on 2026-12-04. Informational context only \u2014 not a market timing prediction."
     },
     "priceLadderLevels": []
   }
