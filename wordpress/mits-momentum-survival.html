@@ -903,6 +903,39 @@
   flex-wrap: wrap;
 }
 
+.mits-ms-rsi-filter-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.mits-ms-filter-inline-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--mits-text-muted);
+  white-space: nowrap;
+}
+
+.mits-ms-rsi-custom-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.mits-ms-rsi-err {
+  width: 100%;
+  padding: 7px 11px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-red-border);
+  background: var(--mits-red-soft);
+  color: #fca5a5;
+  font-size: 12px;
+}
+
 /* Institutional Data Tables */
 .mits-ms-table-wrap {
   width: 100%;
@@ -2907,9 +2940,49 @@
     });
   }
 
+  function validateRsiCustomRange(rsiMinRaw, rsiMaxRaw) {
+    var minStr = String(rsiMinRaw === undefined || rsiMinRaw === null ? '' : rsiMinRaw).trim();
+    var maxStr = String(rsiMaxRaw === undefined || rsiMaxRaw === null ? '' : rsiMaxRaw).trim();
+    var minVal = null;
+    var maxVal = null;
+
+    if (minStr !== '') {
+      minVal = Number(minStr);
+      if (!isFinite(minVal) || minVal < 0 || minVal > 100) {
+        return { valid: false, min: null, max: null, error: 'Minimum RSI must be between 0 and 100.' };
+      }
+    }
+    if (maxStr !== '') {
+      maxVal = Number(maxStr);
+      if (!isFinite(maxVal) || maxVal < 0 || maxVal > 100) {
+        return { valid: false, min: null, max: null, error: 'Maximum RSI must be between 0 and 100.' };
+      }
+    }
+    if (minVal !== null && maxVal !== null && minVal > maxVal) {
+      return { valid: false, min: minVal, max: maxVal, error: 'Minimum RSI cannot exceed Maximum RSI.' };
+    }
+    return { valid: true, min: minVal, max: maxVal, error: '' };
+  }
+
   function renderLeadersTable(container, records, state, callbacks) {
     if (!container) return;
     var UI = NS.UI;
+
+    var rsiLevel = state.rsiLevel || 'ANY';
+    var rsiCheck = { valid: true, min: null, max: null, error: '' };
+    if (rsiLevel === 'CUSTOM') {
+      rsiCheck = validateRsiCustomRange(state.rsiMin, state.rsiMax);
+      if (!rsiCheck.valid) {
+        container.innerHTML = UI.emptyStateHtml(
+          'Invalid Custom RSI Range',
+          rsiCheck.error,
+          '<button type="button" class="mits-ms-btn mits-ms-btn-sm" id="mits-ms-reset-leaders-btn">Reset All Filters</button>'
+        );
+        var rstErr = container.querySelector('#mits-ms-reset-leaders-btn');
+        if (rstErr && callbacks.onResetFilters) rstErr.addEventListener('click', callbacks.onResetFilters);
+        return;
+      }
+    }
 
     var filtered = records.filter(function (r) {
       if (state.search) {
@@ -2922,6 +2995,19 @@
       if (state.category && state.category !== 'ALL' && r.classification !== state.category) return false;
       if (state.minScore !== '' && r.momentumScore < Number(state.minScore)) return false;
       if (state.maxScore !== '' && r.momentumScore > Number(state.maxScore)) return false;
+      if (rsiLevel !== 'ANY') {
+        var rsi = r.rsi14;
+        if (rsi === null || rsi === undefined || typeof rsi !== 'number' || !isFinite(rsi) || rsi < 0 || rsi > 100) {
+          return false;
+        }
+        if (rsiLevel === 'BELOW_70' && !(rsi < 70)) return false;
+        if (rsiLevel === 'BELOW_65' && !(rsi < 65)) return false;
+        if (rsiLevel === '50_70' && !(rsi >= 50 && rsi <= 70)) return false;
+        if (rsiLevel === 'CUSTOM') {
+          if (rsiCheck.min !== null && rsi < rsiCheck.min) return false;
+          if (rsiCheck.max !== null && rsi > rsiCheck.max) return false;
+        }
+      }
       return true;
     });
 
@@ -2947,6 +3033,7 @@
       { key: '6M', label: '6M', align: 'right' },
       { key: '12M', label: '12M', align: 'right' },
       { key: 'relativeStrength', label: 'Rel Strength', align: 'right' },
+      { key: 'rsi14', label: 'RSI (14)', align: 'right' },
       { key: 'trendStatus', label: 'Trend Status', align: 'left' },
       { key: 'lifecycleStage', label: 'Lifecycle', align: 'left' }
     ];
@@ -2996,6 +3083,7 @@
           '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.returns['6M']) + '</td>' +
           '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.returns['12M']) + '</td>' +
           '<td class="mits-ms-td-right mits-ms-num">' + r.relativeStrength.toFixed(1) + '</td>' +
+          '<td class="mits-ms-td-right mits-ms-num">' + (r.rsi14 !== null && r.rsi14 !== undefined && typeof r.rsi14 === 'number' && isFinite(r.rsi14) ? r.rsi14.toFixed(2) : '<span class="mits-ms-muted">—</span>') + '</td>' +
           '<td style="font-size:12px;">' + UI.escapeHtml(r.trendStatus) + '</td>' +
           '<td>' + UI.lifecycleBadge(r.lifecycleStage) + '</td>' +
         '</tr>'
@@ -3042,7 +3130,8 @@
 
   NS.Tables = {
     renderLeadersTable: renderLeadersTable,
-    sortRecords: sortRecords
+    sortRecords: sortRecords,
+    validateRsiCustomRange: validateRsiCustomRange
   };
 })(window);
 
@@ -3113,6 +3202,9 @@
       category: 'ALL',
       minScore: '',
       maxScore: '',
+      rsiLevel: 'ANY',
+      rsiMin: '',
+      rsiMax: '',
       sortKey: 'rank',
       sortDir: 'asc',
       page: 1,
@@ -3432,6 +3524,25 @@
             '</select>' +
             '<input type="number" id="mits-ms-lf-min" class="mits-ms-input mits-ms-input-plain" style="width:92px;" placeholder="Min Score" min="0" max="100" value="' + UI.escapeHtml(f.minScore) + '"/>' +
             '<input type="number" id="mits-ms-lf-max" class="mits-ms-input mits-ms-input-plain" style="width:92px;" placeholder="Max Score" min="0" max="100" value="' + UI.escapeHtml(f.maxScore) + '"/>' +
+            '<div class="mits-ms-rsi-filter-wrap">' +
+              '<label for="mits-ms-lf-rsi" class="mits-ms-filter-inline-label">RSI LEVEL</label>' +
+              '<select id="mits-ms-lf-rsi" class="mits-ms-select" aria-label="RSI LEVEL">' +
+                [
+                  ['ANY', 'Any RSI'],
+                  ['BELOW_70', 'Below 70'],
+                  ['BELOW_65', 'Below 65'],
+                  ['50_70', '50&ndash;70'],
+                  ['CUSTOM', 'Custom Range']
+                ].map(function (opt) {
+                  return '<option value="' + opt[0] + '"' + ((f.rsiLevel || 'ANY') === opt[0] ? ' selected' : '') + '>' + opt[1] + '</option>';
+                }).join('') +
+              '</select>' +
+              '<div id="mits-ms-lf-rsi-custom" class="mits-ms-rsi-custom-wrap" style="display:' + ((f.rsiLevel === 'CUSTOM') ? 'inline-flex' : 'none') + ';">' +
+                '<input type="number" id="mits-ms-lf-rsi-min" class="mits-ms-input mits-ms-input-plain" style="width:86px;" placeholder="Min RSI" min="0" max="100" step="0.1" value="' + UI.escapeHtml(f.rsiMin) + '"/>' +
+                '<span class="mits-ms-muted" style="font-size:11.5px;">–</span>' +
+                '<input type="number" id="mits-ms-lf-rsi-max" class="mits-ms-input mits-ms-input-plain" style="width:86px;" placeholder="Max RSI" min="0" max="100" step="0.1" value="' + UI.escapeHtml(f.rsiMax) + '"/>' +
+              '</div>' +
+            '</div>' +
           '</div>' +
           '<div class="mits-ms-filter-group">' +
             '<select id="mits-ms-lf-pagesize" class="mits-ms-select">' +
@@ -3439,6 +3550,7 @@
             '</select>' +
             '<button type="button" class="mits-ms-btn mits-ms-btn-sm" id="mits-ms-lf-clear">Reset</button>' +
           '</div>' +
+          '<div id="mits-ms-lf-rsi-err" class="mits-ms-rsi-err" style="display:none;"></div>' +
         '</div>' +
         '<div class="mits-ms-card">' +
           '<div class="mits-ms-card-header">' +
@@ -3449,7 +3561,23 @@
         '</div>' +
       '</div>';
 
+    function syncRsiValidationBanner() {
+      var errEl = viewport.querySelector('#mits-ms-lf-rsi-err');
+      if (!errEl) return;
+      if (f.rsiLevel === 'CUSTOM' && NS.Tables && typeof NS.Tables.validateRsiCustomRange === 'function') {
+        var check = NS.Tables.validateRsiCustomRange(f.rsiMin, f.rsiMax);
+        if (!check.valid) {
+          errEl.textContent = check.error;
+          errEl.style.display = 'block';
+          return;
+        }
+      }
+      errEl.textContent = '';
+      errEl.style.display = 'none';
+    }
+
     function repaintTable() {
+      syncRsiValidationBanner();
       NS.Tables.renderLeadersTable(viewport.querySelector('#mits-ms-leaders-table-mount'), records, appState.leadersFilter, {
         onSort: function (key) {
           if (f.sortKey === key) f.sortDir = f.sortDir === 'asc' ? 'desc' : 'asc';
@@ -3463,7 +3591,7 @@
     }
 
     function resetFilters() {
-      f.search = ''; f.sector = 'ALL'; f.category = 'ALL'; f.minScore = ''; f.maxScore = ''; f.page = 1;
+      f.search = ''; f.sector = 'ALL'; f.category = 'ALL'; f.minScore = ''; f.maxScore = ''; f.rsiLevel = 'ANY'; f.rsiMin = ''; f.rsiMax = ''; f.page = 1;
       renderLeadersPage(viewport);
     }
 
@@ -3472,6 +3600,15 @@
     viewport.querySelector('#mits-ms-lf-cat').addEventListener('change', function (e) { f.category = e.target.value; f.page = 1; repaintTable(); });
     viewport.querySelector('#mits-ms-lf-min').addEventListener('input', function (e) { f.minScore = e.target.value; f.page = 1; repaintTable(); });
     viewport.querySelector('#mits-ms-lf-max').addEventListener('input', function (e) { f.maxScore = e.target.value; f.page = 1; repaintTable(); });
+    viewport.querySelector('#mits-ms-lf-rsi').addEventListener('change', function (e) {
+      f.rsiLevel = e.target.value;
+      f.page = 1;
+      var cWrap = viewport.querySelector('#mits-ms-lf-rsi-custom');
+      if (cWrap) cWrap.style.display = (f.rsiLevel === 'CUSTOM') ? 'inline-flex' : 'none';
+      repaintTable();
+    });
+    viewport.querySelector('#mits-ms-lf-rsi-min').addEventListener('input', function (e) { f.rsiMin = e.target.value; f.page = 1; repaintTable(); });
+    viewport.querySelector('#mits-ms-lf-rsi-max').addEventListener('input', function (e) { f.rsiMax = e.target.value; f.page = 1; repaintTable(); });
     viewport.querySelector('#mits-ms-lf-pagesize').addEventListener('change', function (e) { f.pageSize = Number(e.target.value); f.page = 1; repaintTable(); });
     viewport.querySelector('#mits-ms-lf-clear').addEventListener('click', resetFilters);
 

@@ -378,6 +378,39 @@
   flex-wrap: wrap;
 }
 
+.mits-ms-rsi-filter-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.mits-ms-filter-inline-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--mits-text-muted);
+  white-space: nowrap;
+}
+
+.mits-ms-rsi-custom-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.mits-ms-rsi-err {
+  width: 100%;
+  padding: 7px 11px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-red-border);
+  background: var(--mits-red-soft);
+  color: #fca5a5;
+  font-size: 12px;
+}
+
 /* Institutional Data Tables */
 .mits-ms-table-wrap {
   width: 100%;

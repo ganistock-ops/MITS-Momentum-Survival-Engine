@@ -28,9 +28,49 @@
     });
   }
 
+  function validateRsiCustomRange(rsiMinRaw, rsiMaxRaw) {
+    var minStr = String(rsiMinRaw === undefined || rsiMinRaw === null ? '' : rsiMinRaw).trim();
+    var maxStr = String(rsiMaxRaw === undefined || rsiMaxRaw === null ? '' : rsiMaxRaw).trim();
+    var minVal = null;
+    var maxVal = null;
+
+    if (minStr !== '') {
+      minVal = Number(minStr);
+      if (!isFinite(minVal) || minVal < 0 || minVal > 100) {
+        return { valid: false, min: null, max: null, error: 'Minimum RSI must be between 0 and 100.' };
+      }
+    }
+    if (maxStr !== '') {
+      maxVal = Number(maxStr);
+      if (!isFinite(maxVal) || maxVal < 0 || maxVal > 100) {
+        return { valid: false, min: null, max: null, error: 'Maximum RSI must be between 0 and 100.' };
+      }
+    }
+    if (minVal !== null && maxVal !== null && minVal > maxVal) {
+      return { valid: false, min: minVal, max: maxVal, error: 'Minimum RSI cannot exceed Maximum RSI.' };
+    }
+    return { valid: true, min: minVal, max: maxVal, error: '' };
+  }
+
   function renderLeadersTable(container, records, state, callbacks) {
     if (!container) return;
     var UI = NS.UI;
+
+    var rsiLevel = state.rsiLevel || 'ANY';
+    var rsiCheck = { valid: true, min: null, max: null, error: '' };
+    if (rsiLevel === 'CUSTOM') {
+      rsiCheck = validateRsiCustomRange(state.rsiMin, state.rsiMax);
+      if (!rsiCheck.valid) {
+        container.innerHTML = UI.emptyStateHtml(
+          'Invalid Custom RSI Range',
+          rsiCheck.error,
+          '<button type="button" class="mits-ms-btn mits-ms-btn-sm" id="mits-ms-reset-leaders-btn">Reset All Filters</button>'
+        );
+        var rstErr = container.querySelector('#mits-ms-reset-leaders-btn');
+        if (rstErr && callbacks.onResetFilters) rstErr.addEventListener('click', callbacks.onResetFilters);
+        return;
+      }
+    }
 
     var filtered = records.filter(function (r) {
       if (state.search) {
@@ -43,6 +83,19 @@
       if (state.category && state.category !== 'ALL' && r.classification !== state.category) return false;
       if (state.minScore !== '' && r.momentumScore < Number(state.minScore)) return false;
       if (state.maxScore !== '' && r.momentumScore > Number(state.maxScore)) return false;
+      if (rsiLevel !== 'ANY') {
+        var rsi = r.rsi14;
+        if (rsi === null || rsi === undefined || typeof rsi !== 'number' || !isFinite(rsi) || rsi < 0 || rsi > 100) {
+          return false;
+        }
+        if (rsiLevel === 'BELOW_70' && !(rsi < 70)) return false;
+        if (rsiLevel === 'BELOW_65' && !(rsi < 65)) return false;
+        if (rsiLevel === '50_70' && !(rsi >= 50 && rsi <= 70)) return false;
+        if (rsiLevel === 'CUSTOM') {
+          if (rsiCheck.min !== null && rsi < rsiCheck.min) return false;
+          if (rsiCheck.max !== null && rsi > rsiCheck.max) return false;
+        }
+      }
       return true;
     });
 
@@ -68,6 +121,7 @@
       { key: '6M', label: '6M', align: 'right' },
       { key: '12M', label: '12M', align: 'right' },
       { key: 'relativeStrength', label: 'Rel Strength', align: 'right' },
+      { key: 'rsi14', label: 'RSI (14)', align: 'right' },
       { key: 'trendStatus', label: 'Trend Status', align: 'left' },
       { key: 'lifecycleStage', label: 'Lifecycle', align: 'left' }
     ];
@@ -117,6 +171,7 @@
           '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.returns['6M']) + '</td>' +
           '<td class="mits-ms-td-right">' + UI.fmtSignedPct(r.returns['12M']) + '</td>' +
           '<td class="mits-ms-td-right mits-ms-num">' + r.relativeStrength.toFixed(1) + '</td>' +
+          '<td class="mits-ms-td-right mits-ms-num">' + (r.rsi14 !== null && r.rsi14 !== undefined && typeof r.rsi14 === 'number' && isFinite(r.rsi14) ? r.rsi14.toFixed(2) : '<span class="mits-ms-muted">—</span>') + '</td>' +
           '<td style="font-size:12px;">' + UI.escapeHtml(r.trendStatus) + '</td>' +
           '<td>' + UI.lifecycleBadge(r.lifecycleStage) + '</td>' +
         '</tr>'
@@ -163,6 +218,7 @@
 
   NS.Tables = {
     renderLeadersTable: renderLeadersTable,
-    sortRecords: sortRecords
+    sortRecords: sortRecords,
+    validateRsiCustomRange: validateRsiCustomRange
   };
 })(window);
