@@ -64,8 +64,63 @@ def _r_dict(row: Dict[str, Any]) -> Dict[str, Optional[float]]:
     }
 
 
-def _to_ranking_record(row: Dict[str, Any]) -> Dict[str, Any]:
+def compute_wilder_rsi14(closes: np.ndarray, period: int = 14) -> Optional[float]:
+    """
+    Computes Wilder's smoothed 14-period Daily EOD RSI from chronological completed closing prices.
+    Requires at least `period + 1` valid positive closing prices; otherwise returns None.
+    """
+    if closes is None or len(closes) == 0:
+        return None
+    arr = np.asarray(closes, dtype=float)
+    valid = arr[np.isfinite(arr) & (arr > 0.0)]
+    if len(valid) < period + 1:
+        return None
+
+    deltas = np.diff(valid)
+    gains = np.where(deltas > 0.0, deltas, 0.0)
+    losses = np.where(deltas < 0.0, -deltas, 0.0)
+
+    avg_gain = float(np.mean(gains[:period]))
+    avg_loss = float(np.mean(losses[:period]))
+
+    for i in range(period, len(gains)):
+        avg_gain = (avg_gain * (period - 1) + float(gains[i])) / period
+        avg_loss = (avg_loss * (period - 1) + float(losses[i])) / period
+
+    if avg_gain == 0.0 and avg_loss == 0.0:
+        return 50.0
+    if avg_loss == 0.0:
+        return 100.0
+    if avg_gain == 0.0:
+        return 0.0
+
+    rs = avg_gain / avg_loss
+    rsi = 100.0 - (100.0 / (1.0 + rs))
+    rsi = max(0.0, min(100.0, float(rsi)))
+    return round(rsi, 2)
+
+
+def compute_wilder_rsi14_map(
+    stocks_df: Optional[pd.DataFrame],
+    as_of_date: str,
+    period: int = 14,
+) -> Dict[str, Optional[float]]:
+    """Computes latest completed EOD Wilder RSI14 per symbol strictly using trade_date <= as_of_date."""
+    if stocks_df is None or stocks_df.empty or "close" not in stocks_df.columns:
+        return {}
+    sub = stocks_df[stocks_df["trade_date"].astype(str) <= str(as_of_date)].copy()
+    if sub.empty:
+        return {}
+    sub = sub.sort_values(["symbol", "trade_date"]).drop_duplicates(subset=["symbol", "trade_date"], keep="last")
+    rsi_map: Dict[str, Optional[float]] = {}
+    for sym, grp in sub.groupby("symbol", sort=False):
+        rsi_map[str(sym)] = compute_wilder_rsi14(grp["close"].to_numpy(dtype=float), period=period)
+    return rsi_map
+
+
+def _to_ranking_record(row: Dict[str, Any], rsi14: Optional[float] = None) -> Dict[str, Any]:
     rs = row.get("rsNifty")
+    rsi_val = round(float(rsi14), 2) if rsi14 is not None and not pd.isna(rsi14) else None
     return {
         "symbol": row["symbol"],
         "companyName": row["companyName"],
@@ -83,6 +138,7 @@ def _to_ranking_record(row: Dict[str, Any]) -> Dict[str, Any]:
         "trendStatus": row["trendStatus"],
         "relativeStrength": round(float(rs), 1) if rs is not None and not pd.isna(rs) else 100.0,
         "returns": _r_dict(row),
+        "rsi14": rsi_val,
     }
 
 
@@ -206,8 +262,9 @@ def publish_all_json(
     _write_json(published_dir / "market_overview.json", overview_payload)
 
     # 2. swing_rankings.json & 3. positional_rankings.json
-    sw_records = [_to_ranking_record(r) for _, r in sw_df.iterrows()]
-    po_records = [_to_ranking_record(r) for _, r in po_df.iterrows()]
+    rsi14_map = compute_wilder_rsi14_map(stocks_df, latest_date, period=14)
+    sw_records = [_to_ranking_record(r, rsi14=rsi14_map.get(str(r["symbol"]))) for _, r in sw_df.iterrows()]
+    po_records = [_to_ranking_record(r, rsi14=rsi14_map.get(str(r["symbol"]))) for _, r in po_df.iterrows()]
     _write_json(
         published_dir / "swing_rankings.json",
         {"meta": {**base_meta, "previousRefDate": sw_bundle["prev_date"]}, "profile": "swing", "records": sw_records},
@@ -225,7 +282,7 @@ def publish_all_json(
         s_row = sw_map[sym]
         p_row = po_map.get(sym, s_row)
         avg_score = round((float(s_row["momentumScore"]) + float(p_row["momentumScore"])) / 2.0, 1)
-        rec = _to_ranking_record(s_row)
+        rec = _to_ranking_record(s_row, rsi14=rsi14_map.get(str(sym)))
         rec["momentumScore"] = avg_score
         combined_rows.append(rec)
     combined_rows.sort(key=lambda x: (-x["momentumScore"], x["rank"]))
