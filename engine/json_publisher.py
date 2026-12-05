@@ -22,6 +22,10 @@ from scoring.price_structure_context import (
     compute_price_structure_context,
 )
 from scoring.profiles import MODULE_WEIGHTS
+from scoring.trend_survival_chart import (
+    _compute_daily_nifty500_maps,
+    compute_trend_survival_chart_data,
+)
 
 
 def sanitize_json(obj: Any) -> Any:
@@ -42,11 +46,14 @@ def sanitize_json(obj: Any) -> Any:
     return obj
 
 
-def _write_json(path: Path, payload: Dict[str, Any]) -> None:
+def _write_json(path: Path, payload: Dict[str, Any], compact: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     clean = sanitize_json(payload)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(clean, f, indent=2, allow_nan=False)
+        if compact:
+            json.dump(clean, f, separators=(",", ":"), allow_nan=False)
+        else:
+            json.dump(clean, f, indent=2, allow_nan=False)
 
 
 def _r_dict(row: Dict[str, Any]) -> Dict[str, Optional[float]]:
@@ -230,6 +237,7 @@ def publish_all_json(
     published_dir: Path = PUBLISHED_DIR,
     missing_symbols: Optional[List[str]] = None,
     include_price_structure: bool = True,
+    include_chart_data: bool = True,
 ) -> Dict[str, Any]:
     """Writes all 8 top-level JSON artifacts + per-stock detail JSONs for eligible NIFTY 500 stocks."""
     latest_date = scoring_results["latest_date"]
@@ -484,6 +492,7 @@ def publish_all_json(
     hist_sw = scoring_results["history_trajectories"]["swing"]
     hist_po = scoring_results["history_trajectories"]["positional"]
     market_regime_ctx = compute_nifty500_regime_context(indices_df, as_of_date=latest_date) if include_price_structure else None
+    nifty500_chart_maps = _compute_daily_nifty500_maps(indices_df, as_of_date=latest_date) if include_chart_data else None
 
     generated_details = 0
     for sym, s_row in sw_map.items():
@@ -652,7 +661,16 @@ def publish_all_json(
                 market_regime=market_regime_ctx,
                 as_of_date=latest_date,
             )
-        _write_json(details_dir / f"{sym}.json", detail_payload)
+        if include_chart_data:
+            chart_payload = compute_trend_survival_chart_data(
+                grp,
+                indices_df=indices_df,
+                as_of_date=latest_date,
+                nifty500_maps=nifty500_chart_maps,
+            )
+            if chart_payload is not None:
+                detail_payload["trendSurvivalChart"] = chart_payload
+        _write_json(details_dir / f"{sym}.json", detail_payload, compact=True)
         generated_details += 1
 
     eligible_swing = int((sw_df["eligibilityStatus"] == "Eligible").sum())

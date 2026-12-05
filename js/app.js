@@ -761,6 +761,7 @@
             '</div>' +
           '</div>' +
 
+          '<div id="mits-ms-dd-chart-mount"></div>' +
           '<div id="mits-ms-dd-psc-mount"></div>' +
 
           '<div class="mits-ms-grid-2">' +
@@ -856,6 +857,9 @@
 
       NS.Charts.renderRelativeStrengthChart(viewport.querySelector('#mits-ms-dd-rs-chart'), d.relativeStrengthSeries);
       NS.Charts.renderRankHistoryChart(viewport.querySelector('#mits-ms-dd-rk-chart'), d.rankHistory);
+      if (NS.TrendSurvivalChart) {
+        NS.TrendSurvivalChart.renderCard(viewport.querySelector('#mits-ms-dd-chart-mount'), d, { activeProfile: appState.activeProfile });
+      }
       if (NS.PriceStructureWidget && d.priceStructureContext) {
         NS.PriceStructureWidget.renderCard(viewport.querySelector('#mits-ms-dd-psc-mount'), d);
       }
