@@ -912,6 +912,14 @@
       case 'leaders': renderLeadersPage(viewport); break;
       case 'rising': renderRisingPage(viewport); break;
       case 'survival': renderSurvivalPage(viewport); break;
+      case 'cross-matrix':
+        if (NS.CrossProfileMatrix) {
+          NS.CrossProfileMatrix.renderPage(viewport, {
+            dataBundle: appState.dataBundle,
+            onNavigate: function (pageId, opts) { navigateTo(pageId, opts); }
+          });
+        }
+        break;
       case 'sectors': renderSectorsPage(viewport); break;
       case 'weakening': renderWeakeningPage(viewport); break;
       case 'compare':

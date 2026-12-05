@@ -1,0 +1,187 @@
+/* ==========================================================================
+   MITS 360° – CROSS-PROFILE IMPULSE–FOUNDATION MATRIX (Isolated CSS)
+   Strictly scoped under .mits-ms-root for GitHub Pages and WordPress safety.
+   ========================================================================== */
+
+.mits-ms-root .mits-ms-cpm-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mits-ms-root .mits-ms-cpm-kpi {
+  text-align: left;
+  background: var(--mits-bg-surface);
+  border: 1px solid var(--mits-border-default);
+  border-radius: var(--mits-radius-md);
+  padding: 13px 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color var(--mits-transition), background var(--mits-transition), transform var(--mits-transition);
+}
+
+.mits-ms-root .mits-ms-cpm-kpi:hover {
+  border-color: var(--mits-border-strong);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.mits-ms-root .mits-ms-cpm-kpi.is-selected {
+  border-color: var(--mits-emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.mits-ms-root .mits-ms-cpm-kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-root .mits-ms-cpm-kpi-val {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: var(--mits-font-mono);
+  color: var(--mits-text-primary);
+}
+
+.mits-ms-root .mits-ms-cpm-kpi-rule {
+  font-size: 11px;
+  color: var(--mits-text-muted);
+}
+
+.mits-ms-root .mits-ms-cpm-method {
+  padding: 11px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  background: rgba(59, 130, 246, 0.07);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--mits-text-secondary);
+}
+
+.mits-ms-root .mits-ms-cpm-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.mits-ms-root .mits-ms-cpm-canvas-wrap {
+  position: relative;
+  background: rgba(8, 13, 23, 0.56);
+  border: 1px solid var(--mits-border-subtle);
+  border-radius: var(--mits-radius-sm);
+  padding: 8px;
+  overflow: hidden;
+}
+
+.mits-ms-root .mits-ms-cpm-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mits-ms-root .mits-ms-cpm-dot {
+  cursor: pointer;
+  transition: r 0.12s ease, fill-opacity 0.12s ease;
+}
+
+.mits-ms-root .mits-ms-cpm-detail {
+  background: rgba(8, 13, 23, 0.52);
+  border: 1px solid var(--mits-border-subtle);
+  border-radius: var(--mits-radius-sm);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.mits-ms-root .mits-ms-cpm-detail-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12.5px;
+}
+
+.mits-ms-root .mits-ms-cpm-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--mits-border-subtle);
+}
+
+.mits-ms-root .mits-ms-cpm-badge-impulse {
+  background: rgba(20, 184, 166, 0.15);
+  color: #2dd4bf;
+  border: 1px solid rgba(20, 184, 166, 0.38);
+}
+
+.mits-ms-root .mits-ms-cpm-badge-foundation {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.38);
+}
+
+.mits-ms-root .mits-ms-cpm-badge-cracks {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.38);
+}
+
+.mits-ms-root .mits-ms-cpm-badge-weak {
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--mits-text-secondary);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.mits-ms-root .mits-ms-cpm-badge-incomplete {
+  background: rgba(239, 68, 68, 0.14);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.mits-ms-root .mits-ms-cpm-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--mits-text-secondary);
+  margin-top: 8px;
+}
+
+.mits-ms-root .mits-ms-cpm-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mits-ms-root .mits-ms-cpm-leg-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@media (max-width: 1024px) {
+  .mits-ms-root .mits-ms-cpm-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .mits-ms-root .mits-ms-cpm-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .mits-ms-root .mits-ms-cpm-kpis {
+    grid-template-columns: 1fr;
+  }
+}
