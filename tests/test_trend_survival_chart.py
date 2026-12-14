@@ -100,7 +100,7 @@ class TestTrendSurvivalChartRealData(unittest.TestCase):
         cls.n500_maps = _compute_daily_nifty500_maps(cls.indices_df, as_of_date=cls.latest_date)
 
     def test_representative_nse_cases_and_published_json(self):
-        # DIVISLAB: full 270 sessions, valid structure, aligned regime & benchmark
+        # 1. Latest stored EOD checks (invariant as trading days progress)
         div_df = self.stocks_df[self.stocks_df["symbol"] == "DIVISLAB"]
         div_c = compute_trend_survival_chart_data(div_df, as_of_date=self.latest_date, nifty500_maps=self.n500_maps)
         self.assertEqual(div_c["sessionsCount"], min(270, MAX_CHART_SESSIONS))
@@ -110,16 +110,20 @@ class TestTrendSurvivalChartRealData(unittest.TestCase):
         self.assertIsNotNone(div_c["atrUpper"][-1])
         self.assertIn(div_c["regime"][-1], (0, 1))
 
+        # 2. Pinned historical snapshot (2026-12-04) verifying anomaly & short-history safeguards deterministically
+        pinned_dt = "2026-12-04"
+        pinned_maps = _compute_daily_nifty500_maps(self.indices_df, as_of_date=pinned_dt)
+
         # TECHM: corporate-action anomalies detected & trailing EMA/DMA cleanly suppressed
         techm_df = self.stocks_df[self.stocks_df["symbol"] == "TECHM"]
-        techm_c = compute_trend_survival_chart_data(techm_df, as_of_date=self.latest_date, nifty500_maps=self.n500_maps)
+        techm_c = compute_trend_survival_chart_data(techm_df, as_of_date=pinned_dt, nifty500_maps=pinned_maps)
         self.assertTrue(techm_c["hasDiscontinuities"])
         self.assertGreaterEqual(len(techm_c["discontinuities"]), 1)
         self.assertIsNone(techm_c["ema20"][-1])
 
-        # VAML: shorter history (119 sessions < 126) preserved honestly
+        # VAML: shorter history on 2026-12-04 (119 sessions < 126) preserved honestly
         vaml_df = self.stocks_df[self.stocks_df["symbol"] == "VAML"]
-        vaml_c = compute_trend_survival_chart_data(vaml_df, as_of_date=self.latest_date, nifty500_maps=self.n500_maps)
+        vaml_c = compute_trend_survival_chart_data(vaml_df, as_of_date=pinned_dt, nifty500_maps=pinned_maps)
         self.assertLess(vaml_c["sessionsCount"], MIN_FULL_CONTEXT_SESSIONS)
         self.assertEqual(len(vaml_c["dates"]), vaml_c["sessionsCount"])
 

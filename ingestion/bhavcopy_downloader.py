@@ -286,6 +286,15 @@ class BhavcopyDownloader:
 
         delivery_df = self.fetch_delivery_data(target_date)
         records, actual_date, total_raw = self.parse_udiff_csv(csv_text, allowed_symbols, delivery_df)
+        expected_date = target_date.strftime("%Y-%m-%d")
+        if actual_date != expected_date:
+            logger.error(
+                "Downloaded UDiFF Bhavcopy date mismatch for %s: TradDt=%s (source=%s). Rejecting stale/mismatched file.",
+                expected_date,
+                actual_date,
+                used_url,
+            )
+            return None
 
         found_syms = {r["symbol"] for r in records}
         missing_syms = sorted(allowed_symbols - found_syms) if allowed_symbols else []
@@ -311,7 +320,7 @@ class BhavcopyDownloader:
                 )
             )
 
-        return {
+        result = {
             "trade_date": actual_date,
             "original_filename": original_filename,
             "source_url": used_url,
@@ -324,3 +333,8 @@ class BhavcopyDownloader:
             "downloaded_at_utc": datetime.now(timezone.utc).isoformat(),
             "records": records,
         }
+        if not save_raw_zip:
+            result["_zip_bytes"] = zip_bytes
+            result["_csv_text"] = csv_text
+            result["_delivery_df"] = delivery_df
+        return result

@@ -201,15 +201,34 @@ class TestPriceStructureRealDataAndRegression(unittest.TestCase):
         cls.published_dir = ROOT_DIR / "data" / "published"
 
     def test_real_nse_eod_representative_cases(self):
+        # 1. Dynamic structural invariants on the latest stored EOD session (resilient across daily price action)
         latest_dt = str(self.stocks_df["trade_date"].max())
-        regime = compute_nifty500_regime_context(self.indices_df, as_of_date=latest_dt)
-        self.assertIn(regime["status"], ("BULL_CONSTRUCTIVE", "CORRECTION_CHOP"))
-        self.assertEqual(regime["eodDate"], latest_dt)
+        regime_latest = compute_nifty500_regime_context(self.indices_df, as_of_date=latest_dt)
+        self.assertIn(regime_latest["status"], ("BULL_CONSTRUCTIVE", "CORRECTION_CHOP"))
+        self.assertEqual(regime_latest["eodDate"], latest_dt)
 
-        def get_ctx(sym: str):
+        div_latest = compute_price_structure_context(
+            self.stocks_df[self.stocks_df["symbol"] == "DIVISLAB"],
+            regime_latest,
+            as_of_date=latest_dt,
+        )
+        self.assertEqual(div_latest["dataQuality"]["status"], "VALID")
+        self.assertIsNotNone(div_latest["ema20Extension"])
+        self.assertIsNotNone(div_latest["dma50Extension"])
+        self.assertIsNotNone(div_latest["atr14VolatilityBand"])
+        self.assertIsNotNone(div_latest["resistance20D"])
+
+        # 2. Pinned immutable historical NSE snapshot (2026-12-04) verifying condition-specific edge cases
+        # without breaking when live market prices or session counts advance on subsequent trading days.
+        pinned_dt = "2026-12-04"
+        regime = compute_nifty500_regime_context(self.indices_df, as_of_date=pinned_dt)
+        self.assertIn(regime["status"], ("BULL_CONSTRUCTIVE", "CORRECTION_CHOP"))
+        self.assertEqual(regime["eodDate"], pinned_dt)
+
+        def get_ctx(sym: str, as_of: str = pinned_dt):
             sdf = self.stocks_df[self.stocks_df["symbol"] == sym]
             self.assertFalse(sdf.empty, f"Expected symbol {sym} in historical store")
-            return compute_price_structure_context(sdf, regime, as_of_date=latest_dt)
+            return compute_price_structure_context(sdf, regime, as_of_date=as_of)
 
         # Leader stock -> VALID, above DMA50
         laurus = get_ctx("LAURUSLABS")
@@ -219,13 +238,13 @@ class TestPriceStructureRealDataAndRegression(unittest.TestCase):
         self.assertIsNotNone(laurus["atr14VolatilityBand"])
         self.assertIsNotNone(laurus["resistance20D"])
 
-        # Extended stock (> +2.0 ATR)
+        # Extended stock (> +2.0 ATR on 2026-12-04)
         glen = get_ctx("GLENMARK")
         self.assertEqual(glen["dataQuality"]["status"], "VALID")
         self.assertGreater(glen["ema20Extension"]["atrExtension"], 2.0)
         self.assertEqual(glen["ema20Extension"]["statusLabel"], "EXTENDED – CAUTION")
 
-        # Insufficient history stock (< 126 sessions, VAML has 116 sessions)
+        # Insufficient history stock (< 126 sessions on 2026-12-04, VAML had 119 sessions)
         vaml = get_ctx("VAML")
         self.assertEqual(vaml["dataQuality"]["status"], "INSUFFICIENT_HISTORY")
         self.assertLess(vaml["dataQuality"]["sessionsAvailable"], MIN_HISTORY_SESSIONS)

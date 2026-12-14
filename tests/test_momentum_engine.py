@@ -189,6 +189,113 @@ class TestMomentumSurvivalEngine(unittest.TestCase):
         self.assertIn("https://ganistock-ops.github.io/MITS-Momentum-Survival-Engine/data/published", wp_txt)
         self.assertIn("manifest.json", wp_txt)
 
+    def test_weekend_holiday_and_latest_available_date_resolution(self):
+        from datetime import timedelta
+        from engine.pipeline import _find_latest_trading_bhavcopy, run_pipeline
+
+        # 1. Weekend non-trading day must short-circuit cleanly without network download or mutating store/universe
+        expected_latest = HistoricalStore().get_latest_stock_date()
+        with patch.object(Nifty500Universe, "refresh_from_nse") as mock_ref, \
+             patch.object(BhavcopyDownloader, "download_eod") as mock_bhav:
+            for dt in (date(2026, 12, 12), date(2026, 12, 13)):  # Saturday, Sunday
+                res = run_pipeline(mode="daily", target_date=dt, latest_available=False)
+                self.assertEqual(res["status"], "NO_NEW_EOD_AVAILABLE")
+                self.assertEqual(res["reason"], "WEEKEND_NON_TRADING_DAY")
+                self.assertEqual(res["latest_historical_date"], expected_latest)
+            mock_ref.assert_not_called()
+            mock_bhav.assert_not_called()
+
+        # 2. Friday-to-Monday & extended NSE holiday gap with --latest-available
+        class _FakeBhav:
+            def __init__(self, avail_dates):
+                self.avail = set(avail_dates)
+            def download_eod(self, d, allowed_symbols=None, save_raw_zip=True):
+                if d.weekday() < 5 and d in self.avail:
+                    return {"trade_date": d.strftime("%Y-%m-%d"), "records": [{"symbol": "INFY"}]}
+                return None
+
+        class _FakeIdx:
+            def __init__(self, avail_dates):
+                self.avail = set(avail_dates)
+            def download_eod(self, d):
+                if d.weekday() < 5 and d in self.avail:
+                    return [{"index_symbol": "NIFTY 500", "trade_date": d.strftime("%Y-%m-%d"), "close": 23000.0}]
+                return None
+
+        # Extended long weekend: Thu Dec 24 & Fri Dec 25 & Mon Dec 28 holiday -> Mon Dec 28 finds Wed Dec 23
+        wed = date(2026, 12, 23)
+        b_res, i_res = _find_latest_trading_bhavcopy(
+            _FakeBhav({wed}),
+            _FakeIdx({wed}),
+            start_date=date(2026, 12, 28),
+            allowed_symbols={"INFY"},
+        )
+        self.assertIsNotNone(b_res)
+        self.assertEqual(b_res["trade_date"], "2026-12-23")
+        self.assertIsNotNone(i_res)
+
+        # Normal Tue->Fri & Fri->Mon resolution when latest session IS available on Monday Dec 14
+        mon = date(2026, 12, 14)
+        b_mon, i_mon = _find_latest_trading_bhavcopy(
+            _FakeBhav({date(2026, 12, 11), mon}),
+            _FakeIdx({date(2026, 12, 11), mon}),
+            start_date=mon,
+            allowed_symbols={"INFY"},
+        )
+        self.assertEqual(b_mon["trade_date"], "2026-12-14")
+
+        # Delayed Index CSV when Bhavcopy is already published -> refuses older fallback
+        b_delay, i_delay = _find_latest_trading_bhavcopy(
+            _FakeBhav({date(2026, 12, 11), mon}),
+            _FakeIdx({date(2026, 12, 11)}),
+            start_date=mon,
+            allowed_symbols={"INFY"},
+        )
+        self.assertIsNone(b_delay)
+        self.assertIsNone(i_delay)
+
+    def test_partial_index_delay_aborts_atomically_and_recovers_idempotently(self):
+        from engine.pipeline import run_pipeline
+
+        expected_latest = HistoricalStore().get_latest_stock_date()
+        # Simulate Dec 08 incident: Bhavcopy published while Index CSV is delayed (None or missing NIFTY 500)
+        fake_bhav = {
+            "trade_date": "2026-12-14",
+            "original_filename": "BhavCopy_NSE_CM_0_0_0_20261214_F_0000.csv.zip",
+            "source_url": "https://example.invalid",
+            "total_raw": 1,
+            "equity_records": 1,
+            "missing_symbols": [],
+            "missing_symbols_count": 0,
+            "checksum": "abc",
+            "records": [{"symbol": "INFY", "trade_date": "2026-12-14", "open": 100, "high": 102, "low": 99, "close": 101, "volume": 1000}],
+        }
+        with patch.object(Nifty500Universe, "refresh_from_nse") as mock_ref, \
+             patch.object(BhavcopyDownloader, "download_eod", return_value=dict(fake_bhav)), \
+             patch.object(BhavcopyDownloader, "preserve_raw_zip") as mock_zip, \
+             patch.object(IndexDownloader, "download_eod", return_value=None), \
+             patch.object(HistoricalStore, "append_stock_records") as mock_app:
+            res = run_pipeline(mode="daily", target_date=date(2026, 12, 14), latest_available=False)
+            self.assertEqual(res["status"], "NO_NEW_EOD_AVAILABLE")
+            self.assertEqual(res["reason"], "INDEX_EOD_UNAVAILABLE")
+            self.assertEqual(res["latest_historical_date"], expected_latest)
+            mock_ref.assert_not_called()
+            mock_zip.assert_not_called()
+            mock_app.assert_not_called()
+
+    def test_bhavcopy_traddt_mismatch_rejected(self):
+        # Downloaded ZIP labeled for target_date but containing older TradDt must be rejected
+        csv_body = (
+            "TradDt,TckrSymb,SctySrs,OpnPric,HghPric,LwPric,ClsPric,PrvsClsgPric,TtlTradgVol,TtlTrfVal,TtlNbOfTxsExctd\n"
+            "2026-12-11,INFY,EQ,1850,1880,1840,1875,1845,5000000,9375000000,120000\n"
+        )
+        zip_bytes = _make_sample_udiff_zip(csv_body)
+        dl = BhavcopyDownloader()
+        with patch.object(dl, "download_with_retry", return_value=zip_bytes), \
+             patch.object(dl, "fetch_delivery_data", return_value=None):
+            res = dl.download_eod(date(2026, 12, 14), allowed_symbols={"INFY"}, save_raw_zip=False)
+            self.assertIsNone(res)
+
 
 if __name__ == "__main__":
     unittest.main()
