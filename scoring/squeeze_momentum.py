@@ -67,6 +67,48 @@ def evaluate_bollinger_breakout(
     }
 
 
+def is_first_bullish_breakout(
+    closes: np.ndarray,
+    opens: Optional[np.ndarray],
+    length: int = BB_LENGTH,
+    std_mult: float = BB_STD_MULT,
+) -> bool:
+    """
+    Checks additive First Bullish Upper BB Breakout criteria:
+      - Previous EOD candle (t-1): Previous Close <= Previous Upper BB (20, 1.0)
+      - Current EOD candle  (t)  : Current Close > Current Upper BB (20, 1.0)
+                                   AND Current Close > Current Open (bullish candle)
+    Requires at least `length + 1` valid positive closes (so both t and t-1 have a full
+    20-session Bollinger window) and a valid positive finite Current Open.
+    """
+    if closes is None or opens is None or len(closes) == 0 or len(opens) != len(closes):
+        return False
+
+    c_arr = np.asarray(closes, dtype=float)
+    o_arr = np.asarray(opens, dtype=float)
+    valid_mask = np.isfinite(c_arr) & (c_arr > 0.0)
+    valid_c = c_arr[valid_mask]
+    valid_o = o_arr[valid_mask]
+
+    if len(valid_c) < length + 1:
+        return False
+
+    cur_open = float(valid_o[-1])
+    cur_close = float(valid_c[-1])
+    if not (math.isfinite(cur_open) and cur_open > 0.0 and cur_close > cur_open):
+        return False
+
+    cur_bb = evaluate_bollinger_breakout(valid_c, length=length, std_mult=std_mult)
+    if cur_bb is None or not cur_bb["is_breakout"]:
+        return False
+
+    prev_bb = evaluate_bollinger_breakout(valid_c[:-1], length=length, std_mult=std_mult)
+    if prev_bb is None:
+        return False
+
+    return not prev_bb["is_breakout"]
+
+
 def compute_squeeze_momentum_snapshot(
     stocks_df: Optional[pd.DataFrame],
     meta_df: Optional[pd.DataFrame],
@@ -110,19 +152,24 @@ def compute_squeeze_momentum_snapshot(
     sub["symbol"] = sub["symbol"].astype(str).str.strip().str.upper()
     sub = sub.sort_values(["symbol", "trade_date"]).drop_duplicates(subset=["symbol", "trade_date"], keep="last")
 
-    grouped: Dict[str, np.ndarray] = {}
+    grouped_closes: Dict[str, np.ndarray] = {}
+    grouped_opens: Dict[str, Optional[np.ndarray]] = {}
+    has_open_col = "open" in sub.columns
     for sym, grp in sub.groupby("symbol", sort=False):
-        grouped[str(sym)] = grp["close"].to_numpy(dtype=float)
+        s_key = str(sym)
+        grouped_closes[s_key] = grp["close"].to_numpy(dtype=float)
+        grouped_opens[s_key] = grp["open"].to_numpy(dtype=float) if has_open_col else None
 
-    target_symbols = sorted(sym_meta.keys()) if sym_meta else sorted(grouped.keys())
+    target_symbols = sorted(sym_meta.keys()) if sym_meta else sorted(grouped_closes.keys())
     rsi_lookup = rsi14_map or {}
 
     qualifying: List[Dict[str, Any]] = []
     insufficient_count = 0
+    first_bullish_count = 0
     sector_counts: Dict[str, int] = {}
 
     for sym in target_symbols:
-        closes = grouped.get(sym)
+        closes = grouped_closes.get(sym)
         if closes is None:
             insufficient_count += 1
             continue
@@ -132,6 +179,11 @@ def compute_squeeze_momentum_snapshot(
             continue
         if not bb["is_breakout"]:
             continue
+
+        opens = grouped_opens.get(sym)
+        first_bull = is_first_bullish_breakout(closes, opens, length=length, std_mult=std_mult)
+        if first_bull:
+            first_bullish_count += 1
 
         info = sym_meta.get(sym, {"companyName": sym, "sector": "Unmapped"})
         sec = info["sector"] or "Unmapped"
@@ -157,6 +209,7 @@ def compute_squeeze_momentum_snapshot(
                 "lowerBand": round(bb["lower_band"], 2),
                 "rsi14": rsi_val,
                 "distAboveUpperPct": round(bb["dist_above_upper_pct"], 2),
+                "isFirstBullishBreakout": bool(first_bull),
                 "eodDate": str(as_of_date),
             }
         )
@@ -171,6 +224,7 @@ def compute_squeeze_momentum_snapshot(
         "summary": {
             "universeEvaluated": len(target_symbols),
             "qualifyingCount": len(qualifying),
+            "firstBullishCount": first_bullish_count,
             "insufficientHistoryCount": insufficient_count,
             "sectorsRepresented": len(sector_counts),
         },

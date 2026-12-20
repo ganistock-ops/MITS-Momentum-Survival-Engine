@@ -15,6 +15,7 @@
   var sqState = {
     search: '',
     sector: 'ALL',
+    breakoutType: 'ALL', // 'ALL' | 'FIRST_BULLISH'
     rsiLevel: 'ANY', // 'ANY' | 'BELOW_70' | 'CUSTOM'
     rsiMin: '',
     rsiMax: '',
@@ -77,6 +78,7 @@
         if (sym.indexOf(q) === -1 && comp.indexOf(q) === -1) return false;
       }
       if (sec !== 'ALL' && r.sector !== sec) return false;
+      if ((st.breakoutType || 'ALL') === 'FIRST_BULLISH' && r.isFirstBullishBreakout !== true) return false;
       if (rsiMode !== 'ANY') {
         if (!isValidRsi(r.rsi14)) return false;
         if (rsiMode === 'BELOW_70' && !(r.rsi14 < 70)) return false;
@@ -332,6 +334,13 @@
                 '</select>' +
               '</div>' +
               '<div class="mits-ms-sqm-field">' +
+                '<label class="mits-ms-sqm-field-label" for="mits-ms-sqm-breakout">Breakout Type</label>' +
+                '<select id="mits-ms-sqm-breakout" class="mits-ms-select">' +
+                  '<option value="ALL"' + ((sqState.breakoutType || 'ALL') === 'ALL' ? ' selected' : '') + '>All Breakouts</option>' +
+                  '<option value="FIRST_BULLISH"' + (sqState.breakoutType === 'FIRST_BULLISH' ? ' selected' : '') + '>First Bullish Breakout</option>' +
+                '</select>' +
+              '</div>' +
+              '<div class="mits-ms-sqm-field">' +
                 '<label class="mits-ms-sqm-field-label" for="mits-ms-sqm-rsi">RSI Level (14)</label>' +
                 '<select id="mits-ms-sqm-rsi" class="mits-ms-select">' +
                   '<option value="ANY"' + (sqState.rsiLevel === 'ANY' ? ' selected' : '') + '>Any RSI</option>' +
@@ -363,6 +372,7 @@
     function resetFilters() {
       sqState.search = '';
       sqState.sector = 'ALL';
+      sqState.breakoutType = 'ALL';
       sqState.rsiLevel = 'ANY';
       sqState.rsiMin = '';
       sqState.rsiMax = '';
@@ -391,6 +401,15 @@
     if (sectorEl) {
       sectorEl.addEventListener('change', function (e) {
         sqState.sector = e.target.value || 'ALL';
+        sqState.page = 1;
+        renderView(viewport, context);
+      });
+    }
+
+    var breakoutEl = viewport.querySelector('#mits-ms-sqm-breakout');
+    if (breakoutEl) {
+      breakoutEl.addEventListener('change', function (e) {
+        sqState.breakoutType = e.target.value || 'ALL';
         sqState.page = 1;
         renderView(viewport, context);
       });

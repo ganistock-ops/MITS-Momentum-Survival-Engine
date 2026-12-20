@@ -28,6 +28,7 @@ from scoring.squeeze_momentum import (
     BB_STD_MULT,
     compute_squeeze_momentum_snapshot,
     evaluate_bollinger_breakout,
+    is_first_bullish_breakout,
 )
 from scripts.validate_published_json import validate_published_outputs
 
@@ -124,6 +125,49 @@ class TestSqueezeMomentumUnit(unittest.TestCase):
         self.assertGreater(by_sym["SYM_OK"]["close"], by_sym["SYM_OK"]["upperBand"])
         self.assertGreater(by_sym["SYM_OK"]["distAboveUpperPct"], 0.0)
 
+    def test_first_bullish_breakout_and_consecutive_rearm_rules(self):
+        # 21+ bars covering all edge cases:
+        # 1. First bullish breakout: t-1 close <= t-1 upperBB, t close > t upperBB & t close > t open
+        #    (both tiny bullish body & open above upperBB still qualify as long as close > open!)
+        base_20 = np.full(20, 100.0, dtype=float)
+        # t-1 close == 100.0 == upperBB -> not a breakout; at t: open=101, close=115 (> upper, > open)
+        closes_first = np.append(base_20, [115.0])
+        opens_first = np.append(np.full(20, 100.0), [101.0])
+        self.assertTrue(is_first_bullish_breakout(closes_first, opens_first))
+
+        # Open already above upperBB (e.g. open=114.9, close=115.0, tiny +0.09% body) -> STILL qualifies!
+        opens_gap_above = np.append(np.full(20, 100.0), [114.9])
+        self.assertTrue(is_first_bullish_breakout(closes_first, opens_gap_above))
+
+        # 2. Bearish candle (close <= open) -> MUST BE EXCLUDED even though prev_close <= prev_upper and cur_close > cur_upper
+        opens_bear = np.append(np.full(20, 100.0), [118.0])
+        self.assertFalse(is_first_bullish_breakout(closes_first, opens_bear))
+        # Doji (close == open) -> excluded
+        opens_doji = np.append(np.full(20, 100.0), [115.0])
+        self.assertFalse(is_first_bullish_breakout(closes_first, opens_doji))
+
+        # 3. Consecutive close above upperBB -> t-1 ALREADY closed above upperBB, so t must be EXCLUDED!
+        closes_consec = np.append(base_20, [115.0, 125.0])
+        opens_consec = np.append(np.full(20, 100.0), [101.0, 116.0])
+        self.assertFalse(is_first_bullish_breakout(closes_consec, opens_consec))
+
+        # 4. Return to <= upperBB then break out bullish again -> RE-ARMS cleanly!
+        # Rebuild 20 bars around 100, break out at t-2 (120), pull back below upperBB at t-1 (90),
+        # then break out bullish again at t (130, open 95) -> True!
+        closes_rearm = np.concatenate([np.full(20, 100.0), [120.0, 90.0, 130.0]])
+        opens_rearm = np.concatenate([np.full(20, 100.0), [101.0, 118.0, 95.0]])
+        prev_bb = evaluate_bollinger_breakout(closes_rearm[:-1])
+        cur_bb = evaluate_bollinger_breakout(closes_rearm)
+        self.assertIsNotNone(prev_bb)
+        self.assertFalse(prev_bb["is_breakout"])
+        self.assertTrue(cur_bb["is_breakout"])
+        self.assertTrue(is_first_bullish_breakout(closes_rearm, opens_rearm))
+
+        # 5. Exact 20 bars (missing 21st prior window) or invalid/NaN open -> safe False
+        self.assertFalse(is_first_bullish_breakout(np.append(np.full(19, 100.0), [115.0]), np.full(20, 100.0)))
+        self.assertFalse(is_first_bullish_breakout(closes_first, np.append(np.full(20, 100.0), [np.nan])))
+        self.assertFalse(is_first_bullish_breakout(closes_first, np.append(np.full(20, 100.0), [0.0])))
+
 
 class TestSqueezeMomentumRealDataAndPublisher(unittest.TestCase):
     @classmethod
@@ -160,7 +204,12 @@ class TestSqueezeMomentumRealDataAndPublisher(unittest.TestCase):
             self.assertEqual(p["upperBand"], rec["upperBand"])
             self.assertEqual(p["distAboveUpperPct"], rec["distAboveUpperPct"])
             self.assertEqual(p["rsi14"], rec["rsi14"])
+            self.assertEqual(p["isFirstBullishBreakout"], rec["isFirstBullishBreakout"])
             self.assertGreater(p["close"], p["upperBand"])
+        self.assertEqual(
+            sq_json["summary"]["firstBullishCount"],
+            sum(1 for r in sq_json["records"] if r.get("isFirstBullishBreakout") is True),
+        )
 
         # Validate complete published bundle (including squeeze_momentum.json & manifest endpoint registration)
         val_summary = validate_published_outputs(self.published_dir)
