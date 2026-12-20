@@ -20,6 +20,7 @@ REQUIRED_FILES = [
     "momentum_survival.json",
     "sector_momentum.json",
     "momentum_weakening.json",
+    "squeeze_momentum.json",
 ]
 
 

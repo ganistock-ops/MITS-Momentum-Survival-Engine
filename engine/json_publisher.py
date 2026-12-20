@@ -22,6 +22,11 @@ from scoring.price_structure_context import (
     compute_price_structure_context,
 )
 from scoring.profiles import MODULE_WEIGHTS
+from scoring.squeeze_momentum import (
+    BB_LENGTH,
+    BB_STD_MULT,
+    compute_squeeze_momentum_snapshot,
+)
 from scoring.trend_survival_chart import (
     _compute_daily_nifty500_maps,
     compute_trend_survival_chart_data,
@@ -299,6 +304,34 @@ def publish_all_json(
     _write_json(
         published_dir / "momentum_leaders.json",
         {"meta": base_meta, "profile": "combined", "records": combined_rows},
+    )
+
+    # 4b. squeeze_momentum.json (Independent Bollinger Bands 20, 1.0 EOD breakout scanner)
+    squeeze_snap = compute_squeeze_momentum_snapshot(
+        stocks_df=stocks_df,
+        meta_df=sw_df,
+        as_of_date=latest_date,
+        rsi14_map=rsi14_map,
+        length=BB_LENGTH,
+        std_mult=BB_STD_MULT,
+    )
+    _write_json(
+        published_dir / "squeeze_momentum.json",
+        {
+            "meta": base_meta,
+            "indicator": {
+                "name": "Bollinger Bands Upper Breakout",
+                "basis": "SMA",
+                "length": BB_LENGTH,
+                "stdDevMult": BB_STD_MULT,
+                "stdDevMethod": "population_ddof_0",
+                "condition": "close > upperBand",
+            },
+            "summary": squeeze_snap["summary"],
+            "availableSectors": squeeze_snap["availableSectors"],
+            "sectorBreakdown": squeeze_snap["sectorBreakdown"],
+            "records": squeeze_snap["records"],
+        },
     )
 
     # 5. momentum_rising.json
@@ -705,6 +738,7 @@ def publish_all_json(
             "momentum_survival.json",
             "sector_momentum.json",
             "momentum_weakening.json",
+            "squeeze_momentum.json",
         ],
     }
     _write_json(published_dir / "manifest.json", manifest_payload)
@@ -717,5 +751,6 @@ def publish_all_json(
         "eligiblePositional": eligible_pos,
         "stockDetailsGenerated": generated_details,
         "sectorsCount": len(sec_rows),
+        "squeezeQualifyingCount": squeeze_snap["summary"]["qualifyingCount"],
         "missingSymbolsCount": len(miss_list),
     }

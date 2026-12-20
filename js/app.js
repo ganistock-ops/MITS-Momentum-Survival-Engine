@@ -920,6 +920,14 @@
           });
         }
         break;
+      case 'squeeze-momentum':
+        if (NS.SqueezeMomentum) {
+          NS.SqueezeMomentum.renderPage(viewport, {
+            dataBundle: appState.dataBundle,
+            onNavigate: function (pageId, opts) { navigateTo(pageId, opts); }
+          });
+        }
+        break;
       case 'sectors': renderSectorsPage(viewport); break;
       case 'weakening': renderWeakeningPage(viewport); break;
       case 'compare':

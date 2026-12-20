@@ -27,6 +27,7 @@
         momentumSurvival: 'momentum_survival.json',
         sectorMomentum: 'sector_momentum.json',
         momentumWeakening: 'momentum_weakening.json',
+        squeezeMomentum: 'squeeze_momentum.json',
         stockDetailsDir: 'stock_details'
       },
       staleThresholdDays: 5,
@@ -263,6 +264,37 @@
               weakening: results[6].data
             }
           };
+        });
+      });
+    },
+    loadSqueezeMomentumData: function (expectedEodDate) {
+      var ep = getConfig().endpoints;
+      var file = ep.squeezeMomentum || 'squeeze_momentum.json';
+      var ensureToken = runtimeState.activeCacheToken
+        ? Promise.resolve({ ok: true })
+        : loadJsonResource(ep.manifest || 'manifest.json', { bustNow: true }).then(function (manRes) {
+            if (!manRes.ok) return manRes;
+            var manifest = manRes.data;
+            if (manifest.publicationStatus !== 'PUBLISHED' || !manifest.eodDate) {
+              return { ok: false, errorType: 'INVALID_MANIFEST', message: 'Latest EOD data unavailable. Publication manifest is incomplete.' };
+            }
+            runtimeState.activeCacheToken = manifest.cacheBustToken || manifest.eodDate || String(Date.now());
+            return { ok: true, manifestDate: manifest.eodDate };
+          });
+
+      return ensureToken.then(function (tokRes) {
+        if (!tokRes.ok) return tokRes;
+        return loadJsonResource(file).then(function (res) {
+          if (!res.ok) return res;
+          var targetDate = expectedEodDate || tokRes.manifestDate || '';
+          if (targetDate && res.data.meta && res.data.meta.eodDate !== targetDate) {
+            return {
+              ok: false,
+              errorType: 'EOD_MISMATCH',
+              message: 'Latest EOD data unavailable. Squeeze Momentum date (' + res.data.meta.eodDate + ') mismatches manifest (' + targetDate + ').'
+            };
+          }
+          return res;
         });
       });
     },

@@ -13,6 +13,7 @@
     rising: { title: 'Momentum Rising', kicker: 'Rank Acceleration & Category Upgrades' },
     survival: { title: 'Momentum Survival', kicker: 'Drawdown Resilience & Recovery' },
     'cross-matrix': { title: 'Cross-Profile Matrix', kicker: 'Impulse vs Foundation - Swing (2-8W) x Positional (3-12M)' },
+    'squeeze-momentum': { title: 'Squeeze Momentum', kicker: 'Bollinger Bands (20, 1.0) - Daily EOD Upper-Band Breakouts' },
     sectors: { title: 'Sector Momentum', kicker: 'Sector Leadership & Breadth' },
     weakening: { title: 'Momentum Weakening', kicker: 'Deterioration, Exhaustion & Breakdowns' },
     compare: { title: 'Stock Comparison', kicker: 'Side-by-Side EOD Intelligence' },
