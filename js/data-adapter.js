@@ -306,6 +306,10 @@
       var ep = getConfig().endpoints;
       return loadLazyEodFeed(ep.darvasBox || 'darvas_box.json', 'Darvas Box', expectedEodDate);
     },
+    loadVcpMomentumData: function (expectedEodDate) {
+      var ep = getConfig().endpoints;
+      return loadLazyEodFeed(ep.vcpMomentum || 'vcp_momentum.json', 'VCP Momentum', expectedEodDate);
+    },
     loadStockDetail: function (symbol) {
       var ep = getConfig().endpoints;
       var cleanSym = String(symbol || '').trim().toUpperCase();

@@ -22,6 +22,7 @@ REQUIRED_FILES = [
     "momentum_weakening.json",
     "squeeze_momentum.json",
     "darvas_box.json",
+    "vcp_momentum.json",
 ]
 
 

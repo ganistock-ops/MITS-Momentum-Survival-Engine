@@ -41,6 +41,16 @@ from scoring.trend_survival_chart import (
     _compute_daily_nifty500_maps,
     compute_trend_survival_chart_data,
 )
+from scoring.vcp_momentum import (
+    VCP_BREAKOUT_VOL_CONFIRM_MULT,
+    VCP_DRYUP_MAX_RATIO,
+    VCP_MAX_FINAL_DEPTH_PCT,
+    VCP_MIN_HISTORY,
+    VCP_NEAR_PIVOT_PCT,
+    VCP_PIVOT_K,
+    VCP_POST_BREAKOUT_STOP_PCT,
+    compute_vcp_momentum_snapshot,
+)
 
 
 def sanitize_json(obj: Any) -> Any:
@@ -369,6 +379,39 @@ def publish_all_json(
             "summary": darvas_snap["summary"],
             "availableSectors": darvas_snap["availableSectors"],
             "records": darvas_snap["records"],
+        },
+    )
+
+    # 4d. vcp_momentum.json (Independent causal Mark Minervini VCP EOD scanner)
+    vcp_snap = compute_vcp_momentum_snapshot(
+        stocks_df=stocks_df,
+        meta_df=sw_df,
+        as_of_date=latest_date,
+        rsi14_map=rsi14_map,
+    )
+    _write_json(
+        published_dir / "vcp_momentum.json",
+        {
+            "meta": base_meta,
+            "methodology": {
+                "name": "MITS VCP Momentum Scanner",
+                "minCleanSessions": VCP_MIN_HISTORY,
+                "causalPivotK": VCP_PIVOT_K,
+                "maxFinalContractionDepthPct": VCP_MAX_FINAL_DEPTH_PCT,
+                "maxDryupRatio": VCP_DRYUP_MAX_RATIO,
+                "nearPivotBandPct": VCP_NEAR_PIVOT_PCT,
+                "breakoutVolumeConfirmMult": VCP_BREAKOUT_VOL_CONFIRM_MULT,
+                "volumeConfirmMandatoryForBreakout": False,
+                "breakoutCondition": "completed EOD close > confirmed VCP Pivot AND close > SMA50",
+                "mitsPostBreakoutStopPct": VCP_POST_BREAKOUT_STOP_PCT,
+                "postBreakoutInvalidationRule": (
+                    "EOD Close < final contraction low OR EOD Close < 0.96 * Pivot "
+                    "(4% pivot rule is an additional MITS risk-management rule, not an original Minervini VCP rule)"
+                ),
+            },
+            "summary": vcp_snap["summary"],
+            "availableSectors": vcp_snap["availableSectors"],
+            "records": vcp_snap["records"],
         },
     )
 
@@ -778,6 +821,7 @@ def publish_all_json(
             "momentum_weakening.json",
             "squeeze_momentum.json",
             "darvas_box.json",
+            "vcp_momentum.json",
         ],
     }
     _write_json(published_dir / "manifest.json", manifest_payload)
@@ -792,5 +836,6 @@ def publish_all_json(
         "sectorsCount": len(sec_rows),
         "squeezeQualifyingCount": squeeze_snap["summary"]["qualifyingCount"],
         "darvasBreakoutConfirmedCount": darvas_snap["summary"]["breakoutConfirmedCount"],
+        "vcpBreakoutConfirmedCount": vcp_snap["summary"]["breakoutConfirmedCount"],
         "missingSymbolsCount": len(miss_list),
     }

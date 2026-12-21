@@ -40,6 +40,7 @@
       momentumWeakening: 'momentum_weakening.json',
       squeezeMomentum: 'squeeze_momentum.json',
       darvasBox: 'darvas_box.json',
+      vcpMomentum: 'vcp_momentum.json',
       stockDetailsDir: 'stock_details'
     },
 

@@ -161,7 +161,7 @@ jobs:
           python -c "
           import urllib.request, json, time
           base = '${BASE_URL}'
-          for ep in ['manifest.json', 'market_overview.json', 'swing_rankings.json', 'positional_rankings.json', 'sector_momentum.json', 'squeeze_momentum.json', 'darvas_box.json']:
+          for ep in ['manifest.json', 'market_overview.json', 'swing_rankings.json', 'positional_rankings.json', 'sector_momentum.json', 'squeeze_momentum.json', 'darvas_box.json', 'vcp_momentum.json']:
               url = f'{base}/{ep}?t={int(time.time())}'
               with urllib.request.urlopen(url, timeout=15) as r:
                   assert r.status == 200, f'HTTP {r.status} for {url}'
