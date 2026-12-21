@@ -39,6 +39,7 @@
       sectorMomentum: 'sector_momentum.json',
       momentumWeakening: 'momentum_weakening.json',
       squeezeMomentum: 'squeeze_momentum.json',
+      darvasBox: 'darvas_box.json',
       stockDetailsDir: 'stock_details'
     },
 

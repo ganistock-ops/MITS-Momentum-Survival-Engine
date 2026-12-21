@@ -1,0 +1,217 @@
+/* MITS 360 - Darvas Box Scanner (Daily EOD State Machine) */
+.mits-ms-root .mits-ms-db-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.mits-ms-root .mits-ms-db-kpi {
+  background: var(--mits-bg-surface);
+  border: 1px solid var(--mits-border-default);
+  border-radius: var(--mits-radius-md);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color var(--mits-transition), background var(--mits-transition);
+}
+.mits-ms-root .mits-ms-db-kpi:hover {
+  border-color: var(--mits-border-strong);
+  background: rgba(255, 255, 255, 0.03);
+}
+.mits-ms-root .mits-ms-db-kpi.is-active {
+  border-color: var(--mits-emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.mits-ms-root .mits-ms-db-kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mits-text-secondary);
+}
+.mits-ms-root .mits-ms-db-kpi-val {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: var(--mits-font-mono);
+  color: var(--mits-text-primary);
+}
+.mits-ms-root .mits-ms-db-kpi-sub {
+  font-size: 11px;
+  color: var(--mits-text-muted);
+}
+.mits-ms-root .mits-ms-db-method {
+  padding: 11px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  background: rgba(59, 130, 246, 0.08);
+  font-size: 12px;
+  color: var(--mits-text-secondary);
+  line-height: 1.5;
+}
+.mits-ms-root .mits-ms-db-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.mits-ms-root .mits-ms-db-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--mits-radius-sm);
+  border: 1px solid var(--mits-border-default);
+  background: var(--mits-bg-surface);
+  color: var(--mits-text-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color var(--mits-transition), background var(--mits-transition), color var(--mits-transition);
+}
+.mits-ms-root .mits-ms-db-tab:hover {
+  border-color: var(--mits-border-strong);
+  color: var(--mits-text-primary);
+}
+.mits-ms-root .mits-ms-db-tab.is-active {
+  border-color: var(--mits-emerald);
+  background: rgba(16, 185, 129, 0.14);
+  color: #6ee7b7;
+}
+.mits-ms-root .mits-ms-db-tab-count {
+  font-family: var(--mits-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--mits-text-primary);
+}
+.mits-ms-root .mits-ms-db-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+.mits-ms-root .mits-ms-db-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.mits-ms-root .mits-ms-db-field-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--mits-text-muted);
+}
+.mits-ms-root .mits-ms-db-table th,
+.mits-ms-root .mits-ms-db-table td {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.mits-ms-root .mits-ms-db-table th {
+  white-space: normal;
+  line-height: 1.25;
+}
+.mits-ms-root .mits-ms-db-dist-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-family: var(--mits-font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.mits-ms-root .mits-ms-db-vol-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+.mits-ms-root .mits-ms-db-vol-badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.mits-ms-root .mits-ms-db-vol-badge.is-confirmed {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.32);
+}
+.mits-ms-root .mits-ms-db-vol-badge.is-normal {
+  color: var(--mits-text-muted);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--mits-border-default);
+}
+.mits-ms-root .mits-ms-db-status-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.mits-ms-root .mits-ms-db-status-pill.is-breakout {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+.mits-ms-root .mits-ms-db-status-pill.is-confirmed {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.34);
+}
+.mits-ms-root .mits-ms-db-status-pill.is-forming {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+}
+.mits-ms-root .mits-ms-db-status-pill.is-invalidated {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.34);
+}
+.mits-ms-root .mits-ms-db-fresh-pill {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #022c22;
+  background: #34d399;
+}
+@media (max-width: 960px) {
+  .mits-ms-root .mits-ms-db-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .mits-ms-root .mits-ms-db-kpis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mits-ms-root .mits-ms-db-tabs {
+    width: 100%;
+  }
+  .mits-ms-root .mits-ms-db-tab {
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+  .mits-ms-root .mits-ms-db-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .mits-ms-root .mits-ms-db-field,
+  .mits-ms-root .mits-ms-db-field .mits-ms-input,
+  .mits-ms-root .mits-ms-db-field .mits-ms-select {
+    width: 100%;
+  }
+}

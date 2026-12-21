@@ -928,6 +928,14 @@
           });
         }
         break;
+      case 'darvas-box':
+        if (NS.DarvasBox) {
+          NS.DarvasBox.renderPage(viewport, {
+            dataBundle: appState.dataBundle,
+            onNavigate: function (pageId, opts) { navigateTo(pageId, opts); }
+          });
+        }
+        break;
       case 'sectors': renderSectorsPage(viewport); break;
       case 'weakening': renderWeakeningPage(viewport); break;
       case 'compare':

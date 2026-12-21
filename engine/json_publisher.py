@@ -22,6 +22,16 @@ from scoring.price_structure_context import (
     compute_price_structure_context,
 )
 from scoring.profiles import MODULE_WEIGHTS
+from scoring.darvas_box import (
+    DARVAS_BOTTOM_CONFIRM_SESSIONS,
+    DARVAS_MAX_BOX_DURATION,
+    DARVAS_MAX_BOX_HEIGHT_PCT,
+    DARVAS_MIN_BOX_HEIGHT_PCT,
+    DARVAS_SEED_HIGH_LOOKBACK,
+    DARVAS_TOP_CONFIRM_SESSIONS,
+    DARVAS_VOL_CONFIRM_MULT,
+    compute_darvas_box_snapshot,
+)
 from scoring.squeeze_momentum import (
     BB_LENGTH,
     BB_STD_MULT,
@@ -331,6 +341,34 @@ def publish_all_json(
             "availableSectors": squeeze_snap["availableSectors"],
             "sectorBreakdown": squeeze_snap["sectorBreakdown"],
             "records": squeeze_snap["records"],
+        },
+    )
+
+    # 4c. darvas_box.json (Independent causal Darvas Box EOD scanner)
+    darvas_snap = compute_darvas_box_snapshot(
+        stocks_df=stocks_df,
+        meta_df=sw_df,
+        as_of_date=latest_date,
+    )
+    _write_json(
+        published_dir / "darvas_box.json",
+        {
+            "meta": base_meta,
+            "methodology": {
+                "name": "MITS Darvas Box EOD Scanner",
+                "seedHighLookback": DARVAS_SEED_HIGH_LOOKBACK,
+                "topConfirmSessions": DARVAS_TOP_CONFIRM_SESSIONS,
+                "bottomConfirmSessions": DARVAS_BOTTOM_CONFIRM_SESSIONS,
+                "minBoxHeightPct": DARVAS_MIN_BOX_HEIGHT_PCT,
+                "maxBoxHeightPct": DARVAS_MAX_BOX_HEIGHT_PCT,
+                "maxBoxDuration": DARVAS_MAX_BOX_DURATION,
+                "volumeConfirmMult": DARVAS_VOL_CONFIRM_MULT,
+                "volumeConfirmMandatoryForBreakout": False,
+                "breakoutCondition": "completed EOD close > confirmed Box Top",
+            },
+            "summary": darvas_snap["summary"],
+            "availableSectors": darvas_snap["availableSectors"],
+            "records": darvas_snap["records"],
         },
     )
 
@@ -739,6 +777,7 @@ def publish_all_json(
             "sector_momentum.json",
             "momentum_weakening.json",
             "squeeze_momentum.json",
+            "darvas_box.json",
         ],
     }
     _write_json(published_dir / "manifest.json", manifest_payload)
@@ -752,5 +791,6 @@ def publish_all_json(
         "stockDetailsGenerated": generated_details,
         "sectorsCount": len(sec_rows),
         "squeezeQualifyingCount": squeeze_snap["summary"]["qualifyingCount"],
+        "darvasBreakoutConfirmedCount": darvas_snap["summary"]["breakoutConfirmedCount"],
         "missingSymbolsCount": len(miss_list),
     }
