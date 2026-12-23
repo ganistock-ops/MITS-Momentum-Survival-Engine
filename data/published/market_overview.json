@@ -1,7 +1,7 @@
 {
   "meta": {
-    "eodDate": "2026-12-22",
-    "lastUpdatedUtc": "2026-12-22T12:31:50Z",
+    "eodDate": "2026-12-23",
+    "lastUpdatedUtc": "2026-12-23T12:36:05Z",
     "dataStatus": "VALID_EOD",
     "dataSource": "NSE CM UDiFF Common Bhavcopy Final & NSE Index Archives (EOD Only)",
     "universe": "NIFTY 500 (NSE EQ Series Only)",
@@ -17,89 +17,89 @@
       "emphasis": "1M & 3M Price Momentum, Short-Term Trend Persistence, Volume Expansion",
       "kpis": {
         "totalStocksTracked": 496,
-        "eliteMomentumStocks": 8,
-        "strongMomentumStocks": 56,
-        "emergingMomentumStocks": 68,
-        "weakeningStocks": 116,
-        "weakStocks": 248,
-        "marketMomentumHealth": 47.6,
+        "eliteMomentumStocks": 6,
+        "strongMomentumStocks": 59,
+        "emergingMomentumStocks": 63,
+        "weakeningStocks": 119,
+        "weakStocks": 249,
+        "marketMomentumHealth": 47.4,
         "healthLabel": "Selective Leadership"
       },
       "scoreDistribution": [
         {
           "band": "85\u2013100",
           "label": "Elite Momentum",
-          "count": 8,
-          "pct": 1.6,
+          "count": 6,
+          "pct": 1.2,
           "tone": "elite"
         },
         {
           "band": "75\u201384",
           "label": "Strong Momentum",
-          "count": 56,
-          "pct": 11.3,
+          "count": 59,
+          "pct": 11.9,
           "tone": "strong"
         },
         {
           "band": "65\u201374",
           "label": "Emerging Momentum",
-          "count": 68,
-          "pct": 13.7,
+          "count": 63,
+          "pct": 12.7,
           "tone": "emerging"
         },
         {
           "band": "50\u201364",
           "label": "Weakening / Watch",
-          "count": 116,
-          "pct": 23.4,
+          "count": 119,
+          "pct": 24.0,
           "tone": "watch"
         },
         {
           "band": "< 50",
           "label": "Weak Momentum",
-          "count": 248,
-          "pct": 50.0,
+          "count": 249,
+          "pct": 50.2,
           "tone": "weak"
         }
       ],
       "lifecycleDistribution": [
         {
           "stage": "EMERGING",
-          "count": 123,
-          "pct": 24.8,
+          "count": 116,
+          "pct": 23.4,
           "description": "Early leadership ignition above short-term trend averages."
         },
         {
           "stage": "ACCELERATING",
-          "count": 41,
-          "pct": 8.3,
+          "count": 52,
+          "pct": 10.5,
           "description": "Rapid rank ascent backed by positive relative strength."
         },
         {
           "stage": "SUSTAINING",
-          "count": 26,
-          "pct": 5.2,
+          "count": 23,
+          "pct": 4.6,
           "description": "Established leaders maintaining trend & drawdown resilience."
         },
         {
           "stage": "EXHAUSTION",
-          "count": 59,
-          "pct": 11.9,
+          "count": 55,
+          "pct": 11.1,
           "description": "Momentum stall, rank fatigue, or narrowing participation."
         },
         {
           "stage": "BREAKDOWN",
-          "count": 247,
-          "pct": 49.8,
+          "count": 250,
+          "pct": 50.4,
           "description": "Structural loss of 50 DMA / deteriorating relative strength."
         }
       ],
       "eodSummary": {
-        "advancesInTop100": 87,
-        "declinesInTop100": 13,
-        "pctAbove50Dma": 46.2,
-        "pctAbove200Dma": 43.5,
-        "medianUniverseScore": 50.1,
+        "advancesInTop100": 90,
+        "declinesInTop100": 10,
+        "pctAbove50Dma": 46.0,
+        "pctAbove200Dma": 44.2,
+        "medianUniverseScore": 49.6,
         "newEntrantsTop50": 9
       }
     },
@@ -111,10 +111,10 @@
       "kpis": {
         "totalStocksTracked": 496,
         "eliteMomentumStocks": 7,
-        "strongMomentumStocks": 52,
-        "emergingMomentumStocks": 73,
-        "weakeningStocks": 109,
-        "weakStocks": 255,
+        "strongMomentumStocks": 54,
+        "emergingMomentumStocks": 70,
+        "weakeningStocks": 111,
+        "weakStocks": 254,
         "marketMomentumHealth": 47.2,
         "healthLabel": "Selective Leadership"
       },
@@ -129,70 +129,70 @@
         {
           "band": "75\u201384",
           "label": "Strong Momentum",
-          "count": 52,
-          "pct": 10.5,
+          "count": 54,
+          "pct": 10.9,
           "tone": "strong"
         },
         {
           "band": "65\u201374",
           "label": "Emerging Momentum",
-          "count": 73,
-          "pct": 14.7,
+          "count": 70,
+          "pct": 14.1,
           "tone": "emerging"
         },
         {
           "band": "50\u201364",
           "label": "Weakening / Watch",
-          "count": 109,
-          "pct": 22.0,
+          "count": 111,
+          "pct": 22.4,
           "tone": "watch"
         },
         {
           "band": "< 50",
           "label": "Weak Momentum",
-          "count": 255,
-          "pct": 51.4,
+          "count": 254,
+          "pct": 51.2,
           "tone": "weak"
         }
       ],
       "lifecycleDistribution": [
         {
           "stage": "EMERGING",
-          "count": 134,
-          "pct": 27.0,
+          "count": 131,
+          "pct": 26.4,
           "description": "Early leadership ignition above short-term trend averages."
         },
         {
           "stage": "ACCELERATING",
-          "count": 56,
-          "pct": 11.3,
+          "count": 52,
+          "pct": 10.5,
           "description": "Rapid rank ascent backed by positive relative strength."
         },
         {
           "stage": "SUSTAINING",
-          "count": 14,
-          "pct": 2.8,
+          "count": 25,
+          "pct": 5.0,
           "description": "Established leaders maintaining trend & drawdown resilience."
         },
         {
           "stage": "EXHAUSTION",
-          "count": 54,
-          "pct": 10.9,
+          "count": 52,
+          "pct": 10.5,
           "description": "Momentum stall, rank fatigue, or narrowing participation."
         },
         {
           "stage": "BREAKDOWN",
-          "count": 238,
-          "pct": 48.0,
+          "count": 236,
+          "pct": 47.6,
           "description": "Structural loss of 50 DMA / deteriorating relative strength."
         }
       ],
       "eodSummary": {
-        "advancesInTop100": 83,
-        "declinesInTop100": 17,
-        "pctAbove50Dma": 46.2,
-        "pctAbove200Dma": 43.5,
-        "medianUniverseScore": 49.3,
+        "advancesInTop100": 88,
+        "declinesInTop100": 12,
+        "pctAbove50Dma": 46.0,
+        "pctAbove200Dma": 44.2,
+        "medianUniverseScore": 49.1,
         "newEntrantsTop50": 17
       }
     }
